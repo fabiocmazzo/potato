@@ -1,6 +1,8 @@
+import numpy as np
 import pytest
 
 from potato.calibrate import REGIMES
+from potato.data import build
 from potato.gates import describe, oracle_chunk
 from potato.generate import COUNTS, episode
 from potato.heuristics import initial_world
@@ -55,3 +57,15 @@ def test_pairs_differ_in_one_event(name):
         w, deepest = replay(ep, actions)
         assert w.location(ep.queries[0][1]) == new and deepest <= REGIMES[name].max_depth
         assert (new != ep.answers[0]) == (i % 2 == 0)
+
+
+def test_chunked_build_resumes_identically(tmp_path):
+    whole, part = tmp_path / "whole.npz", tmp_path / "part.npz"
+    build("test", "S0", 25, whole, chunk_size=100)
+    build("test", "S0", 10, part.with_name("part.npz.parts") / "00000000_00000010.npz", chunk_size=100)
+    parts_dir = part.with_name("part.npz.parts")
+    (parts_dir / "meta.json").write_text('{"split": "test", "regime": "S0", "n": 25, "seed": 0, "chunk_size": 10}\n')
+    build("test", "S0", 25, part, chunk_size=10)
+    assert not parts_dir.exists()
+    a, b = np.load(whole), np.load(part)
+    assert a.files == b.files and all(np.array_equal(a[k], b[k]) for k in a.files)

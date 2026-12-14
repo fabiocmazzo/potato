@@ -3,6 +3,9 @@
 Build a set: uv run python -m potato.data train S0 20000 data/train-20k.npz
 """
 import hashlib
+import json
+import os
+import shutil
 import sys
 from dataclasses import dataclass
 from functools import partial
@@ -42,17 +45,53 @@ def _row(split, seed, regime, i):
             [(int(k), *pad(a)) for k, a in ep.actions], q)
 
 
-def build(split, regime, n, path, seed=0):
+def _save_npz(path, arrays):
+    tmp = Path(path).with_name(Path(path).name + ".tmp")
+    with open(tmp, "wb") as f:
+        np.savez_compressed(f, **arrays)
+    os.replace(tmp, path)
+
+
+def _build_chunk(pool, split, seed, regime, start, end, longest):
+    m = end - start
+    actions = np.full((m, longest, 4), -1, np.int8)
+    types, init = np.zeros((m, N_ENTITIES), np.int8), np.zeros((m, N_INIT, 4), np.int8)
+    length, query = np.zeros(m, np.int16), np.zeros((m, N_QUERIES, 4), np.int8)
+    for i, (t, f, a, q) in enumerate(pool.imap(partial(_row, split, seed, regime), range(start, end), chunksize=64)):
+        types[i], init[i], query[i], length[i] = t, f, q, len(a)
+        actions[i, :len(a)] = a
+    return {"types": types, "init": init, "actions": actions, "length": length, "query": query}
+
+
+def build(split, regime, n, path, seed=0, chunk_size=50_000):
+    """Build an .npz dataset, saving resumable chunks when n > chunk_size."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
     longest = REGIMES[regime].lengths[1]
-    actions = np.full((n, longest, 4), -1, np.int8)
-    types, init = np.zeros((n, N_ENTITIES), np.int8), np.zeros((n, N_INIT, 4), np.int8)
-    length, query = np.zeros(n, np.int16), np.zeros((n, N_QUERIES, 4), np.int8)
-    with Pool() as pool:
-        for i, (t, f, a, q) in enumerate(pool.imap(partial(_row, split, seed, regime), range(n), chunksize=64)):
-            types[i], init[i], query[i], length[i] = t, f, q, len(a)
-            actions[i, :len(a)] = a
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(path, types=types, init=init, actions=actions, length=length, query=query)
+    if n <= chunk_size:
+        with Pool() as pool:
+            _save_npz(path, _build_chunk(pool, split, seed, regime, 0, n, longest))
+        return
+    parts = path.with_name(path.name + ".parts")
+    meta = {"split": split, "regime": regime, "n": n, "seed": seed, "chunk_size": chunk_size}
+    meta_file = parts / "meta.json"
+    if not meta_file.exists() or json.loads(meta_file.read_text()) != meta:
+        shutil.rmtree(parts, ignore_errors=True)
+        parts.mkdir(parents=True, exist_ok=True)
+        meta_file.write_text(json.dumps(meta) + "\n")
+    ranges = [(s, min(s + chunk_size, n)) for s in range(0, n, chunk_size)]
+    missing = [(s, e, parts / f"{s:08d}_{e:08d}.npz") for s, e in ranges if not (parts / f"{s:08d}_{e:08d}.npz").exists()]
+    if missing:
+        with Pool() as pool:
+            for s, e, part in missing:
+                _save_npz(part, _build_chunk(pool, split, seed, regime, s, e, longest))
+                print(f"{split}/{regime}: {e}/{n} ({100 * e // n}%)", flush=True)
+    loaded = [np.load(parts / f"{s:08d}_{e:08d}.npz") for s, e in ranges]
+    arrays = {k: np.concatenate([d[k] for d in loaded], axis=0) for k in loaded[0].files}
+    for d in loaded:
+        d.close()
+    _save_npz(path, arrays)
+    shutil.rmtree(parts)
 
 
 class Dataset:

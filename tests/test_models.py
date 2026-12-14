@@ -9,7 +9,7 @@ from potato.calibrate import REGIMES
 from potato.models import ARMS
 from potato.world import NONE, Kind, World
 
-torch.set_num_threads(4)
+torch.set_num_threads(2)
 
 
 @pytest.fixture(scope="module")
@@ -57,7 +57,7 @@ def test_batch_carries_no_diagnostics():
 
 def test_a_and_b_have_the_same_parameters():
     count = lambda n: sorted((k, tuple(p.shape)) for k, p in ARMS[n]().named_parameters())
-    assert count("POTATO-A") == count("POTATO-B") == count("POTATO-A1") == count("POTATO-B1")
+    assert count("POTATO-A") == count("POTATO-B") == count("POTATO-A1") == count("POTATO-B1") == count("POTATO-A-U1")
 
 
 def test_parameter_budgets():

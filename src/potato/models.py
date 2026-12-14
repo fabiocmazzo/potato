@@ -240,6 +240,7 @@ ARMS = {
     "POTATO-C": lambda: SlotModel("unbound"),
     "POTATO-A1": lambda: SlotModel("shared", reads=1),
     "POTATO-B1": lambda: SlotModel("bound", reads=1),
+    "POTATO-A-U1": lambda: SlotModel("shared", rounds=1),
     "Transformer": lambda: TransformerModel(),
     "Transformer-L": lambda: TransformerModel(d=384, layers=8, heads=8),
     "GRU": lambda: GruModel(),

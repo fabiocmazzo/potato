@@ -18,7 +18,7 @@ def paths(tmp_path_factory):
 
 def config(paths, out, **kw):
     return {"arm": "Transformer", "seed": 0, "train": paths[0], "valid": paths[1], "out": str(out), "steps": 6,
-            "batch": 16, "lr": 1e-3, "wd": 0.01, "warmup": 2, "every": 3, "compile": False, "device": "cpu", **kw}
+            "batch": 16, "lr": 1e-3, "wd": 0.01, "warmup": 2, "every": 3, "keep_every": 0, "keep_at": [], "compile": False, "device": "cpu", **kw}
 
 
 def test_resuming_gives_the_same_weights(paths, tmp_path, monkeypatch):
@@ -50,3 +50,23 @@ def test_evaluation_is_repeatable_and_leaves_the_random_state_alone(paths):
     before = torch.get_rng_state()
     a, b = evaluate(model, data)[0], evaluate(model, data)[0]
     assert a == b and torch.equal(before, torch.get_rng_state())
+
+
+def test_kept_weights_follow_the_settings_and_do_not_change_training(paths, tmp_path):
+    plain = train(config(paths, tmp_path / "a")).state_dict()
+    kept = train(config(paths, tmp_path / "b", keep_every=2, keep_at=[5])).state_dict()
+    assert all(torch.equal(plain[k], kept[k]) for k in plain)
+    assert not (tmp_path / "a" / "checkpoints").exists()
+    files = sorted((tmp_path / "b" / "checkpoints").iterdir())
+    assert [f.name for f in files] == [f"step-{n:06d}.pt" for n in (2, 4, 5, 6)]
+    final = torch.load(files[-1], weights_only=False)
+    assert final["step"] == 6 and all(torch.equal(final["model"][k], kept[k]) for k in kept)
+
+
+def test_losses_by_query_add_up_to_the_training_loss(paths, tmp_path):
+    train(config(paths, tmp_path))
+    for row in map(json.loads, open(tmp_path / "log.jsonl")):
+        # S0 has one query of each type per trajectory, so the total is the plain mean
+        parts = [row[f"train_ce_{n}"] for n in ("location", "container", "holder")]
+        assert row["train_loss"] == pytest.approx(sum(parts) / 3, abs=1e-5)
+        assert row["valid_loss"] == pytest.approx(sum(row[f"ce_{n}"] for n in ("location", "container", "holder")) / 3, abs=1e-5)
