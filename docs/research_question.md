@@ -6,6 +6,8 @@
 
 The first option is POTATO-B (entity dynamics) and the second is POTATO-A (entity memory). [architecture.md](architecture.md) gives the equations.
 
+Since 2026-12-14 this comparison is secondary. The primary one asks whether POTATO-B beats both the best generic baseline and POTATO-C, which has the same compute without binding workspaces to entities. The [protocol](../experiments/D000/protocol.md) gives the reasons and the rules.
+
 D000 covers one part of H1 (deeper relations as the primary outcome, longer sequences as a secondary one). All models are trained only on final answers, so D000 also gives preliminary evidence on H2. It says nothing about H3, and nothing about unseen action combinations or entity counts.
 
 ## Critical evaluation of the hypothesis

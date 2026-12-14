@@ -2,12 +2,24 @@
 
 **Status: draft, not frozen.** It becomes binding once the pilot values marked *(pilot)* are filled in and the file is committed as frozen, before any official run.
 
+**Decisions closed on 2026-12-14**, before any model was evaluated at depths 4 to 6. The only results known then were on S0, from one pilot run each: POTATO-A ended at 93.1% and POTATO-B had passed 99% at step 35,000 of 50,000.
+
+| Decision | Choice |
+|---|---|
+| Primary comparison | POTATO-B against the best generic baseline **and** against POTATO-C, which now always runs |
+| Training length | 50,000 steps for every arm |
+| Seeds | 10, fixed |
+| Added secondary set | S0 without calibrated queries |
+
+An [exploratory look](exploratory/depth.md) at depths 4 to 6 follows this decision. It uses a separate data set and the pilot seed, and it does not count as evidence for the hypotheses below.
+
 ## 1. Question and hypotheses
 
-Does receiver-specific interaction during state updates (POTATO-B) generalize to unseen relational depth better than a shared event-centred read (POTATO-A)? See [research_question.md](../../docs/research_question.md) and [architecture.md](../../docs/architecture.md).
+Does an architecture in which each entity gathers its own information during updates (**POTATO-B**) generalize to unseen relational depth better than generic sequence models (**Transformer**, **Transformer-L**, **GRU**, **Transformer+GRU**), and does the gain come from binding workspaces to entities rather than from the extra compute (**POTATO-C**)? See [research_question.md](../../docs/research_question.md) and [architecture.md](../../docs/architecture.md).
 
-- **Primary:** in world W1, POTATO-B has higher effective-location accuracy than POTATO-A at 4 to 6 hops.
-- **Null position:** the advantage is smaller than 5 percentage points. Smaller gains would not justify about 5.6 times the compute.
+- **Primary, both parts required:** in world W1, POTATO-B has higher effective-location accuracy at 4 to 6 hops (S5), by at least 5 percentage points, than (a) the best generic baseline and (b) POTATO-C.
+- **Secondary:** POTATO-B against **POTATO-A**, the shared-workspace arm, which uses about 5.4 times less arithmetic. POTATO-A1, POTATO-B1 and POTATO-A-U1 ask whether multi-round reads matter during updates or at the query.
+- **Null position:** without (a), the slot architecture is not worthwhile here. With (a) but not (b), the gain is explained by compute, not by binding.
 
 ## 2. World
 
@@ -79,7 +91,7 @@ Run `uv run python -m potato.gates results/D000/gates.json` to reproduce. The ta
 
 ## 5. Training
 
-- AdamW, batch of 256 trajectories, 50,000 steps *(pilot)*, cosine schedule, gradient clipping, BF16 where stable.
+- AdamW, batch of 256 trajectories, 50,000 steps, cosine schedule, gradient clipping, BF16 where stable.
 - Loss: final-answer cross-entropy only. No intermediate states, success flags or auxiliary losses.
 - Tuning: 8 configurations per arm (learning rate, weight decay, dropout), one seed each, at 10,000 steps, chosen on S0 validation loss only.
 - Same data order for all arms within a seed. The last checkpoint is evaluated, with no early stopping.
@@ -87,19 +99,22 @@ Run `uv run python -m potato.gates results/D000/gates.json` to reproduce. The ta
 
 ## 6. Pilot
 
-The pilot trains POTATO-A and POTATO-B with 5 seeds each, which are never reused. It must answer:
+The pilot trains POTATO-A and POTATO-B with one seed each (seed 100), which is never reused. It must answer:
 
-1. **Is the task learnable?** POTATO-A and POTATO-B reach 95% on S0 effective location. If neither does within twice the budget, D000 stops: the finding is that answer-only supervision failed here, and a redesign gets a new identifier.
-2. **How many seeds?** A script prints only the standard deviation of the paired S5 difference, not its mean or sign. Use 10 seeds if it is 7 points or less, which gives a 95% interval of about ±5 points. Use 20 if it is larger.
-3. **What does it cost?** Measured time and memory replace the estimates in section 9.
+1. **Is the task learnable?** At least one of them reaches 95% on S0 effective location. If neither does within twice the budget, D000 stops: the finding is that answer-only supervision failed here, and a redesign gets a new identifier.
+2. **What does it cost?** Measured time and memory replace the estimates in section 9.
+
+The earlier plan of five pilot seeds served to choose the number of official seeds from the spread of the S5 difference. That number is now fixed at 10. If the spread is large, the intervals will be wide and the outcome inconclusive; seeds are not added after seeing the results.
 
 ## 7. Metrics and analysis
 
 **Primary metric:** effective-location accuracy in S5, as the unweighted mean over depths 4, 5 and 6.
 
-**Primary analysis:** difference POTATO-B minus POTATO-A per training seed; mean with a 95% t interval over seeds, and an exact sign-flip test. A bootstrap over both seeds and test trajectories is a sensitivity check. Seed variation and test-sampling variation are reported separately.
+**Primary analysis:** per training seed, the difference POTATO-B minus the best generic baseline (the one with the highest mean S5 accuracy) and the difference POTATO-B minus POTATO-C; mean with a 95% t interval over 10 seeds, and an exact sign-flip test. Both must pass, so no correction is needed between them. A bootstrap over both seeds and test trajectories is a sensitivity check. Seed variation and test-sampling variation are reported separately.
 
-**Secondary comparisons (Holm-corrected):** POTATO-B against POTATO-C and the Transformer, GRU and Transformer+GRU baselines on S5; POTATO-B against POTATO-A on S1 and on S6 pairs; the interaction of update type and decoder (POTATO-B1, POTATO-A1, POTATO-B, POTATO-A).
+**Secondary comparisons (Holm-corrected):** POTATO-B against POTATO-A and POTATO-B1 on S5; POTATO-A against POTATO-A1, POTATO-A-U1 and the best generic baseline on S5; POTATO-B against the best generic baseline, POTATO-C and POTATO-A on S1, S6 pairs and uncalibrated S0.
+
+**Uncalibrated S0:** 4,000 S0 trajectories whose main query is not chosen by rejection, from their own stream. All other sets share the calibration, so a model could pass them and still be weak on ordinary trajectories. Results are read against the follow-`MOVE` rule, which scores about 91% there.
 
 **Also reported:** cross-entropy, accuracy by query type, depth and length, drop from S0, invariance to entity permutation and irrelevant events, every seed individually, and accuracy against training and inference FLOPs. Parameters, peak memory, state size, time and latency are reported for each arm.
 
@@ -107,18 +122,18 @@ Seeds that diverge or fail to learn stay in the analysis. A rerun is allowed onl
 
 ## 8. Decision rules
 
-**Validity:** the dataset gates passed, and POTATO-A and POTATO-B both average at least 95% on S0. If only one of them reaches 95%, that is reported as a learnability difference and the depth result is inconclusive.
+**Validity:** the dataset gates passed, and POTATO-B averages at least 95% on S0. If a compared arm does not reach 95% on S0, that comparison is reported as a learnability difference and its depth result is inconclusive.
 
 | Outcome | Rule |
 |---|---|
-| **Supported** | Mean difference at least 5 points, interval above 0, **and** POTATO-B also beats POTATO-C (corrected) |
-| **Compute, not binding** | As above, but POTATO-B does not beat POTATO-C. The specialized-dynamics explanation is not supported |
-| **Rejected** | Upper end of the interval below 5 points. Includes the case where both generalize and the case where both fail |
+| **POTATO-B supported** | POTATO-B beats both the best generic baseline and POTATO-C by at least 5 points on S5, both intervals above 0 |
+| **Compute, not binding** | POTATO-B beats the best generic baseline as above, and the interval of POTATO-B minus POTATO-C ends below 5 points |
+| **Rejected** | The interval of POTATO-B minus the best generic baseline ends below 5 points |
 | **Inconclusive** | Anything else, or a validity failure |
 
-If the Transformer, GRU or Transformer+GRU baseline matches POTATO-B on S5 (difference interval within ±5 points), the specialized architecture is judged not worthwhile here, whatever the POTATO-A comparison says.
+Whether POTATO-A is the better choice for its cost is reported separately: if POTATO-B does not beat it by 5 points, the cheaper arm goes on to later experiments.
 
-**W0 control:** POTATO-A and POTATO-B are also trained on W0. If the benefit comes from relational work during updates, the POTATO-B advantage should shrink there. If it does not, the proposed mechanism is doubtful even when the primary result is positive.
+**W0 control:** POTATO-B, POTATO-C and the best generic baseline are also trained on W0 to verify whether the advantage narrows when preconditions never fail.
 
 **Diagnostics (exploratory):** separately trained linear probes for direct parent and effective location, measured right after a `MOVE` and before any query, show whether carried entities are updated eagerly. Swapping slots between paired trajectories tests whether the decoded information is actually used. Probe accuracy alone is not treated as causal evidence.
 
@@ -137,7 +152,8 @@ Batches of 256, S0 lengths, BF16, repeated parts compiled. Each figure comes fro
 | POTATO-B1 / POTATO-B | 4.6 / 5.0 | 3.2 / 3.3 GB |
 | POTATO-C | 4.8 | 3.0 GB |
 
-- Pilot, 5 seeds of POTATO-A and POTATO-B: about 38 hours.
+- Pilot as first planned, 5 seeds of POTATO-A and POTATO-B: about 38 hours. It was reduced to one seed each.
+- The pilot run of POTATO-A took 1.15 hours, less than half of the benchmark figure, so the totals here are probably too high.
 - Official runs, 10 seeds, all arms, plus W0: about 290 hours, without tuning.
 - Training set of 2 million trajectories: 3 to 4.5 hours on 16 threads, once.
 - POTATO-B does 5.4 times the arithmetic of POTATO-A but takes only about twice the time. Both measures must be reported.
@@ -160,7 +176,7 @@ If the budget must shrink, drop arms in this order: Transformer-L, Transformer+G
 
 ## 10. Records
 
-Each run stores its configuration, seeds, git revision, test-set hash, per-example predictions and resource use in JSON or JSONL, and supports checkpoint and resume. Required automated tests: transitions, invariants, permutation, leakage heuristics, split separation, reproducibility, and equality of the information given to each model.
+Each run stores its configuration, seeds, git revision, test-set hash, per-example predictions and resource use in JSON or JSONL, and supports checkpoint and resume. Runs started after 2026-12-14 also log the training loss by query type and keep the weights every 5,000 steps (`--keep-every`, `--keep-at`). Kept weights are for analysis only: the last checkpoint is the one evaluated. Required automated tests: transitions, invariants, permutation, leakage heuristics, split separation, reproducibility, and equality of the information given to each model.
 
 ## 11. Recommendation
 
@@ -168,6 +184,6 @@ Each run stores its configuration, seeds, git revision, test-set hash, per-examp
 
 **The strongest argument against the experiment:** the world has a short, generic solution. Remember each entity's direct parent and follow parents when needed. POTATO-A can express it with the same parameters and about one sixth of the compute. If training finds it, POTATO-B has nothing to add. If training does not find it, the likely obstacle is learning from final answers alone, which would affect POTATO-B too.
 
-**Expectation, recorded in advance:** roughly a 20% chance that the primary hypothesis is supported. This is a judgement, not a calculation. A rejection or a failed pilot is more likely.
+**Expectation, recorded in advance:** for the original primary hypothesis (POTATO-B above POTATO-A), roughly a 20% chance of support. For the one adopted on 2026-12-14, after the S0 pilot and before any deep result, roughly 40%. These are judgements, not calculations.
 
 **Why do it anyway:** the POTATO-A/POTATO-B pair differs in a single factor, so a rejection is also informative. It would stop the project before the costlier D002 to D004.

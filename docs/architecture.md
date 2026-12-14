@@ -10,6 +10,7 @@ Every architecture designed in this project has a name starting with POTATO. Gen
 | **POTATO-B** | Entity dynamics: one workspace per entity | A4 |
 | **POTATO-C** | Control with the compute of POTATO-B, but workspaces not bound to entities | none |
 | **POTATO-A1**, **POTATO-B1** | POTATO-A and POTATO-B with a decoder that reads memory only once | none |
+| **POTATO-A-U1** | POTATO-A with only 1 read round during each event update (`rounds=1`) | none |
 | Transformer, GRU, Transformer+GRU | Generic baselines | A0, A1, A2 |
 | Transformer-L | Larger Transformer | none |
 
@@ -82,10 +83,11 @@ The decoder is the POTATO-A read loop with its own parameters, started from the 
 
 | Arm | Update | Decoder | Purpose |
 |---|---|---|---|
-| **POTATO-A** | shared workspace | R | **Primary comparison** |
-| **POTATO-B** | workspace per entity | R | **Primary comparison** |
+| **POTATO-B** | workspace per entity | R | **Primary arm** |
+| **POTATO-A** | shared workspace | R | Secondary: the cheaper slot model |
 | POTATO-A1, POTATO-B1 | as above | S | Is relational work done during updates or at the query? |
-| POTATO-C | N workspaces with learned codes, not bound to entities; slots receive their mean | R | Same compute as POTATO-B |
+| POTATO-A-U1 | shared workspace, 1 update round | R | Does POTATO-A rely on multi-round reads during updates? |
+| POTATO-C | N workspaces with learned codes, not bound to entities; slots receive their mean | R | **Primary control**: same compute as POTATO-B |
 
 ## Generic baselines
 
@@ -108,6 +110,7 @@ Computed by `experiments/D000/estimate_costs.py`. These are analytic planning nu
 | Transformer-L (d=384, 8 layers) | 14.58 M | 270 M | 4,700 M |
 | GRU (d=280, 2 layers) | 1.18 M | 18 M | 293 M |
 | Transformer+GRU (d=120, 5 layers + GRU) | 1.02 M | 18 M | 354 M |
+| POTATO-A-U1 (d=160) | 1.03 M | 71 M | 1,177 M |
 | POTATO-A1 / POTATO-A (d=160) | 1.03 M | 99 M / 101 M | 1,685 M / 1,687 M |
 | POTATO-C (d=160) | 1.03 M | 567 M | 9,713 M |
 | POTATO-B1 / POTATO-B (d=160) | 1.03 M | 565 M / 567 M | 9,712 M / 9,713 M |

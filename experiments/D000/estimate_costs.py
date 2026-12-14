@@ -41,10 +41,10 @@ def loop_macs(d, m, n, k):                # m workspaces reading n slots for k r
     return kv + k * per_round
 
 
-def slot_macs(d, events, m, n, k_read):
+def slot_macs(d, events, m, n, k_read, k_update=K):
     z0 = m * ((3 * d + DU) * d + d * d)
     write = 2 * n * (3 * d + DU) * d
-    return events * (z0 + loop_macs(d, m, n, K) + write) + loop_macs(d, 1, n, k_read)
+    return events * (z0 + loop_macs(d, m, n, k_update) + write) + loop_macs(d, 1, n, k_read)
 
 
 def tf_params(d, layers):
@@ -66,13 +66,14 @@ def rows(t):
     yield "GRU d=280, 2 layers", shared(dg) + 2 * gru(dg, dg), (ev + 1) * 2 * 6 * dg**2
     p, m = transformer(dt, 5, ev)
     yield "Transformer+GRU d=120 L=5", p + gru(dt, dt), m + (ev + 1) * 6 * dt**2
-    for name, ws, reads in (("POTATO-A1 one workspace, 1 read", 1, 1),
-                            ("POTATO-A one workspace, K reads", 1, K),
-                            ("POTATO-C N unbound workspaces, K reads", N, K),
-                            ("POTATO-B1 N bound workspaces, 1 read", N, 1),
-                            ("POTATO-B N bound workspaces, K reads", N, K)):
+    for name, ws, reads, upd in (("POTATO-A-U1 one workspace, 1 update", 1, K, 1),
+                                 ("POTATO-A1 one workspace, 1 read", 1, 1, K),
+                                 ("POTATO-A one workspace, K reads", 1, K, K),
+                                 ("POTATO-C N unbound workspaces, K reads", N, K, K),
+                                 ("POTATO-B1 N bound workspaces, 1 read", N, 1, K),
+                                 ("POTATO-B N bound workspaces, K reads", N, K, K)):
         extra = N * ds if name.startswith("POTATO-C") else 0
-        yield name, slot_params(ds) + extra, slot_macs(ds, ev, ws, N, reads)
+        yield name, slot_params(ds) + extra, slot_macs(ds, ev, ws, N, reads, upd)
 
 
 if __name__ == "__main__":

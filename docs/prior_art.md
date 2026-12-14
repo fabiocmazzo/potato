@@ -31,7 +31,7 @@ Scope: a first pass made on 2026-12-13, enough to design D000 but not enough to 
 | [The Illusion of State in State-Space Models](https://arxiv.org/abs/2404.08819) (Merrill et al., 2024) | Fixed-depth transformers and linear state-space models are limited on permutation composition; in their experiments simple RNNs learned it | abstract |
 | [On the "Induction Bias" in Sequence Models](https://arxiv.org/abs/2602.18333) (Ebrahimi et al., 2026) | Transformers need far more data than RNNs as length and state space grow. With answers only, their transformer learned parity at length 10 but not at 20 | partial text |
 | [(How) Do Language Models Track State?](https://arxiv.org/abs/2503.02854) (Li et al., 2025) | Language models learn associative shortcuts; the authors found no evidence of step-by-step simulation | abstract |
-| [Entity Tracking in Language Models](https://arxiv.org/abs/2305.02363) (Kim and Schuster, 2023) | The boxes task, a reference for D002 | abstract |
+| [Entity Tracking in Language Models](https://arxiv.org/abs/2305.02363) (Kim and Schuster, 2023) | The boxes task: seven boxes, up to 12 operations in text. A fine-tuned T5 was near-perfect on the base split and degraded when wording overlapped little. Optional external check in D002 | partial text |
 | [CLUTRR](https://arxiv.org/abs/1908.06177) (Sinha et al., 2019) | Tests longer relational chains than those in training | abstract |
 | [Edge Transformers](https://arxiv.org/abs/2112.00578) (Bergen et al., 2021) | Stronger systematic generalization from explicit pair states | abstract |
 | [Randomized Positional Encodings](https://arxiv.org/abs/2305.16843) (Ruoss et al., 2023) | Remedy for positions unseen in training; used in our Transformer baseline | abstract |
