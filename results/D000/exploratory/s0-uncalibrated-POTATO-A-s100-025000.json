@@ -1,0 +1,239 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-A",
+ "seed": 100,
+ "step": 25000,
+ "data": "uncalibrated",
+ "sha256": "4674146d480ce7b18c510db89e7b2a3e1ee88ea5ef7f4920a7700b6e0afbb820",
+ "cases": 4000,
+ "location": {
+  "mean": 0.7475,
+  "ci95": 0.0135,
+  "n": 4000
+ },
+ "location_by_depth": {
+  "1": {
+   "mean": 0.7586,
+   "ci95": 0.0227,
+   "n": 1363
+  },
+  "2": {
+   "mean": 0.7342,
+   "ci95": 0.0243,
+   "n": 1268
+  },
+  "3": {
+   "mean": 0.7487,
+   "ci95": 0.023,
+   "n": 1369
+  }
+ },
+ "location_by_stratum": {
+  "persistence": {
+   "mean": 0.7403,
+   "ci95": 0.0158,
+   "n": 2953
+  },
+  "direct": {
+   "mean": 0.7867,
+   "ci95": 0.0351,
+   "n": 525
+  },
+  "indirect": {
+   "mean": 0.772,
+   "ci95": 0.0401,
+   "n": 421
+  },
+  "return": {
+   "mean": 0.6535,
+   "ci95": 0.0933,
+   "n": 101
+  }
+ },
+ "persistence_by_depth": {
+  "1": {
+   "mean": 0.7453,
+   "ci95": 0.024,
+   "n": 1264
+  },
+  "2": {
+   "mean": 0.7291,
+   "ci95": 0.0306,
+   "n": 812
+  },
+  "3": {
+   "mean": 0.7434,
+   "ci95": 0.0289,
+   "n": 877
+  }
+ },
+ "failed_attempt_on_item": {
+  "yes": {
+   "mean": 0.7429,
+   "ci95": 0.02,
+   "n": 1832
+  },
+  "no": {
+   "mean": 0.7514,
+   "ci95": 0.0182,
+   "n": 2168
+  }
+ },
+ "failures_decide_answer": {
+  "yes": {
+   "mean": 0.718,
+   "ci95": 0.0265,
+   "n": 1110
+  },
+  "no": {
+   "mean": 0.7588,
+   "ci95": 0.0156,
+   "n": 2890
+  }
+ },
+ "persistence_moves_only_rule": {
+  "right": {
+   "mean": 0.7329,
+   "ci95": 0.0163,
+   "n": 2827
+  },
+  "wrong": {
+   "mean": 0.9048,
+   "ci95": 0.0515,
+   "n": 126
+  }
+ },
+ "initial_location": {
+  "is_the_answer": {
+   "mean": 0.7635,
+   "ci95": 0.0132,
+   "n": 4000
+  },
+  "is_answered": {
+   "mean": 0.5795,
+   "ci95": 0.0153,
+   "n": 4000
+  },
+  "mean_probability_given": {
+   "mean": 0.5468,
+   "ci95": 0.0122,
+   "n": 4000
+  },
+  "share_of_errors_when_item_moved": {
+   "mean": 0.3173,
+   "ci95": 0.0634,
+   "n": 208
+  },
+  "probability_bins": {
+   "0.0-0.2": {
+    "given": {
+     "mean": 0.0433,
+     "ci95": 0.0032,
+     "n": 1230
+    },
+    "actual": {
+     "mean": 0.3358,
+     "ci95": 0.0264,
+     "n": 1230
+    }
+   },
+   "0.2-0.4": {
+    "given": {
+     "mean": 0.2975,
+     "ci95": 0.0059,
+     "n": 365
+    },
+    "actual": {
+     "mean": 0.8466,
+     "ci95": 0.037,
+     "n": 365
+    }
+   },
+   "0.4-0.6": {
+    "given": {
+     "mean": 0.5006,
+     "ci95": 0.006,
+     "n": 336
+    },
+    "actual": {
+     "mean": 0.9048,
+     "ci95": 0.0314,
+     "n": 336
+    }
+   },
+   "0.6-0.8": {
+    "given": {
+     "mean": 0.7077,
+     "ci95": 0.0053,
+     "n": 443
+    },
+    "actual": {
+     "mean": 0.9436,
+     "ci95": 0.0215,
+     "n": 443
+    }
+   },
+   "0.8-1.0": {
+    "given": {
+     "mean": 0.9494,
+     "ci95": 0.0027,
+     "n": 1626
+    },
+    "actual": {
+     "mean": 0.9902,
+     "ci95": 0.0048,
+     "n": 1626
+    }
+   }
+  }
+ },
+ "container": {
+  "all": {
+   "mean": 0.948,
+   "ci95": 0.0069,
+   "n": 4000
+  },
+  "excluding_none": {
+   "mean": 0.9367,
+   "ci95": 0.012,
+   "n": 1581
+  },
+  "only_none": {
+   "mean": 0.9554,
+   "ci95": 0.0082,
+   "n": 2419
+  },
+  "says_none_wrongly": {
+   "mean": 0.0348,
+   "ci95": 0.009,
+   "n": 1581
+  }
+ },
+ "holder": {
+  "all": {
+   "mean": 0.9062,
+   "ci95": 0.009,
+   "n": 4000
+  },
+  "excluding_none": {
+   "mean": 0.7365,
+   "ci95": 0.0268,
+   "n": 1036
+  },
+  "only_none": {
+   "mean": 0.9656,
+   "ci95": 0.0066,
+   "n": 2964
+  },
+  "says_none_wrongly": {
+   "mean": 0.1525,
+   "ci95": 0.0219,
+   "n": 1036
+  }
+ },
+ "cross_entropy": {
+  "location": 0.6438,
+  "container": 0.1244,
+  "holder": 0.2196
+ }
+}
