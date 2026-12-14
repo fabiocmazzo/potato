@@ -102,9 +102,11 @@ def sample_action(rng, w, by, pool, regime, focus):
             continue
         rng.shuffle(good)
         for args in good:
-            after = w.copy()
-            after.force(kind, args)
-            if after.max_depth() <= regime.max_depth:
+            before = list(w.parent)
+            w.force(kind, args)
+            fits = w.max_depth() <= regime.max_depth
+            w.parent = before
+            if fits:
                 return kind, args
 
 

@@ -57,10 +57,24 @@ class World:
         return i
 
     def depth(self, i):
-        return len(self.chain(i))
+        p, n = self.parent, 0
+        while (i := p[i]) != NONE:
+            n += 1
+            if n > len(p):
+                raise ValueError("cycle")
+        return n
 
     def max_depth(self):
-        return max(self.depth(i) for i in range(len(self.parent)))
+        return max(map(self.depth, range(len(self.parent))))
+
+    def inside(self, i, ancestor):
+        """Whether `ancestor` is i itself or is above it."""
+        p = self.parent
+        while i != NONE:
+            if i == ancestor:
+                return True
+            i = p[i]
+        return False
 
     def conditions(self, kind, args):
         """Truth value of each precondition. The action succeeds if all hold."""
@@ -77,7 +91,7 @@ class World:
             return (p[args[1]] == a,)
         if kind == Kind.INSERT:
             _, x, c = args
-            return (p[x] == a, self.location(c) == p[a], c != x and x not in self.chain(c))
+            return (p[x] == a, self.location(c) == p[a], not self.inside(c, x))
         if kind == Kind.REMOVE:
             _, x, c = args
             return (p[x] == c, self.location(c) == p[a])

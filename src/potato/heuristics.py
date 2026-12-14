@@ -63,12 +63,8 @@ def touch_place(types, init, actions, x):
 def assume_success(types, init, actions, x):
     w = initial_world(types, init)
     for k, a in actions:
-        old = list(w.parent)
-        w.force(k, a)
-        try:
-            w.max_depth()
-        except ValueError:                  # a forced INSERT can create a cycle
-            w.parent = old
+        if k != Kind.INSERT or not w.inside(a[2], a[1]):     # a forced INSERT must not create a cycle
+            w.force(k, a)
     return w.location(x)
 
 

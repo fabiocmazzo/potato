@@ -69,6 +69,8 @@ Both models are permutation equivariant, so equivariance cannot explain a differ
 
 **Both can express a correct solution.** POTATO-A can store direct parents and follow them from the event's arguments, one hop per round. POTATO-B can do the same, or keep derived locations up to date. With K = 8 and at most 6 hops, rounds do not limit either one. These are arguments about expressiveness; whether training finds such solutions is the empirical question.
 
+In POTATO-C, each unbound workspace adds its own message `W_z z` where POTATO-B adds the messages of the other entities. Its learned code takes the place of `ρ_i` in `z⁰`.
+
 ### Query decoder
 
 The decoder is the POTATO-A read loop with its own parameters, started from the query event. It returns `o = MLP(z)`. It has a single workspace in all arms, so POTATO-B gets no pairwise decoder.
@@ -91,6 +93,8 @@ The decoder is the POTATO-A read loop with its own parameters, started from the 
 - **GRU.** Two layers over `e_t`.
 - **Transformer+GRU.** Causal Transformer layers with one residual GRU layer in the middle.
 - **Symbolic oracle.** The simulator itself, as a correctness reference only.
+
+In every arm, the queries of a trajectory are answered independently: no query can see another one. Tests check this, together with padding, slot order and the equal parameters of POTATO-A and POTATO-B.
 
 The three baselines get the same information in `e_t`, but have no per-entity slots.
 

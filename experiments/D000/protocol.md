@@ -124,7 +124,28 @@ If the Transformer, GRU or Transformer+GRU baseline matches POTATO-B on S5 (diff
 
 ## 9. Scale
 
-From the analytic estimates, counting training as three forward passes:
+### Measured on the local RTX 4060 Laptop (2026-12-13)
+
+Batches of 256, S0 lengths, BF16, repeated parts compiled. Each figure comes from 12 training steps, so long runs may be slower. Source: `results/D000/bench_rtx4060.json`.
+
+| Arm | Hours for 50,000 steps | Peak training memory |
+|---|---:|---:|
+| GRU | 0.2 | 0.2 GB |
+| Transformer, Transformer+GRU | 0.3 | 0.3 GB |
+| Transformer-L | 1.4 | 1.1 GB |
+| POTATO-A1 / POTATO-A | 2.0 / 2.6 | 0.6 GB |
+| POTATO-B1 / POTATO-B | 4.6 / 5.0 | 3.2 / 3.3 GB |
+| POTATO-C | 4.8 | 3.0 GB |
+
+- Pilot, 5 seeds of POTATO-A and POTATO-B: about 38 hours.
+- Official runs, 10 seeds, all arms, plus W0: about 290 hours, without tuning.
+- Training set of 2 million trajectories: 3 to 4.5 hours on 16 threads, once.
+- POTATO-B does 5.4 times the arithmetic of POTATO-A but takes only about twice the time. Both measures must be reported.
+- The FLOP counter does not see inside the built-in GRU layer, so its counts for GRU and Transformer+GRU are too low. The analytic figures apply to those two.
+
+### Earlier estimates, kept for comparison
+
+From the analytic figures, counting training as three forward passes:
 
 | Item | Estimate |
 |---|---|

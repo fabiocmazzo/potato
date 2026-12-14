@@ -75,8 +75,16 @@ def table():
 
 def accept(rng, regime, depth, length, types, init, actions, x, answer):
     cell = table()[f"{regime.name}/{depth}/{length}"]
-    h = hits(regime, types, init, actions, x, answer)
-    return rng.random() < exp(min(0.0, sum(t for t, b in zip(cell["theta"], h) if b) - cell["top"]))
+    need = cell["top"] + log(rng.random() or 5e-324)            # accept if the total weight exceeds this
+    weights = list(zip(cell["theta"], targets(regime)))
+    total, hope = 0.0, sum(max(t, 0.0) for t, _ in weights)
+    for t, name in weights:
+        hope -= max(t, 0.0)
+        if RULES[name](types, init, actions, x) == answer:
+            total += t
+            if total + hope <= need:
+                return False                                    # no later rule can make up for it
+    return total > need
 
 
 def main():
