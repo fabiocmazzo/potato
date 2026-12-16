@@ -1,5 +1,5 @@
 """Procedural generation of episodes. Every episode is a function of (split, seed, index)."""
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from itertools import product
 from random import Random
 
@@ -21,12 +21,19 @@ class Regime:
     max_depth: int                # never exceeded by any entity at any time
     nesting: float = 0.5          # chance that an item starts inside a container
     attempts: bool = True         # W1 if true, W0 (every action succeeds) if false
+    symmetric: bool = False       # generator V2: the depth limit removes failing attempts as well
+
+
 
 
 S0 = Regime("S0", (8, 16), (1, 2, 3), 3)
 S1 = {n: Regime(f"S1-{n}", (n, n), (1, 2, 3), 3) for n in (30, 100, 300)}
 S5 = {d: Regime(f"S5-{d}", (8, 16), (d,), 6, nesting=0.8) for d in (4, 5, 6)}
 W0 = Regime("W0", (8, 16), (1, 2, 3), 3, attempts=False)
+V1 = (S0, W0, *S1.values(), *S5.values())
+# Generator V2 (experiments/D000/exploratory/generator-v2.md). V1 keeps only failing attempts whose
+# effect would exceed the depth limit, so a model can learn that such attempts always fail.
+V2 = tuple(replace(r, name=f"{r.name}-v2", symmetric=True) for r in V1)
 
 
 @dataclass
@@ -73,12 +80,32 @@ def candidates(kind, by):
     return [(a, x) for a, x in product(agents, sum(by.values(), [])) if a != x]
 
 
+def too_deep(w, kind, args, limit):
+    """Whether forcing the effect leaves some entity of the moved subtree deeper than `limit` and deeper than before.
+
+    An INSERT into something inside the item would create a cycle. Its depth is undefined, and it
+    is always invalid, so it is not counted as too deep.
+    """
+    if kind in (Kind.MOVE, Kind.OBSERVE):
+        return False
+    x = args[2] if kind == Kind.GIVE else args[1]
+    tree = [i for i in range(len(w.parent)) if w.parent[i] != NONE and w.inside(i, x)]
+    after = w.copy()
+    after.force(kind, args)
+    try:
+        return any(after.depth(i) > limit and after.depth(i) > w.depth(i) for i in tree)
+    except ValueError:
+        return False
+
+
 def sample_action(rng, w, by, pool, regime, focus):
     """Half of the attempts succeed, over all kinds together. Failures break exactly one condition, chosen evenly.
 
     With probability FOCUS the event must involve the focus item or something it is in, so that
     manipulations add up instead of being spread over unrelated items.
     MOVE is not balanced: moving to the current place leaves the same state either way.
+    In V2 (`regime.symmetric`) the depth limit removes candidates before they are split into
+    successes and failures, so it no longer tells them apart.
     """
     succeed = not regime.attempts or rng.random() < 0.5
     near = {focus, *w.chain(focus)} if rng.random() < FOCUS else None
@@ -90,6 +117,8 @@ def sample_action(rng, w, by, pool, regime, focus):
             options = [o for o in options if o[item] in near]
         if kind == Kind.OBSERVE or (kind == Kind.MOVE and regime.attempts):
             return kind, rng.choice(options)
+        if regime.symmetric:
+            options = [o for o in options if not too_deep(w, kind, o, regime.max_depth)]
         groups = {}
         for args in options:
             broken = [n for n, ok in enumerate(w.conditions(kind, args)) if not ok]
@@ -101,6 +130,10 @@ def sample_action(rng, w, by, pool, regime, focus):
                 return kind, rng.choice(groups[rng.choice(sorted(groups))])
             continue
         rng.shuffle(good)
+        if regime.symmetric:
+            if good:
+                return kind, good[0]
+            continue
         for args in good:
             before = list(w.parent)
             w.force(kind, args)

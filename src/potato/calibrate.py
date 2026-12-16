@@ -6,20 +6,24 @@ shortcut is right as often as a random guess and no partial tracker is right mor
 half of the time, and episodes are then accepted with
 probability proportional to their weight. The weights are stored in calibration.json.
 
-Regenerate with: uv run python -m potato.calibrate
+Regenerate with: uv run python -m potato.calibrate          (generator V1, calibration.json)
+                 uv run python -m potato.calibrate v2       (generator V2, calibration-v2.json)
 """
 import json
+import sys
 from functools import cache
 from math import exp, log
 from multiprocessing import Pool
 from pathlib import Path
 from random import Random
 
-from .generate import S0, S1, S5, W0, cut
+from .generate import V1, V2, cut
 from .heuristics import PARTIAL_TRACKERS, SHORTCUTS
 
 PATH = Path(__file__).with_name("calibration.json")
-REGIMES = {r.name: r for r in (S0, W0, *S1.values(), *S5.values())}
+PATHS = {"v1": PATH, "v2": Path(__file__).with_name("calibration-v2.json")}
+VERSIONS = {"v1": V1, "v2": V2}
+REGIMES = {r.name: r for r in V1 + V2}
 CHANCE = 0.25
 PARTIAL_LIMIT = 0.5               # an upper bound: partial trackers are never pushed up to it
 RULES = {**SHORTCUTS, **PARTIAL_TRACKERS}
@@ -70,7 +74,7 @@ def fit(job):
 
 @cache
 def table():
-    return json.loads(PATH.read_text())
+    return {k: v for p in PATHS.values() if p.exists() for k, v in json.loads(p.read_text()).items()}
 
 
 def accept(rng, regime, depth, length, types, init, actions, x, answer):
@@ -87,18 +91,18 @@ def accept(rng, regime, depth, length, types, init, actions, x, answer):
     return total > need
 
 
-def main():
-    jobs = [(r.name, d, n) for r in REGIMES.values() for d in r.depths
+def main(version="v1"):
+    jobs = [(r.name, d, n) for r in VERSIONS[version] for d in r.depths
             for n in range(r.lengths[0], r.lengths[1] + 1)]
     with Pool() as pool:
         out = {}
         for name, cell in pool.imap_unordered(fit, jobs):
             out[name] = cell
             print(name, cell["acceptance"], flush=True)
-    PATH.write_text(json.dumps(dict(sorted(out.items())), indent=0) + "\n")
+    PATHS[version].write_text(json.dumps(dict(sorted(out.items())), indent=0) + "\n")
     print("cells", len(out), "lowest acceptance", min(c["acceptance"] for c in out.values()),
           "largest error", max(c["error"] for c in out.values()))
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])

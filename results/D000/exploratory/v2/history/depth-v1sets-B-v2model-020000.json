@@ -1,0 +1,64 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-B",
+ "seed": 100,
+ "step": 20000,
+ "device": "cuda",
+ "diagnostic": "depth",
+ "result": {
+  "mean_accuracy": 0.8248000000000001,
+  "depths": {
+   "4": {
+    "accuracy": {
+     "mean": 0.887,
+     "ci95": 0.0098,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 0.4709,
+     "ci95": 0.0439,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.9628,
+     "ci95": 0.0059,
+     "n": 4000
+    }
+   },
+   "5": {
+    "accuracy": {
+     "mean": 0.8167,
+     "ci95": 0.012,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 0.7153,
+     "ci95": 0.049,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.9622,
+     "ci95": 0.0059,
+     "n": 4000
+    }
+   },
+   "6": {
+    "accuracy": {
+     "mean": 0.7707,
+     "ci95": 0.013,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 0.8299,
+     "ci95": 0.0482,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.966,
+     "ci95": 0.0056,
+     "n": 4000
+    }
+   }
+  }
+ }
+}

@@ -1,6 +1,7 @@
 """Dataset gates from section 4 of the D000 protocol. Writes JSON and fails if a gate fails.
 
-Run: uv run python -m potato.gates results/D000/gates.json
+Run: uv run python -m potato.gates results/D000/gates.json             (generator V1)
+     uv run python -m potato.gates results/D000/gates-v2.json v2       (generator V2, adds gates 5 and 6)
 """
 import json
 import subprocess
@@ -11,9 +12,10 @@ from multiprocessing import Pool
 from pathlib import Path
 from random import Random
 
-from .calibrate import CHANCE, PARTIAL_LIMIT, PATH, REGIMES, RULES
-from .generate import candidates, episode, initial_state
-from .heuristics import PARTIAL_TRACKERS, SHORTCUTS, three_hops
+from .audit import audit
+from .calibrate import CHANCE, PARTIAL_LIMIT, PATHS, REGIMES, RULES, VERSIONS
+from .generate import candidates, episode, initial_state, too_deep
+from .heuristics import PARTIAL_TRACKERS, SHORTCUTS, initial_world, three_hops
 from .reference import FactWorld
 from .world import ACTIONS, INIT_KIND, NONE, Kind, Type, World
 
@@ -69,12 +71,18 @@ def describe(job):
         parent[perm[c]] = perm[p]
     w = World(types, parent)
     ok = [w.apply(k, tuple(perm[a] for a in args)) for k, args in ep.actions]
+
+    # attempts whose effect would go beyond the depth limit, valid or not (gate 6)
+    v, deep = initial_world(ep.types, ep.init), 0
+    for k, args in ep.actions:
+        deep += too_deep(v, k, args, REGIMES[name].max_depth)
+        v.apply(k, args)
     same = ok == ep.success and w.location(perm[x]) == perm[ans]
 
     return {"hit": {n: int(g == ans) for n, g in guess.items()},
             "three_hops": CHANCE if chain is None else float(chain == ans),
             "support": list(support.values()), "truth": locations.index(ans), "slot": ans,
-            "permutes": same, "depth": ep.depths[0], "length": len(ep.actions),
+            "permutes": same, "too_deep": deep, "depth": ep.depths[0], "length": len(ep.actions),
             "touched": any(x in a for _, a in ep.actions),
             "events": [(k.name, tuple(int(ep.types[a]) for a in args), s)
                        for (k, args), s in zip(ep.actions, ep.success)],
@@ -147,15 +155,18 @@ def report(name, rows):
             "depth_length_correlation": round(correlation([r["depth"] for r in rows], [r["length"] for r in rows]), 4),
             "queried_item_mentioned": mean(r["touched"] for r in rows),
             "shallow_query_assume_failure": mean(r["shallow_same"] for r in rows if r["shallow_same"] is not None),
-            "permutation_errors": sum(not r["permutes"] for r in rows)}
+            "permutation_errors": sum(not r["permutes"] for r in rows),
+            "too_deep_attempts": sum(r["too_deep"] for r in rows)}
 
 
-def main(out):
+def main(out, version="v1"):
+    names = [r.name for r in VERSIONS[version]]
     with Pool() as pool:
         chunks = [range(i, i + 1000) for i in range(0, ORACLE_RUNS, 1000)]
         parts = pool.map(oracle_chunk, chunks)
         regimes = {}
-        for name in REGIMES:
+        raw = audit(version, pool) if version == "v2" else None
+        for name in names:
             n = EPISODES.get(name, DEFAULT_EPISODES)
             regimes[name] = report(name, pool.map(describe, [(name, i) for i in range(n)], chunksize=50))
             print(name, json.dumps(regimes[name]["rules"]), "combined shortcuts",
@@ -164,21 +175,27 @@ def main(out):
     mismatches = sum(p[0] for p in parts)
     limit = round(CHANCE + MARGIN, 4)
     worst = {n: max((r["rules"][k], k) for k in SHORTCUTS) for n, r in regimes.items()}
-    partial = {n: max((r["rules"][k], k) for k in PARTIAL_TRACKERS) for n, r in regimes.items() if n != "W0"}
+    partial = {n: max((r["rules"][k], k) for k in PARTIAL_TRACKERS) for n, r in regimes.items() if REGIMES[n].attempts}
     gates = {
         "1_simulator_agrees": mismatches == 0,
         "2_no_shortcut_above_35": all(v <= limit for v, _ in worst.values()),
         "3_partial_trackers_below_70": all(v < 0.70 for v, _ in partial.values()),
         "4_permutation": all(r["permutation_errors"] == 0 for r in regimes.values()),
     }
+    if raw is not None:
+        gates["5_no_attempt_beyond_the_limit"] = all(not sum(r["too_deep"][k] for k in ("succeeded", "failed"))
+                                                     for r in raw.values())
+        gates["6_limit_not_exercised_in_episodes"] = all(r["too_deep_attempts"] == 0 for r in regimes.values())
     rev = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     dirty = bool(subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True).stdout)
-    result = {"gates": gates, "git_revision": rev, "git_dirty": dirty, "limits": {"shortcut": limit, "partial": 0.70,
+    result = {"version": version, "gates": gates, "git_revision": rev, "git_dirty": dirty, "limits": {"shortcut": limit, "partial": 0.70,
               "partial_calibration": PARTIAL_LIMIT},
               "oracle": {"runs": ORACLE_RUNS, "mismatches": mismatches,
                          "outcomes": {f"{k}/{'ok' if s else 'fail'}": n for (k, s), n in sorted(outcomes.items())}},
               "worst_shortcut": worst, "worst_partial": partial,
-              "calibration_cells": len(json.loads(PATH.read_text())), "regimes": regimes}
+              "calibration_cells": len(json.loads(PATHS[version].read_text())), "regimes": regimes}
+    if raw is not None:
+        result["raw_runs_too_deep"] = {n: r["too_deep"] for n, r in raw.items()}
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(gates, indent=1))
@@ -186,4 +203,4 @@ def main(out):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(*sys.argv[1:]))
