@@ -1,0 +1,88 @@
+{
+ "note": "Training seconds as logged by the trainer (they exclude the suspended period of the GRU run). Validation every 1,000 steps is included; CPU diagnostics ran alongside some runs at the lowest priority. GPU power and memory are sampled every 10 s by nvidia-smi for the whole GPU; energy = mean power x training seconds.",
+ "runs": [
+  {
+   "arm": "POTATO-A",
+   "parameters": 1025024,
+   "steps": 50000,
+   "hours": 1.15,
+   "seconds_per_1000_steps": 82.5,
+   "forward_mmacs_per_example": 151.9,
+   "gpu": "not recorded"
+  },
+  {
+   "arm": "POTATO-B",
+   "parameters": 1025024,
+   "steps": 50000,
+   "hours": 2.55,
+   "seconds_per_1000_steps": 183.9,
+   "forward_mmacs_per_example": 825.1,
+   "gpu": "not recorded"
+  },
+  {
+   "arm": "POTATO-C",
+   "parameters": 1027264,
+   "steps": 50000,
+   "hours": 2.7,
+   "seconds_per_1000_steps": 194.1,
+   "forward_mmacs_per_example": 825.1,
+   "gpu": {
+    "mean_power_w": 59.3,
+    "energy_kwh": 0.16,
+    "peak_memory_used_mib": 3736.0
+   }
+  },
+  {
+   "arm": "Transformer",
+   "parameters": 1108104,
+   "steps": 50000,
+   "hours": 0.22,
+   "seconds_per_1000_steps": 15.8,
+   "forward_mmacs_per_example": 33.6,
+   "gpu": {
+    "mean_power_w": 49.9,
+    "energy_kwh": 0.011,
+    "peak_memory_used_mib": 828.0
+   }
+  },
+  {
+   "arm": "Transformer-L",
+   "parameters": 14595840,
+   "steps": 50000,
+   "hours": 0.79,
+   "seconds_per_1000_steps": 56.6,
+   "forward_mmacs_per_example": 437.3,
+   "gpu": {
+    "mean_power_w": 59.3,
+    "energy_kwh": 0.047,
+    "peak_memory_used_mib": 1876.0
+   }
+  },
+  {
+   "arm": "GRU",
+   "parameters": 1177224,
+   "steps": 50000,
+   "hours": 0.18,
+   "seconds_per_1000_steps": 12.7,
+   "forward_mmacs_per_example": 4.2,
+   "gpu": {
+    "mean_power_w": 31.5,
+    "energy_kwh": 0.006,
+    "peak_memory_used_mib": 760.0
+   }
+  },
+  {
+   "arm": "Transformer+GRU",
+   "parameters": 1021104,
+   "steps": 50000,
+   "hours": 0.25,
+   "seconds_per_1000_steps": 18.1,
+   "forward_mmacs_per_example": 28.2,
+   "gpu": {
+    "mean_power_w": 29.9,
+    "energy_kwh": 0.008,
+    "peak_memory_used_mib": 802.0
+   }
+  }
+ ]
+}

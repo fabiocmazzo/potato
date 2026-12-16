@@ -1,0 +1,64 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-B",
+ "seed": 100,
+ "step": 4000,
+ "device": "cpu",
+ "diagnostic": "depth",
+ "result": {
+  "mean_accuracy": 0.7604000000000001,
+  "depths": {
+   "4": {
+    "accuracy": {
+     "mean": 0.7527,
+     "ci95": 0.0134,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 0.6567,
+     "ci95": 0.029,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.6185,
+     "ci95": 0.0151,
+     "n": 4000
+    }
+   },
+   "5": {
+    "accuracy": {
+     "mean": 0.765,
+     "ci95": 0.0131,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 0.6443,
+     "ci95": 0.0287,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.6507,
+     "ci95": 0.0148,
+     "n": 4000
+    }
+   },
+   "6": {
+    "accuracy": {
+     "mean": 0.7635,
+     "ci95": 0.0132,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 0.6455,
+     "ci95": 0.0277,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.6603,
+     "ci95": 0.0147,
+     "n": 4000
+    }
+   }
+  }
+ }
+}

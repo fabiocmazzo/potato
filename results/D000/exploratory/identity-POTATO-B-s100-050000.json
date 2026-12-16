@@ -1,0 +1,955 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-B",
+ "seed": 100,
+ "step": 50000,
+ "draws": 100,
+ "base_draw": {
+  "4": {
+   "right": 3765,
+   "wrong": 235
+  },
+  "5": {
+   "right": 3507,
+   "wrong": 493
+  },
+  "6": {
+   "right": 3315,
+   "wrong": 685
+  }
+ },
+ "original": {
+  "all": {
+   "first_wrong": {
+    "trajectories": 450,
+    "probability_right": {
+     "mean": 0.1804,
+     "ci95": 0.026,
+     "n": 450
+    },
+    "persistent_error": {
+     "mean": 0.5889,
+     "ci95": 0.0455,
+     "n": 450
+    },
+    "unstable": {
+     "mean": 0.38,
+     "ci95": 0.0449,
+     "n": 450
+    },
+    "resolved": {
+     "mean": 0.0311,
+     "ci95": 0.0161,
+     "n": 450
+    }
+   },
+   "first_right": {
+    "trajectories": 450,
+    "probability_right": {
+     "mean": 0.9672,
+     "ci95": 0.0095,
+     "n": 450
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 450
+    },
+    "unstable": {
+     "mean": 0.14,
+     "ci95": 0.0321,
+     "n": 450
+    },
+    "resolved": {
+     "mean": 0.86,
+     "ci95": 0.0321,
+     "n": 450
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.8757562611111112,
+     "ci95": 0.008980935647082907,
+     "n": 900
+    },
+    "persistent_error": {
+     "mean": 0.06721388888888889,
+     "ci95": 0.005780856157159494,
+     "n": 900
+    },
+    "unstable": {
+     "mean": 0.16840000000000002,
+     "ci95": 0.02821041883963426,
+     "n": 900
+    },
+    "majority_vote": {
+     "mean": 0.8921316666666668,
+     "ci95": 0.00962169846788981,
+     "n": 900
+    },
+    "share_of_variance_between_trajectories": 0.7508625869817538
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 507,
+    "share_at_the_most_common_depth": {
+     "mean": 0.9075,
+     "ci95": 0.0138,
+     "n": 507
+    },
+    "errors_by_depth_of_origin": {
+     "1": 618,
+     "2": 1258,
+     "3": 10058,
+     "4": 15541,
+     "5": 7898,
+     "6": 2988
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": 0.0009,
+      "ci95": 0.0026,
+      "n": 277
+     },
+     "within_correlation": 0.002534086232108956
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": -0.007,
+      "ci95": 0.0036,
+      "n": 277
+     },
+     "within_correlation": -0.033615080076015
+    },
+    "all": {
+     "difference": {
+      "mean": 0.0004,
+      "ci95": 0.0019,
+      "n": 277
+     },
+     "within_correlation": 0.00439855962902358
+    }
+   }
+  },
+  "4": {
+   "first_wrong": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.1692,
+     "ci95": 0.0458,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.6267,
+     "ci95": 0.0777,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.3267,
+     "ci95": 0.0753,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.0467,
+     "ci95": 0.0339,
+     "n": 150
+    }
+   },
+   "first_right": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.9833,
+     "ci95": 0.0137,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.0733,
+     "ci95": 0.0419,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.9267,
+     "ci95": 0.0419,
+     "n": 150
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.935503,
+     "ci95": 0.013187879716296012,
+     "n": 300
+    },
+    "persistent_error": {
+     "mean": 0.036816666666666664,
+     "ci95": 0.004562863631101944,
+     "n": 300
+    },
+    "unstable": {
+     "mean": 0.08821666666666667,
+     "ci95": 0.03964619566427857,
+     "n": 300
+    },
+    "majority_vote": {
+     "mean": 0.9435916666666667,
+     "ci95": 0.01274374373520262,
+     "n": 300
+    },
+    "share_of_variance_between_trajectories": 0.7985386789497076
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 158,
+    "share_at_the_most_common_depth": {
+     "mean": 0.925,
+     "ci95": 0.0222,
+     "n": 158
+    },
+    "errors_by_depth_of_origin": {
+     "1": 139,
+     "2": 828,
+     "3": 6021,
+     "4": 5724
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": 0.0032,
+      "ci95": 0.0051,
+      "n": 70
+     },
+     "within_correlation": 0.013389958627433168
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": -0.0111,
+      "ci95": 0.007,
+      "n": 70
+     },
+     "within_correlation": -0.04207008120936461
+    },
+    "all": {
+     "difference": {
+      "mean": 0.0013,
+      "ci95": 0.0038,
+      "n": 70
+     },
+     "within_correlation": 0.00832754721588687
+    }
+   }
+  },
+  "5": {
+   "first_wrong": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.1567,
+     "ci95": 0.0426,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.6333,
+     "ci95": 0.0774,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.3467,
+     "ci95": 0.0764,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.02,
+     "ci95": 0.0225,
+     "n": 150
+    }
+   },
+   "first_right": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.9571,
+     "ci95": 0.0208,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.1467,
+     "ci95": 0.0568,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.8533,
+     "ci95": 0.0568,
+     "n": 150
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.8584840333333333,
+     "ci95": 0.018942346134321858,
+     "n": 300
+    },
+    "persistent_error": {
+     "mean": 0.07805833333333333,
+     "ci95": 0.009536779763800587,
+     "n": 300
+    },
+    "unstable": {
+     "mean": 0.17131666666666667,
+     "ci95": 0.05068666506035617,
+     "n": 300
+    },
+    "majority_vote": {
+     "mean": 0.8764700000000001,
+     "ci95": 0.020871113405982182,
+     "n": 300
+    },
+    "share_of_variance_between_trajectories": 0.7593180650007654
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 171,
+    "share_at_the_most_common_depth": {
+     "mean": 0.9332,
+     "ci95": 0.0202,
+     "n": 171
+    },
+    "errors_by_depth_of_origin": {
+     "1": 408,
+     "2": 202,
+     "3": 3251,
+     "4": 5843,
+     "5": 3588
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": 0.0002,
+      "ci95": 0.0046,
+      "n": 91
+     },
+     "within_correlation": -0.00894953437007706
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": -0.0022,
+      "ci95": 0.0066,
+      "n": 91
+     },
+     "within_correlation": -0.022180447398536033
+    },
+    "all": {
+     "difference": {
+      "mean": -0.0005,
+      "ci95": 0.0036,
+      "n": 91
+     },
+     "within_correlation": 0.001118257670223082
+    }
+   }
+  },
+  "6": {
+   "first_wrong": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.2152,
+     "ci95": 0.0465,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.5067,
+     "ci95": 0.0803,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.4667,
+     "ci95": 0.0801,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.0267,
+     "ci95": 0.0259,
+     "n": 150
+    }
+   },
+   "first_right": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.961,
+     "ci95": 0.0137,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.2,
+     "ci95": 0.0642,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.8,
+     "ci95": 0.0642,
+     "n": 150
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.83328175,
+     "ci95": 0.013898999870114767,
+     "n": 300
+    },
+    "persistent_error": {
+     "mean": 0.08676666666666669,
+     "ci95": 0.013747537539816003,
+     "n": 300
+    },
+    "unstable": {
+     "mean": 0.2456666666666667,
+     "ci95": 0.05496808832747716,
+     "n": 300
+    },
+    "majority_vote": {
+     "mean": 0.8563333333333333,
+     "ci95": 0.015335819295657239,
+     "n": 300
+    },
+    "share_of_variance_between_trajectories": 0.7125895391420662
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 178,
+    "share_at_the_most_common_depth": {
+     "mean": 0.8672,
+     "ci95": 0.027,
+     "n": 178
+    },
+    "errors_by_depth_of_origin": {
+     "1": 71,
+     "2": 228,
+     "3": 786,
+     "4": 3974,
+     "5": 4310,
+     "6": 2988
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": 0.0001,
+      "ci95": 0.0041,
+      "n": 116
+     },
+     "within_correlation": 0.004512994918468289
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": -0.0083,
+      "ci95": 0.0053,
+      "n": 116
+     },
+     "within_correlation": -0.03732253706681896
+    },
+    "all": {
+     "difference": {
+      "mean": 0.0006,
+      "ci95": 0.0027,
+      "n": 116
+     },
+     "within_correlation": 0.004592994607070429
+    }
+   }
+  }
+ },
+ "orthogonal": {
+  "all": {
+   "first_wrong": {
+    "trajectories": 450,
+    "probability_right": {
+     "mean": 0.1769,
+     "ci95": 0.026,
+     "n": 450
+    },
+    "persistent_error": {
+     "mean": 0.5867,
+     "ci95": 0.0455,
+     "n": 450
+    },
+    "unstable": {
+     "mean": 0.3889,
+     "ci95": 0.0451,
+     "n": 450
+    },
+    "resolved": {
+     "mean": 0.0244,
+     "ci95": 0.0143,
+     "n": 450
+    }
+   },
+   "first_right": {
+    "trajectories": 450,
+    "probability_right": {
+     "mean": 0.9695,
+     "ci95": 0.0094,
+     "n": 450
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 450
+    },
+    "unstable": {
+     "mean": 0.12,
+     "ci95": 0.0301,
+     "n": 450
+    },
+    "resolved": {
+     "mean": 0.88,
+     "ci95": 0.0301,
+     "n": 450
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.8774198000000002,
+     "ci95": 0.008866065737666915,
+     "n": 900
+    },
+    "persistent_error": {
+     "mean": 0.06704666666666667,
+     "ci95": 0.005792588920174133,
+     "n": 900
+    },
+    "unstable": {
+     "mean": 0.1514938888888889,
+     "ci95": 0.026318244280795926,
+     "n": 900
+    },
+    "majority_vote": {
+     "mean": 0.8890177777777779,
+     "ci95": 0.010409699919989404,
+     "n": 900
+    },
+    "share_of_variance_between_trajectories": 0.7647026341306645
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 498,
+    "share_at_the_most_common_depth": {
+     "mean": 0.9113,
+     "ci95": 0.0137,
+     "n": 498
+    },
+    "errors_by_depth_of_origin": {
+     "1": 582,
+     "2": 1267,
+     "3": 10121,
+     "4": 15639,
+     "5": 7825,
+     "6": 2978
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": -0.0,
+      "ci95": 0.0,
+      "n": 271
+     },
+     "within_correlation": -0.004533188054674435
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 271
+     },
+     "within_correlation": 0.012224326269150683
+    },
+    "all": {
+     "difference": {
+      "mean": -0.0,
+      "ci95": 0.0,
+      "n": 271
+     },
+     "within_correlation": -0.00938811442277925
+    }
+   }
+  },
+  "4": {
+   "first_wrong": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.1626,
+     "ci95": 0.0452,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.6267,
+     "ci95": 0.0777,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.3333,
+     "ci95": 0.0757,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.04,
+     "ci95": 0.0315,
+     "n": 150
+    }
+   },
+   "first_right": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.9849,
+     "ci95": 0.0134,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.0533,
+     "ci95": 0.0361,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.9467,
+     "ci95": 0.0361,
+     "n": 150
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.9365585000000002,
+     "ci95": 0.012856808525887406,
+     "n": 300
+    },
+    "persistent_error": {
+     "mean": 0.036816666666666664,
+     "ci95": 0.004562863631101943,
+     "n": 300
+    },
+    "unstable": {
+     "mean": 0.06978333333333334,
+     "ci95": 0.03424977892365387,
+     "n": 300
+    },
+    "majority_vote": {
+     "mean": 0.9365333333333334,
+     "ci95": 0.017629058185735076,
+     "n": 300
+    },
+    "share_of_variance_between_trajectories": 0.8155545930860826
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 154,
+    "share_at_the_most_common_depth": {
+     "mean": 0.9314,
+     "ci95": 0.0208,
+     "n": 154
+    },
+    "errors_by_depth_of_origin": {
+     "1": 119,
+     "2": 862,
+     "3": 6060,
+     "4": 5747
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": -0.0,
+      "ci95": 0.0,
+      "n": 72
+     },
+     "within_correlation": 0.0030476540487348706
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 72
+     },
+     "within_correlation": 0.006234319619854321
+    },
+    "all": {
+     "difference": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 72
+     },
+     "within_correlation": 0.004014106815043043
+    }
+   }
+  },
+  "5": {
+   "first_wrong": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.1561,
+     "ci95": 0.0434,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.62,
+     "ci95": 0.0779,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.3733,
+     "ci95": 0.0777,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.0067,
+     "ci95": 0.0131,
+     "n": 150
+    }
+   },
+   "first_right": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.9586,
+     "ci95": 0.021,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.12,
+     "ci95": 0.0522,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.88,
+     "ci95": 0.0522,
+     "n": 150
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.8596959833333333,
+     "ci95": 0.01917938011327723,
+     "n": 300
+    },
+    "persistent_error": {
+     "mean": 0.076415,
+     "ci95": 0.00960588776748983,
+     "n": 300
+    },
+    "unstable": {
+     "mean": 0.15122333333333332,
+     "ci95": 0.046738577644696966,
+     "n": 300
+    },
+    "majority_vote": {
+     "mean": 0.8764700000000001,
+     "ci95": 0.020871113405982182,
+     "n": 300
+    },
+    "share_of_variance_between_trajectories": 0.7736250539808868
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 168,
+    "share_at_the_most_common_depth": {
+     "mean": 0.9345,
+     "ci95": 0.0201,
+     "n": 168
+    },
+    "errors_by_depth_of_origin": {
+     "1": 396,
+     "2": 182,
+     "3": 3276,
+     "4": 5857,
+     "5": 3568
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": -0.0,
+      "ci95": 0.0,
+      "n": 87
+     },
+     "within_correlation": -0.018748129750942363
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 87
+     },
+     "within_correlation": 0.003966511549506616
+    },
+    "all": {
+     "difference": {
+      "mean": -0.0,
+      "ci95": 0.0,
+      "n": 87
+     },
+     "within_correlation": -0.017030025280474596
+    }
+   }
+  },
+  "6": {
+   "first_wrong": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.2121,
+     "ci95": 0.0461,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.5133,
+     "ci95": 0.0803,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.46,
+     "ci95": 0.08,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.0267,
+     "ci95": 0.0259,
+     "n": 150
+    }
+   },
+   "first_right": {
+    "trajectories": 150,
+    "probability_right": {
+     "mean": 0.9649,
+     "ci95": 0.0128,
+     "n": 150
+    },
+    "persistent_error": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 150
+    },
+    "unstable": {
+     "mean": 0.1867,
+     "ci95": 0.0626,
+     "n": 150
+    },
+    "resolved": {
+     "mean": 0.8133,
+     "ci95": 0.0626,
+     "n": 150
+    }
+   },
+   "whole_set": {
+    "accuracy": {
+     "mean": 0.8360049166666667,
+     "ci95": 0.013202952244887328,
+     "n": 300
+    },
+    "persistent_error": {
+     "mean": 0.08790833333333334,
+     "ci95": 0.01374387038884875,
+     "n": 300
+    },
+    "unstable": {
+     "mean": 0.23347500000000002,
+     "ci95": 0.05363122077339183,
+     "n": 300
+    },
+    "majority_vote": {
+     "mean": 0.85405,
+     "ci95": 0.015128436948232434,
+     "n": 300
+    },
+    "share_of_variance_between_trajectories": 0.725329480698558
+   },
+   "origin_of_errors": {
+    "trajectories_with_5_or_more_errors": 176,
+    "share_at_the_most_common_depth": {
+     "mean": 0.8716,
+     "ci95": 0.0276,
+     "n": 176
+    },
+    "errors_by_depth_of_origin": {
+     "1": 67,
+     "2": 223,
+     "3": 785,
+     "4": 4035,
+     "5": 4257,
+     "6": 2978
+    }
+   },
+   "similarity_in_wrong_minus_right_draws": {
+    "chain": {
+     "difference": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 112
+     },
+     "within_correlation": 0.0016155669970420472
+    },
+    "right_location_against_others": {
+     "difference": {
+      "mean": 0.0,
+      "ci95": 0.0,
+      "n": 112
+     },
+     "within_correlation": 0.02215962141494604
+    },
+    "all": {
+     "difference": {
+      "mean": -0.0,
+      "ci95": 0.0,
+      "n": 112
+     },
+     "within_correlation": -0.011808214925646633
+    }
+   }
+  }
+ },
+ "orthogonal_minus_original": {
+  "all": {
+   "mean": 0.0016635388888888887,
+   "ci95": 0.00149185679792066,
+   "n": 900
+  },
+  "first_wrong": {
+   "mean": -0.0034,
+   "ci95": 0.0032,
+   "n": 450
+  },
+  "first_right": {
+   "mean": 0.0023,
+   "ci95": 0.0017,
+   "n": 450
+  },
+  "4": {
+   "mean": 0.0010555,
+   "ci95": 0.0015187559722798023,
+   "n": 300
+  },
+  "5": {
+   "mean": 0.001211949999999997,
+   "ci95": 0.002822027036451164,
+   "n": 300
+  },
+  "6": {
+   "mean": 0.002723166666666669,
+   "ci95": 0.003124143730964031,
+   "n": 300
+  }
+ }
+}
