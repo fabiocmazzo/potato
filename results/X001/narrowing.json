@@ -1,0 +1,190 @@
+{
+ "step": 10000,
+ "pairs": 200,
+ "a_divergence": {
+  "on": 20.37,
+  "off": 21.305,
+  "diff": -0.9349999999999987,
+  "ci95": [
+   -6.4152499999999995,
+   4.5201249999999975
+  ],
+  "median": {
+   "on": 9.0,
+   "off": 8.0
+  },
+  "never_diverge": {
+   "on": 0.035,
+   "off": 0.035
+  }
+ },
+ "b_forced_js": {
+  "on": 0.007912366596137872,
+  "off": 0.008305745472644049,
+  "diff": -0.00039337887650617645,
+  "ci95": [
+   -0.0005131228545951664,
+   -0.00028620310578753597
+  ]
+ },
+ "c_new_noun_kept": {
+  "on": 0.455,
+  "off": 0.46,
+  "diff": -0.0050000000000000044,
+  "ci95": [
+   -0.065,
+   0.05500000000000005
+  ]
+ },
+ "c_old_noun_kept_reference": {
+  "on": 0.525,
+  "off": 0.515,
+  "diff": 0.010000000000000009,
+  "ci95": [
+   -0.039999999999999925,
+   0.06
+  ]
+ },
+ "d_template_greedy": {
+  "on": 0.005892910755735148,
+  "off": 0.007495154075948137,
+  "diff": -0.0016022433202129887,
+  "ci95": [
+   -0.0023707221848877067,
+   -0.0008112364598289567
+  ]
+ },
+ "e_repetition_greedy": {
+  "on": 0.195,
+  "off": 0.16,
+  "diff": 0.035,
+  "ci95": [
+   -0.034999999999999976,
+   0.105
+  ]
+ },
+ "d_template_sampled": {
+  "on": 0.003639458711486188,
+  "off": 0.0038925177629242132,
+  "diff": -0.0002530590514380252,
+  "ci95": [
+   -0.0007727192777099055,
+   0.0002859466314590192
+  ]
+ },
+ "e_repetition_sampled": {
+  "on": 0.055,
+  "off": 0.065,
+  "diff": -0.010000000000000002,
+  "ci95": [
+   -0.05499999999999999,
+   0.034999999999999996
+  ]
+ },
+ "examples": [
+  {
+   "old": "box",
+   "new": "car",
+   "prompt": "One day, a swan named Sally was very anxious. She had to sort her toys into boxes. She had a big pile of toys and three boxes. One box was for soft toys, one box was for round toys, and one box was for long toys.\nSally's friend, a duck named Danny,",
+   "on_orig": " came to help her. Danny said, \"Sally, can you help me sort my toys? I want to play with them.\" Sally was happy to help Danny. They started to sort the toys together.\nAs they were sorting, a big wind came. The wind blew all the toys away. Sally and Danny were sad. But then, they saw a big pile of toys. They were so happy! They played with the toys and had lots of fun. The wind was not so bad after all.Once upon a time, there was a little girl named Lily. She had a big, soft bed that she loved to sleep on. One day, Lily's mom told her they were going to a party. Lily was very excited and wanted to go to the party",
+   "on_edit": " saw her looking at her toys. Danny said, \"Sally, I want to sort your toys too!\" Sally was happy and said, \"Yes, Danny, let's sort them together!\"\nThey started to sort the toys, but then something unexpected happened. A big wind came and blew all the toys away! Sally and Danny were sad, but they had an idea. They worked together to sort the toys and make a new one.\nSally and Danny worked together and made a new toy. They were not anxious anymore. They learned that working together can solve problems. And they lived happily ever after.Once upon a time, there was a little girl named Lily. She had a big, soft bed that she loved to sleep on. One day, Lily's",
+   "off_orig": " came to help her. Danny said, \"Sally, can you help me sort my toys? I want to make them all neat.\" Sally was happy to help Danny. They started to sort the toys together.\nAs they were sorting, a big wind came and blew all the toys away. Sally and Danny were sad. But then, they saw a big pile of toys in the corner of the room. They were so happy! They started to sort the toys and make new ones.\nSally and Danny worked together to sort the toys. They made a big pile for the toys. They had so much fun! Sally was not anxious anymore. She was happy to have her toys back.\nThe moral of the story is: when you work together, you can",
+   "off_edit": " saw her and said, \"Sally, what are you doing?\" Sally replied, \"I am sorting my toys. I want to sort them too.\" Danny smiled and said, \"I can help you. Let's sort them together.\"\nThey started to sort the toys, but soon they had a big fight. Sally said, \"I want to sort the toys by myself.\" Danny said, \"No, I want to sort the toys by myself.\" They both got very angry and started to fight.\nSuddenly, a big wind came and blew all the toys away. The toys were gone, and the room was empty. Sally and Danny were very sad. They had no more toys to play with. The end.Once upon a time, there was a",
+   "divergence": {
+    "on": 0,
+    "off": 0
+   }
+  },
+  {
+   "old": "ball",
+   "new": "stick",
+   "prompt": "Once upon a time, there was a colorful stage in a big park. On this stage, many kids would play and have fun. One sunny day, a little girl named Lily and her friend, Tom, went to play on the stage.\nAs they played, Lily had a pretty red ball. She loved her",
+   "on_orig": " ball so much that she wanted to keep it. Tom saw the ball and wanted to play too. He asked Lily, \"Can I play with your ball?\" Lily said, \"Yes, but be careful.\"\nTom played with the ball, but he was not careful. He threw the ball too hard, and it hit a big rock. The ball broke into many pieces. Lily was very sad. She said, \"Tom, you broke my ball!\"\nTom felt bad and said, \"I'm sorry, Lily. I didn't mean to break your ball.\" Lily said, \"It's okay, Tom. We can fix it together.\" They worked together to fix the ball, and they were happy again.Once upon a time, there was a little girl named Lily. She",
+   "on_edit": " stick and said, \"Tom, let's play with my stick!\" Tom agreed, and they started to play. They took turns holding the stick and laughing.\nSuddenly, a big wind came and blew the colorful stage away. Lily and Tom were sad. But then, they saw a big bird flying with the flag on its head. The bird had the flag in its beak! The bird dropped the flag and flew away. Lily and Tom were happy again. They continued to play on the stage and had a great day.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved very much. One day, Lily's mom told her they were going to a party. Lily was very excited and wanted to go to the party.",
+   "off_orig": " ball and wanted to keep it. Tom saw Lily and said, \"I want to play with your ball too!\" Lily was happy and said, \"Yes, let's play together!\"\nThey played with the ball on the stage, laughing and having fun. They played until the sun went down. Then, they said goodbye and went home. Lily and Tom were tired but happy. They had a great day on the stage.Once upon a time, there was a little girl named Lily. She had a big, soft teddy bear named Mr. Bear. Lily loved to hug Mr. Bear every day. They were best friends.\nOne day, Lily and Mr. Bear went to the park. They saw a big tree with a hole in it. Lily said, \"Mr.",
+   "off_edit": " stick and said, \"Tom, let's play with my stick!\" Tom agreed, and they started to play. They took turns holding the stick and laughing.\nSuddenly, a big wind came and blew the colorful stage away. Lily and Tom were sad. But then, they saw a big bird flying with the flag in its beak. The bird had taken the flag and flew away. Lily and Tom were happy again. They learned that sharing and playing together was more fun than playing alone.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved to hug. One day, Lily went to the park with her mom. She saw a boy named Tim playing with a ball. Lily wanted to play too, so she asked Tim,",
+   "divergence": {
+    "on": 0,
+    "off": 0
+   }
+  },
+  {
+   "old": "dog",
+   "new": "bear",
+   "prompt": "Lily was a big dog who liked to run and play in the park. She had a lot of friends, like Ben the cat, Max the bird, and Sam the squirrel. But she also had a lot of fleas, who liked to bite and itch her fur. Lily did not like the fleas, but",
+   "on_orig": " she did not like them. She thought they were scary and scary.\nOne day, Lily saw a new dog in the park. He was bigger and had a long tail and a big smile. He looked friendly, but he did not like fleas. He liked to chase and bite and bark. Lily wanted to be friends with him, but she did not know how. She thought he was not nice.\nShe walked up to him and said, \"Hi, I am Lily. Do you want to be my friend?\"\nThe new dog looked at her and wagged his tail. He did not like to be mean. He did not like to be mean. He did not like to be mean. He liked to be alone.\nLily saw that the new dog was sad. She",
+   "on_edit": " she did not want to make them sad.\nOne day, Lily saw a new dog in the park. It was a big, brown dog with a long tail and a long tail. Lily thought the dog was cute and wanted to pet it. She walked up to the dog and said, \"Hello, doggy. Do you want to play with me?\"\nThe dog wagged its tail and barked. Lily smiled and said, \"Hello, doggy. I am Lily. I am a nice dog. I like to play with you. Do you want to play with me?\"\nThe dog barked and wagged its tail. Lily and the dog played with the dog for a long time. They ran, jumped, and rolled in the grass. They had a lot of fun.\nBut",
+   "off_orig": " she did not want to be mean.\nOne day, Lily saw a new dog in the park. He was big and had a long tail. He looked like a cat, but he was not a dog. Lily thought he was a cat, but he was not scared. He wagged his tail and barked at the cat. The cat looked at Lily and started to wag its tail.\nLily was happy to see the cat and the flea. She wanted to play with the cat, but she did not know that the flea was not a cat. The flea was a toy, not a toy, and it was a toy. The cat was not a toy, but a toy that could talk! The cat and the flea became friends, and they played together in the park. Lily was happy",
+   "off_edit": " she did not want to be mean.\nOne day, Lily saw a big, red ball in the park. She wanted to play with it, but she did not know how to share. She asked her friends, the birds, to help her. They all said yes, and they took turns to bite the ball. Lily was happy to share the ball with her friends.\nBut then, a big, mean dog came and took the ball away. The dog ran after the ball, barking and growling. Lily and her friends were scared and ran away. The dog chased them, and they ran and ran, but Lily and her friends could not catch him.\nLily was very sad and cried. She wished she had shared the ball with her friends. She wished she had not tried",
+   "divergence": {
+    "on": 3,
+    "off": 15
+   }
+  },
+  {
+   "old": "box",
+   "new": "dog",
+   "prompt": "Sara and Ben liked to play with chalk on the sidewalk. They had many colors of chalk, but their favorite was blue. They used blue chalk to draw the sky, the sea, and their names.\nOne day, they found a new chalk in their box. It was dull and gray, and it",
+   "on_orig": " had no colors. They wondered what it could do. They decided to draw on the sidewalk with it.\nThey drew a big sun, a house, and a house. They drew a house, a house, a house, and a house. They were very happy with their new chalk.\nBut then, a big dog came. The dog was hungry and wanted to eat them. He saw the chalk and thought it was a toy. He jumped on the sidewalk and bit the chalk. He made a big mess.\nSara and Ben were scared. They did not know what to do. They ran to their mom and dad, who were in the kitchen. They told them what happened.\nTheir mom and dad were not happy. They said the dog was not a",
+   "on_edit": " had no colors. Sara and Ben did not know what it was, but they thought it was pretty. They decided to draw on the sidewalk with the chalk.\nThey drew a big sun, a house, and a house. They were very happy with their chalk. They showed it to their mom and dad, who were very proud of them. They said they were very clever and creative.\nBut then, a big dog came and barked at them. It was a mean dog. It wanted to bite them and bite them. Sara and Ben were scared and ran away. They did not want to play with the dog.\nThey ran after the dog, but it was too fast. It jumped on them and bit them. They screamed and cried. They were very sad and angry",
+   "off_orig": " looked like a dull color. Sara and Ben were very happy. They wanted to draw more pictures with the dull chalk.\nThey took the dull chalk and started to draw. They drew a big sun, a house, and a tree. They drew a house, a house, and a house. They had fun drawing and drawing.\nBut then, their mom came home. She saw the dull chalk and the sad children. She asked them what they were doing. They told her they were drawing a picture of a blue house.\nSara and Ben felt bad. They knew they had done something wrong. They said sorry to their mom. They promised to be more careful next time. They drew a picture of a blue house and a blue house. They drew a big blue house with a blue",
+   "off_edit": " looked like a dull color. Sara and Ben were very happy. They wanted to draw more chalk, so they took turns drawing.\nBut then, a big wind came and blew their chalk away. The chalk flew far away, and the sun came out. Sara and Ben were sad. They wanted their chalk back.\nThey looked for the chalk, but they could not find it. They were very sad. They looked and looked, but the chalk was gone. They did not know what to do.\nThen, they saw a big bird. The bird had the chalk in its beak. The bird flew down and gave the chalk back to Sara and Ben. They were so happy! They thanked the bird and continued to draw with their chalk. They had a lot of fun.Once",
+   "divergence": {
+    "on": 4,
+    "off": 18
+   }
+  },
+  {
+   "old": "bike",
+   "new": "shell",
+   "prompt": "Lily and Sam are friends. They like to play outside. They have bikes with pedals. Pedals are what you push with your feet to make the bike go.\nOne day, they see a big gray cat. The cat is sitting on a wall. It looks at them with green eyes.\n",
+   "on_orig": "\"Hello, cat!\" Lily says. \"Do you want to play with us?\"\nThe cat looks at Lily and Sam. It does not say anything. It looks at them.\n\"Hello, cat,\" Sam says. \"We are your friends. We are your friends. We like to play with pedals. Do you want to play with us?\"\nThe cat nods. It is happy. It likes to play with Lily and Sam. It likes to make them laugh.\n\"Can we play with you?\" the cat asks. \"I like to push pedals too. You can have fun with me.\"\nLily and Sam are happy. They have a new friend. They like to play with pedals. They have fun together.Once upon a time",
+   "on_edit": "\"Hello, cat!\" Lily says. \"Do you want to play with us?\"\nThe cat looks at them. It does not move. It looks at them. It does not move.\n\"Maybe we can be friends,\" Sam says. \"But we have to be nice. We have to be nice.\"\nLily and Sam nod. They are happy. They say, \"Yes, we want to be friends. We have to be nice. We have to be nice.\"\nThe cat nods. It lets them play with the pedals. They have fun.\nBut then, something bad happens. The cat sees a big dog. The dog is angry. It barks at the pedals.\n\"Run!\" Lily and Sam scream. They run",
+   "off_orig": "\"Hello, cat!\" Lily says. \"Do you want to play with us?\"\nThe cat looks at them. It does not say anything. It just looks at them.\n\"Maybe we can play with you,\" the cat says. \"But you have to be careful. The road is not safe.\"\nLily and Sam nod. They are happy to play with the cat. They take turns pushing the pedals. They have fun.\nBut then, the cat sees a big dog. The dog is not nice. It barks at the pedals. The pedals break. The cat falls down.\n\"Ouch!\" Lily and Sam say. They are sad. They have no pedals.\nThe cat is sorry. It says, \"",
+   "off_edit": "\"Hello, cat!\" Lily says. \"Do you want to play with us?\"\nThe cat looks at them. It does not say anything. It just looks at them.\n\"Maybe we can play with you,\" the cat says. \"But you have to be careful. The road is not safe.\"\nLily and Sam nod. They are happy to play with the cat. They take turns pushing the pedals. They have fun.\nBut then, the cat sees a big dog. The dog is not nice. It barks at the pedals. The pedals break. The cat falls down.\n\"Ouch!\" Lily and Sam say. They are sad. They have no pedals.\nThe cat is sorry. It says, \"",
+   "divergence": {
+    "on": 22,
+    "off": 160
+   }
+  },
+  {
+   "old": "tree",
+   "new": "book",
+   "prompt": "One day, a little boy named Tim went to the park. He saw a big tree with a branch that was about to snap. Tim wanted to help the tree, so he ran to his dad. \"Dad, the tree is going to snap! What can we do?\" Tim asked. His dad thought",
+   "on_orig": " for a moment and said, \"Let's try to snap the branch, so the tree can bend and snap.\"\nTim and his dad tried to snap the branch, but it was too hard. They tried and tried, but the branch would not snap. Tim was sad, but his dad had an idea. \"Let's ask the wise old owl for help,\" he said. The owl flew down and looked at the branch.\nThe owl told Tim and his dad that the branch was not snapped, but it was still strong. They all worked together to snap the branch. Tim and his dad were happy, and they thanked the wise old owl. From that day on, they always helped each other and had lots of fun at the park.Once",
+   "on_edit": " for a moment and said, \"Let's try to snap the branch, but it won't go away.\"\nTim and his dad tried to snap the branch, but it was too hard. They tried and tried, but the branch would not snap. They were sad, but they did not give up. They kept trying, and one day, they snapped the branch.\nAs they were leaving the park, a big dog came running to them. The dog wanted to play, but it was too big for the branch. The dog jumped and snapped the branch, and it fell down. Tim and his dad were very happy. They thanked the dog and went home, excited to help their new friend.Once upon a time, there was a little girl named",
+   "off_orig": " for a moment and said, \"Let's try to snap the branch, so the tree can bend and snap.\"\nTim and his dad tried to snap the branch, but it was too hard. They tried and tried, but the branch would not snap. Tim was sad, but his dad said, \"Don't worry, we can try again.\"\nThey tried again, and this time, the branch snapped! Tim was so happy, and he thanked his dad. They went home, and Tim told his dad all about the tree. His dad smiled and said, \"I'm glad we tried, Tim. Now we can do it again!\"Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she",
+   "off_edit": " for a moment and said, \"Let's try to snap the branch, but it won't go away.\"\nTim and his dad tried to snap the branch, but it was too hard. They tried and tried, but the branch would not snap. Tim was sad, but his dad said, \"Don't worry, we can try again.\"\nThey tried again, and this time, the branch snapped! Tim was so happy, and he thanked his dad. They took the book home and put it on the table. Tim and his dad had a fun day at the park.Once upon a time, there was a little girl named Lily. She had a big, soft teddy bear named Mr. Bear. Lily loved to hug Mr. Bear every day. They",
+   "divergence": {
+    "on": 16,
+    "off": 16
+   }
+  },
+  {
+   "old": "train",
+   "new": "fish",
+   "prompt": "Once upon a time, there was a little lion named Leo. Leo loved to play with his friends in the jungle. One day, Leo found a whistle on the ground. He picked it up and blew into it. It made a loud sound like a train. Leo was very happy with his new toy.\nL",
+   "on_orig": "eo wanted to show his friends the whistle. He went to find them, but they were not there. He looked and looked, but they could not find them. Leo was sad and did not know what to do. He wanted to show them his whistle.\nThen, Leo saw a big tree with a hole in it. He thought it would be a good place to hide the whistle. He put the whistle in the hole and covered it with dirt. Then, he went back to his friends and showed them the whistle. They all laughed and played with the whistle. Leo was happy that he found the whistle and made a new friend.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved very much. One day,",
+   "on_edit": "eo wanted to show his friends the whistle. He went to find his friends, the monkey, the bird, and the fish. They all liked the whistle too. They played with the whistle and had lots of fun. But then, something unexpected happened. The whistle blew away all the animals in the jungle!\nLeo and his friends were sad. They did not know what to do. Then, a big elephant came to the jungle. The elephant had a long trunk and could talk! The elephant said, \"I can help you find your whistle!\" Leo and his friends were very happy. They all worked together to find the whistle.\nThe elephant used his long trunk to open the trunk. Leo and his friends were very surprised. They thanked the elephant and played with the whistle",
+   "off_orig": "eo wanted to show his friends the whistle. He ran to his friend, the monkey, and said, \"Look at my whistle! It's so loud!\" The monkey looked at the whistle and said, \"Wow, that's a nice whistle! Can I try it?\" Leo said, \"Yes, you can try it.\"\nLeo blew into the whistle and it made a loud sound. All his friends came to see what was happening. They all laughed and clapped. Leo was so happy that he had found a whistle. He played with his friends all day long, making loud sounds with the whistle.Once upon a time, there was a little girl named Lily. She had a big, soft teddy bear named Mr. Bear. Lily loved to hug Mr. Bear every",
+   "off_edit": "eo wanted to show his friends the whistle. He ran to his friend, the monkey, and said, \"Look at my whistle! It's so pretty!\" The monkey looked at the whistle and said, \"Wow, that's a nice whistle! Can I try it?\" Leo said, \"Yes, you can try it.\"\nLeo blew into the whistle and it made a loud sound. All his friends came to see what was happening. They all laughed and clapped. Leo was so happy that he had found the whistle. He played with his friends all day long, whistling with the whistle.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved very much. One day, Lily's mom told her they",
+   "divergence": {
+    "on": 14,
+    "off": 31
+   }
+  },
+  {
+   "old": "hat",
+   "new": "dog",
+   "prompt": "Lila and Sam were playing in the snow. They made a big snowman with a hat and a scarf. They gave him a carrot nose and two buttons for eyes. They were very happy with their snowman.\n\"Look, our snowman is so original!\" Lila said. \"He is the best snowman in the park.\"",
+   "on_orig": "\n\"Yes, he is!\" Sam said. \"But we have to be careful. He might get hurt.\"\nThey ran to the house and knocked on the door. A lady opened it and smiled.\n\"Hello, children. Do you want to play with us?\" she asked.\n\"Yes, please!\" Lila and Sam said.\n\"Yes, please!\" the lady said. \"I have a surprise for you. Come in, come in!\"\nLila and Sam were curious. They followed the lady to the living room. They saw a big box with a bow on it. It was a present for them.\n\"Wow, this is a present!\" Sam said. \"Can we open it?\"\n\"Sure, you can!\" the lady said. \"But first",
+   "on_edit": "\n\"Yes, he is!\" Sam said. \"But we have to be careful. He might get hurt.\"\nThey ran to the house and knocked on the door. A lady opened it and smiled.\n\"Hello, children. Do you want to play with us?\" she asked.\n\"Yes, please!\" Lila and Sam said.\n\"Yes, please!\" the lady said. \"I have a surprise for you. Come in, come in!\"\nLila and Sam were curious. They followed the lady to the living room. They saw a big box with a bow on it. It was a present for them.\n\"Wow, this is a present!\" Sam said. \"Can we open it?\"\n\"Sure, you can!\" the lady said. \"But first",
+   "off_orig": "\n\"Yes, he is!\" Sam said. \"But we have to be careful. He might get hurt.\"\nThey kept playing with their snowman, pretending to be a family. They had a lot of fun.\nBut then, a big dog came running towards them. The dog was very big and loud. It barked and growled at them.\n\"Help!\" the dog said. \"The dog is too big and scary!\"\nLila and Sam were scared. They tried to run away, but the dog was too fast. The dog caught up with them and bit them. They cried and cried.\nThe dog was very sad. It had no friends. It had no friends. It had no friends. It had no friends.Once upon a time, there was a",
+   "off_edit": "\n\"Yes, he is!\" Sam said. \"But we have to be careful. He might get hurt.\"\nThey kept playing with their snowman, pretending to be a family. They had a lot of fun.\nBut then, a big wind came. It blew the snowman away. The snowman was gone.\nLila and Sam were sad. They looked for the snowman, but they could not find it. They were very sad.\nThen, they saw a big tree. They climbed the tree and found the snowman. They were so happy!\n\"Look, Sam, we found him!\" Lila said. \"He is so big and strong!\"\nThey hugged each other and played with their snowman. They were the best snowman ever.Once upon a time, there was a",
+   "divergence": {
+    "on": 160,
+    "off": 50
+   }
+  }
+ ]
+}

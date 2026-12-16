@@ -1,0 +1,190 @@
+{
+ "step": 10000,
+ "pairs": 200,
+ "a_divergence": {
+  "on": 7.825,
+  "off": 9.18,
+  "diff": -1.3549999999999995,
+  "ci95": [
+   -3.6802499999999996,
+   0.40999999999999925
+  ],
+  "median": {
+   "on": 3.0,
+   "off": 3.0
+  },
+  "never_diverge": {
+   "on": 0.005,
+   "off": 0.02
+  }
+ },
+ "b_forced_js": {
+  "on": 0.012353402256558184,
+  "off": 0.012881998363736784,
+  "diff": -0.0005285961071786003,
+  "ci95": [
+   -0.0006262932943500347,
+   -0.00043709999577913643
+  ]
+ },
+ "c_new_noun_kept": {
+  "on": 0.52,
+  "off": 0.525,
+  "diff": -0.0050000000000000044,
+  "ci95": [
+   -0.05500000000000005,
+   0.04499999999999993
+  ]
+ },
+ "c_old_noun_kept_reference": {
+  "on": 0.54,
+  "off": 0.515,
+  "diff": 0.025000000000000022,
+  "ci95": [
+   -0.025000000000000022,
+   0.07500000000000001
+  ]
+ },
+ "d_template_greedy": {
+  "on": 0.012335966105544303,
+  "off": 0.012658146122465944,
+  "diff": -0.0003221800169216412,
+  "ci95": [
+   -0.0014240798426591872,
+   0.0007398965414105985
+  ]
+ },
+ "e_repetition_greedy": {
+  "on": 0.17,
+  "off": 0.165,
+  "diff": 0.0050000000000000044,
+  "ci95": [
+   -0.05499999999999999,
+   0.065
+  ]
+ },
+ "d_template_sampled": {
+  "on": 0.005723712447860994,
+  "off": 0.006025815270605514,
+  "diff": -0.00030210282274452036,
+  "ci95": [
+   -0.001066058893428256,
+   0.0004073642507907326
+  ]
+ },
+ "e_repetition_sampled": {
+  "on": 0.045,
+  "off": 0.08,
+  "diff": -0.035,
+  "ci95": [
+   -0.08,
+   0.0050000000000000044
+  ]
+ },
+ "examples": [
+  {
+   "old": "toy",
+   "new": "car",
+   "prompt": "Once upon a time, there was a little boy named Tim. Tim loved to play with his toy board. He would",
+   "on_orig": " push it around the room and watch it go round and round. One day, Tim saw a big, round ball in the living room. He wanted to play with it, but he was too small to reach it.\nTim had an idea. He would use his toy board to make a tall tower. He put the board on top of the tower. Then, he pushed the board to the top. The tower started to shake and wobble. Tim was very happy.\nBut then, something unexpected happened. The tower started to shake too! Tim was scared, but he didn't want to fall. He pushed the board harder and harder. The tower shook more and more. Tim fell down and got hurt. He cried and cried. His mom came and hugged him. She told",
+   "on_edit": " push it around the house and make it go fast. One day, Tim's mom told him to be careful with his board board.\nTim played with his board board all day. He pushed it up and down the hills. He was having so much fun! But then, Tim's mom said, \"Tim, you need to be careful with your board board. It is not safe.\"\nTim did not listen to his mom. He kept playing with his board board. He pushed it too hard and it broke. Tim was very sad. He knew he should have listened to his mom.\nThe moral of the story is to always listen to your mom and be careful with your things.Once upon a time, there was a little girl named Lily. She had a big,",
+   "off_orig": " push it around the room and watch it go round and round. One day, Tim's mom told him that they were going to the park. Tim was very excited.\nAt the park, Tim saw a big dog. The dog was very friendly. Tim wanted to play with the dog, so he started to push the dog. The dog was very happy. Tim and the dog played together. They had a lot of fun.\nBut then, the dog did something bad. It took Tim's board and ran away. Tim was very sad. He looked for the board, but he could not find it. Tim's mom saw him and said, \"Don't worry, Tim. We will find the board.\" They looked and looked, but they could not find the board.\nThen",
+   "off_edit": " push it around the room and make it go fast. One day, Tim's mom told him to be careful with his board board. She said it was important to be careful and not break it.\nTim did not listen to his mom. He pushed the board harder and harder. The board went zoom, zoom, zoom! Tim was so happy. He played with his car board all day long. He did not want to break it.\nBut then, Tim's mom saw the board board. She was not happy. She told Tim that it was not safe. She said that it was important to be careful and listen to her mom. Tim felt sad and said sorry. He promised to be more careful and listen to his mom. From that day on, Tim always listened to his mom",
+   "divergence": {
+    "on": 4,
+    "off": 6
+   }
+  },
+  {
+   "old": "tree",
+   "new": "stick",
+   "prompt": "One day, a little boy named Tim went to the park with his mom. He saw a big tree with a swing",
+   "on_orig": ". Tim wanted to play on the swing, but he was too small. His mom said, \"Don't worry, Tim. I will help you.\"\nTim's mom helped him get on the swing. Tim was very happy. He swung back and forth, higher and higher. Then, he saw a little girl named Sue. Sue was sad because she lost her toy. Tim wanted to help Sue.\nTim said, \"Sue, I will help you find your toy.\" They looked and looked, but they could not find it. Then, Tim had an idea. He said, \"Sue, let's ask the big tree for help.\" They went to the big tree and found Sue's toy. Sue was happy, and they all played together. Tim was happy too, because",
+   "on_edit": ". Tim wanted to play on the swing, but his mom said, \"No, Tim. It's not safe.\"\nTim was sad, but he listened to his mom. He went to the swing and started to swing back and forth. He was having so much fun. But then, he saw a big dog. The dog was barking and running. Tim was scared, but he wanted to play with the dog.\nTim's mom saw him and said, \"Tim, don't be scared. The dog is just playing. He is not bad.\" Tim felt better and went to play on the swing. He had a great day at the park.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved very much.",
+   "off_orig": ". Tim wanted to play on the swing, but he was too small. He felt sad.\nTim's mom saw him and said, \"Don't worry, Tim. I will help you.\" She took a long stick and tried to push the swing. But the stick was too big and heavy for Tim. He felt helpless.\nThen, a nice girl named Sue came to the park. She saw Tim and his mom. Sue said, \"I can help you, Tim.\" She took a long stick and tried to push the swing. But the stick was too heavy.\nSue said, \"I can help you, Tim.\" She held the stick and pushed the swing. Tim was happy. He said, \"Thank you, Sue!\" They both played on the swing together.\n",
+   "off_edit": ". Tim wanted to play on the swing, but his mom said, \"No, Tim. The swing is not safe for you.\"\nTim was sad, but he listened to his mom. He went to the swing and started to swing back and forth. He was having so much fun! But then, he saw a big dog. The dog was barking and running towards him. Tim was scared, but he wanted to be brave.\nTim's mom saw him and said, \"Don't worry, Tim. The dog is just playing. He is not bad. He just wants to play.\" Tim felt better and they both played on the swing together. They had a great time and became friends.Once upon a time, there was a little girl named Lily. She had a big",
+   "divergence": {
+    "on": 10,
+    "off": 10
+   }
+  },
+  {
+   "old": "cat",
+   "new": "bear",
+   "prompt": "One day, a cat and a dog were playing. They saw a screen with a big red button. The screen had",
+   "on_orig": " a picture of a cat and a dog. The cat said, \"I want to play with the screen too!\"\nThe dog said, \"No, I want to play with the screen!\" They both wanted to play with the screen. They did not know what to do. They both wanted to play with the screen.\nThen, a big bird came and took the screen away. The cat and the dog were sad. They did not know what to do. They wanted to play with the screen, but they did not know how.\nThen, a nice bird saw them. The bird said, \"I can help you play with the screen. But first, you must share the screen with the cat.\" The cat and the dog agreed. They played with the screen together and had lots",
+   "on_edit": " a picture of a cat on it. The bear said, \"Let's play with the button!\"\nThe dog said, \"No, let's play with the button!\" They both wanted to play with the button, but they could not agree. They started to fight over the button.\nA wise old owl saw them fighting. He said, \"Stop fighting! You can both play with the button.\" The bear and the dog stopped fighting. They looked at the owl and said, \"Okay, we can play with the button.\"\nThey played with the button and had lots of fun. They learned that sharing is better than fighting. They became good friends and played together every day.Once upon a time, there was a little girl named Lily. She had a big, soft",
+   "off_orig": " a picture of a cat and a dog. The cat was very happy and wanted to play too.\nThe cat said, \"Let's play with the button!\" The dog agreed, and they started to play. They pushed the button and it made a loud noise. The cat and the dog were very surprised.\nSuddenly, the screen started to shake. The cat and the dog were scared. They did not know what to do. Then, the screen stopped shaking. The cat and the dog looked at each other and said, \"Let's go outside and play!\"\nThey ran outside and played with the button. They pushed it and watched it move. They had so much fun! They were not scared anymore. They were happy to have found the button and the screen.Once",
+   "off_edit": " a picture of a cat on it. The bear said, \"Let's play with the button!\"\nThe dog said, \"No, let's play with the button!\" But the bear did not listen. He pushed the button and the screen started to shake. The bear was scared and said, \"What do we do?\"\nThe dog said, \"I don't know. Let's go ask Mom.\" So they went to find Mom. Mom was in the kitchen. The bear and the dog went to the kitchen.\nMom said, \"I told you to be careful. The button is not for playing.\" The bear and the dog were happy. They went back to the screen and played with the button. They had a lot of fun.Once upon a time, there was",
+   "divergence": {
+    "on": 5,
+    "off": 5
+   }
+  },
+  {
+   "old": "dog",
+   "new": "cat",
+   "prompt": "Lily was a big dog who liked to run and play in the park. She had a lot of friends, like Ben",
+   "on_orig": " the cat and Lily the cat. They liked to chase each other and bark at each other.\nOne day, Lily saw a new dog in the park. He was big and brown and had a long tail. He looked friendly and friendly, but he was not. He liked to chase balls and bark at other dogs. Lily wanted to be friends with him, so she ran after him.\n\"Hi, I'm Lily. Do you want to play with me?\" she asked.\n\"Hi, I'm Ben. I'm new here. Do you want to play with me?\" he asked.\nLily was happy and wagged her tail. She liked Ben. He was friendly and liked to play with her.\n\"Sure, I'm Lily. Let's play together. We can",
+   "on_edit": " the dog and Lily the cat. They liked to chase each other and have fun.\nOne day, Lily saw a new boy in the park. He had a red hat and a blue shirt. He looked very nice and friendly. Lily wanted to be his friend and play with him. She walked up to him and said, \"Hi, I am Lily. Do you want to play with me?\"\nThe boy looked at Lily and smiled. He said, \"Hi, I am Tom. I am new here. I have a lot of friends. Do you want to play with me?\"\nLily nodded and said, \"Yes, I want to play with you. What do you want to play?\"\nTom said, \"I want to play with you. You are very nice and",
+   "off_orig": " the cat and Lily the cat. They liked to run and chase each other and bark at each other.\nOne day, Lily saw a new dog in the park. It was a big, red ball. Lily wanted to play with it, but she was scared. She thought the ball was too big and too small. She thought the ball was too big and too small for her.\nLily had an idea. She ran to the big, red ball and pushed it with her nose. The ball started to roll and roll. Lily was happy and ran after the ball. She wanted to play with it all day.\nBut then, something unexpected happened. The big, red ball rolled too fast and hit a tree. The tree shook and fell down. Lily was scared and ran away.",
+   "off_edit": " the dog and Lily the cat. They liked to chase each other and play with their toys.\nOne day, Lily saw a new boy in the park. He was a little boy who liked to run and jump. He looked at Lily and Ben and said, \"Hi, I'm Ben. Do you want to play with me?\"\nLily was scared of Ben, but she wanted to be his friend. She said, \"No, I don't want to play with you. I'm scared of you.\"\nBen felt sad and walked away. Lily felt bad for him and wanted to help him. She thought of a plan. She said, \"Let's play a game. We can run and jump and have fun. We can be friends and play together.\"\nLily thought about",
+   "divergence": {
+    "on": 1,
+    "off": 1
+   }
+  },
+  {
+   "old": "cat",
+   "new": "shell",
+   "prompt": "Once upon a time, there was a fat cat and a thin dog. They were friends, but sometimes they would quarrel",
+   "on_orig": ". One day, they were playing in the park when they saw a big box. They both wanted to see what was inside.\nThe fat cat said, \"Let's open it!\" The thin dog agreed, and they both tried to open the box. But it was too hard for them. They both wanted to open it, but they could not.\nThen, a little bird came and said, \"I can help you open the box.\" The fat cat and the thin dog were surprised. They did not know birds could talk. The bird flew up and opened the box. Inside, they found a big, shiny ball. The fat cat and the thin dog were very happy. They played with the ball all day and forgot about quarreling.Once upon a time, there was",
+   "on_edit": ". One day, they were playing in the park when they saw a big, shiny rock.\nThe fat shell said, \"I want to be the king of the rocks!\" The dog said, \"No, I want to be the king!\" They both got very mad at each other. They did not want to share the rock.\nA wise old turtle saw them and said, \"Why don't you both be friends and share the rock?\" The fat shell and the thin dog thought it was a good idea. They stopped quarreling and started to share the rock. They became friends and played together in the park.Once upon a time, there was a little girl named Lily. She had a big, soft bed that she loved to sleep in. One day, Lily's mom",
+   "off_orig": ". One day, they were playing in the park when they saw a big box. They both wanted to see what was inside.\nThe fat cat said, \"Let's open it!\" The thin dog agreed, and they both opened the box. Inside, they found a big, shiny ball. They were so happy and started to play with the ball.\nBut then, a big bird came and took the ball away. The fat cat and the thin dog were sad. They looked at each other and said, \"We should have shared the ball. It is more fun to play together.\"\nThe big bird thought for a moment and said, \"I am sorry, I was just playing. I should have shared the ball with you.\" The fat cat and the thin dog agreed. They",
+   "off_edit": ". One day, they were playing in the garden when they saw a big, shiny rock. The rock was very pretty and they both wanted to play with it.\nThe fat shell and the thin dog started to quarrel. They pulled and pushed the rock, but it did not move. They were very sad and did not know what to do. Then, a wise old turtle came by and saw them fighting.\nThe turtle said, \"Why are you quarreling? You can both play with the rock and the thin dog. They can be friends and have fun together.\" The fat shell and the thin dog thought about it and agreed. They stopped quarreling and started to play with the rock.\nThey took turns playing with the rock and the thin dog and the thin dog. They had",
+   "divergence": {
+    "on": 15,
+    "off": 9
+   }
+  },
+  {
+   "old": "dog",
+   "new": "toy",
+   "prompt": "One day, a boy named Tim and his dog, Spot, went to the park. They saw a big truck.",
+   "on_orig": " The truck was loading many things. Tim and Spot were very excited.\nTim said, \"Let's load the truck and go to the park!\" Spot barked and wagged his tail. They put the truck in the truck and drove to the park.\nAt the park, they saw a girl named Sue. Sue was sad. Tim asked, \"Why are you sad?\" Sue said, \"I lost my toy.\" Tim and Spot wanted to help Sue.\nTim and Spot looked for the toy. They found it under a tree. Sue was happy. She said, \"Thank you, Tim and Spot!\" They all played together and had a fun day at the park.Once upon a time, there was a little girl named Lily. She had a big, soft bed that she",
+   "on_edit": " The truck was very big and loud. Tim and Spot wanted to play with the truck.\nTim said, \"Let's play with the truck!\" Spot barked and wagged his tail. They played with the truck for a long time. They were having so much fun.\nThen, a girl named Sue came to the park. She saw Tim and Spot playing with the truck. Sue said, \"Can I play too?\" Tim and Spot said, \"Yes, come play with us!\" They all played together and had a great time.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved very much. One day, Lily's mom told her they were going to a party. Lily was very excited and wanted to go to the",
+   "off_orig": " The truck was loading many things. Tim and Spot were very excited.\nTim said, \"Let's load the truck and go to the park!\" Spot barked and wagged his tail. They put the truck in the truck and drove to the park.\nAt the park, they saw a man. The man was selling ice cream. Tim and Spot were very happy. They said, \"Thank you!\" to the man.\nThe man smiled and said, \"You're welcome. Have fun!\" Tim and Spot ran to the truck. They loaded the truck with ice cream and went to the park. They had a great day.Once upon a time, there was a little girl named Lily. She had a big, soft teddy bear named Mr. Bear. Lily loved",
+   "off_edit": " The truck was very big and loud. Tim and Spot wanted to play with the truck.\nTim said, \"Let's go to the truck and play with the truck.\" Spot barked and wagged his tail. They went to the truck and started to play. They were having so much fun.\nSuddenly, the truck stopped. Tim and Spot were scared. They did not know what to do. Then, a man came and said, \"I can help you.\" The man took Tim and Spot to a safe place. The man said, \"I will take you to the park.\"\nTim and Spot were happy. They went to the park and played with the truck. They had a great day. The man said, \"Thank you for helping me. I am a magic man. I",
+   "divergence": {
+    "on": 3,
+    "off": 3
+   }
+  },
+  {
+   "old": "tree",
+   "new": "fish",
+   "prompt": "One day, a little boy named Tim went to the park. He saw a big tree with a branch that was about",
+   "on_orig": " to fall. Tim wanted to climb the tree, but he was too small. He felt sad.\nA girl named Sue saw Tim and asked, \"Why are you sad?\" Tim said, \"I want to climb the tree, but I can't.\" Sue had an idea. She said, \"Let's ask the wise old owl for help.\"\nThey went to the wise old owl. The owl said, \"I can help you climb the tree. Just hold on tight and you will be safe.\" Tim and Sue were happy. They climbed the tree together.\nWhen they reached the top, they saw a big, shiny thing. It was a big, shiny key. Tim and Sue were very surprised. They took the key and opened the door.\nInside the tree, they",
+   "on_edit": " to fall. Tim wanted to help the fish, so he tried to catch it. But the fish was too fast and did not come down.\nTim saw a girl named Sue. Sue was sad because she lost her toy. Tim wanted to help Sue, so he said, \"Let's look for your toy together!\" They looked and looked, but they could not find the toy.\nThen, Tim had an idea. He said, \"Let's ask the big fish to help us find your toy.\" They went to the big fish and asked, \"Can you help us find the toy?\" The big fish said, \"Yes, I can help you.\" They all looked and looked, but they could not find the toy.\nThen, they saw a big bird with the toy in",
+   "off_orig": " to fall. Tim wanted to climb the tree, but he was too small. He felt sad and sat down on the grass.\nA girl named Sue saw Tim and walked over. She asked, \"Why are you sad?\" Tim said, \"I want to climb the tree, but I can't.\" Sue smiled and said, \"I can help you. Let's try together.\"\nTim and Sue tried to climb the tree. They held hands and climbed higher and higher. They were very happy. They reached the top and looked at the sky. They saw the sun and the clouds. They felt like they were flying.\nTim and Sue said, \"We did it! We climbed the tree!\" They laughed and played in the park. They had a lot of fun. Tim and",
+   "off_edit": " to fall. Tim wanted to help the fish, so he tried to catch it. But the fish was too fast and flew away.\nTim was sad and asked his mom, \"Mom, can you help me catch the fish?\" His mom said, \"Yes, Tim. Let's go to the pond and look for the fish.\"\nAt the pond, Tim and his mom looked and looked. They saw a big fish that was stuck in a net. Tim's mom said, \"We can help the fish, Tim.\" They found a long stick and tried to pull the net.\nBut the net was too heavy for the fish. Tim and his mom tried to pull the net, but it was too hard. They tried and tried, but the net was still stuck.\nFinally",
+   "divergence": {
+    "on": 6,
+    "off": 6
+   }
+  },
+  {
+   "old": "dog",
+   "new": "box",
+   "prompt": "Once upon a time, there was a little adorable dog named Toby. Toby loved to play with his red ball",
+   "on_orig": ". One day, Toby saw a big tree with a hole in it. He thought it would be fun to play with his ball near the tree.\nToby tried to get his ball, but he was too small. He felt sad and sat down under the tree. Toby's friend, a little bird named Chirpy, saw him and asked, \"Why are you sad, Toby?\"\nToby told Chirpy about the big tree with the red ball. Chirpy wanted to help Toby. Chirpy flew up and got the ball for Toby. They played together and had lots of fun. Toby was happy again, and Chirpy was happy too. They learned that when you help your friends, you can do big things.Once upon a time, there was a little girl",
+   "on_edit": " all day long. One day, Toby's friend, a little girl named Lily, came to play with him.\nLily said, \"Toby, let's play with my red ball!\" Toby was happy and said, \"Yes, let's play!\" They played and played, having lots of fun. But then, Toby's red ball rolled into the room.\nToby and Lily looked for the ball, but they could not find it. They were sad and did not know what to do. Then, Toby had an idea. He said, \"Let's ask the wise old owl for help!\"\nThe wise old owl looked at the red ball and said, \"I know where it is! Follow me!\" So, Toby and Lily went to the",
+   "off_orig": ". One day, Toby saw a big tree with a hole in it. He thought it would be fun to play with his ball in the hole.\nToby tried to get his ball out of the hole, but he could not. He felt sad and did not know what to do. Then, a friendly bird saw Toby and wanted to help. The bird flew down and picked up Toby with its beak.\nThe bird put the ball in the hole and gave it to Toby. Toby was so happy and wagged his tail. He thanked the bird and they became good friends. From that day on, Toby and the bird played together in the big tree.Once upon a time, there was a little girl named Lily. She had a big, soft pillow",
+   "off_edit": " all day long. One day, Toby saw a big tree and wanted to play with his ball.\nToby tried to reach the ball, but he was too small. He asked his friend, a tall giraffe, for help. The giraffe said, \"I can help you, Toby. I will lift you up and you can play with the ball.\"\nToby was very happy. He climbed the tree and got the ball. He played with it all day long. Toby and the giraffe had so much fun together. They were the best of friends.Once upon a time, there was a little girl named Lily. She had a big, soft pillow that she loved very much. One day, Lily's mom told her they were going",
+   "divergence": {
+    "on": 0,
+    "off": 0
+   }
+  }
+ ]
+}

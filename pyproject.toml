@@ -10,6 +10,9 @@ dependencies = [
 
 [dependency-groups]
 dev = ["pytest"]
+x001 = [
+    "tokenizers<1",
+]
 
 [build-system]
 requires = ["hatchling"]
