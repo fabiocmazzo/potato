@@ -15,7 +15,7 @@ import torch.nn.functional as F
 from tokenizers import Tokenizer
 
 sys.path.insert(0, str(Path(__file__).parent))
-from model import PotatoBLM  # noqa: E402
+from arches import build, extras, modes  # noqa: E402
 
 PRONOUNS = {"he", "she", "him", "her", "his", "hers", "they", "them", "their", "it", "its"}
 CLASSES = ("name_first", "name_later", "pronoun", "other")
@@ -64,7 +64,7 @@ def classify(tok, ids):
 
 def load(ckpt, device):
     ck = torch.load(ckpt, map_location=device, weights_only=False)
-    model = PotatoBLM(context=ck["cfg"]["context"]).to(device)
+    model = build(ck["cfg"].get("arch", "b-lm"), context=ck["cfg"]["context"]).to(device)
     model.load_state_dict(ck["model"])
     return model.eval(), ck["step"]
 
@@ -87,7 +87,7 @@ def first_story(x):
 def losses(model, tok, x, device, b=32):
     """Mean loss by token class and slot mode, over the first story of each window."""
     gen = torch.Generator(device=device).manual_seed(7)
-    total = {m: defaultdict(float) for m in ("on", "off", "other")}
+    total = {m: defaultdict(float) for m in modes(model)}
     count = defaultdict(int)
     lengths = first_story(x)
     for i in range(0, len(x), b):
@@ -129,8 +129,10 @@ def binding(model, tok, x, device, b=32):
         # writes: B, C, H, N, L -> weight of each slot on each token, averaged over heads
         w = info["writes"].float().mean(2)                                      # B, C, N, L
         w = w.permute(0, 2, 1, 3).flatten(2).cpu().numpy()                     # B, N, T
-        r = torch.stack(info["reads"]).float().mean((0, 3))                     # B, C, L, N
-        r = r.flatten(1, 2).cpu().numpy()                                       # B, T, N
+        r = None                                                                # no content reads (X002-B)
+        if info["reads"]:
+            r = torch.stack(info["reads"]).float().mean((0, 3))                 # B, C, L, N
+            r = r.flatten(1, 2).cpu().numpy()                                   # B, T, N
         for k in range(len(xb)):
             n = lengths[i + k]
             _, name = classify(tok, x[i + k, :n + 1].tolist())
@@ -148,7 +150,7 @@ def binding(model, tok, x, device, b=32):
                     if len(examples) < 20:
                         examples.append({"name": nm, "slots": [s for _, s in marks]})
                 # Read: predicting a later mention at p + 1, from position p, of a name written in an earlier chunk.
-                for p, _ in marks:
+                for p, _ in (marks if r is not None else []):
                     q = p - 1
                     earlier = [s for pp, s in marks if pp // chunk < q // chunk]
                     if q < 0 or not earlier:
@@ -256,7 +258,7 @@ def main():
     x = windows(a.data, a.windows, seed=2026)
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    result = {"step": step, "gates": model.gates(), "windows": a.windows,
+    result = {"step": step, **extras(model), "windows": a.windows,
               "losses": losses(model, tok, x, device),
               "binding": binding(model, tok, x, device),
               "transplant": transplant(model, tok, x, device)}

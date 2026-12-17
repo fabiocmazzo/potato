@@ -14,7 +14,7 @@ import torch
 import torch.nn.functional as F
 
 sys.path.insert(0, str(Path(__file__).parent))
-from model import PotatoBLM  # noqa: E402
+from arches import build, extras, modes  # noqa: E402
 
 
 class Windows:
@@ -50,7 +50,7 @@ def evaluate(model, valid, device, batches=16, b=64):
     gen = torch.Generator(device=device).manual_seed(12345)
     out = {}
     xs = [valid.batch(rng, b, device) for _ in range(batches)]
-    for mode in ("on", "off", "other"):
+    for mode in modes(model):
         total = 0.0
         for x in xs:
             with torch.autocast(device.type, torch.bfloat16):
@@ -65,6 +65,7 @@ def main():
     p.add_argument("--data", required=True)
     p.add_argument("--out", required=True)
     p.add_argument("--seed", type=int, default=100)
+    p.add_argument("--arch", default="b-lm", choices=("b-lm", "b-lm-bias", "b-lm-bias-only"))
     p.add_argument("--steps", type=int, default=10_000)
     p.add_argument("--batch", type=int, default=64)
     p.add_argument("--lr", type=float, default=1e-3)
@@ -74,14 +75,14 @@ def main():
     p.add_argument("--bench", type=int, default=0, help="time this many steps and stop, saving nothing")
     a = p.parse_args()
     cfg = dict(steps=a.steps, batch=a.batch, lr=a.lr, min_lr=a.lr / 10, warmup=500, wd=0.1, seed=a.seed,
-               context=512)
+               context=512, arch=a.arch)
 
     device = torch.device("cuda")
     torch.backends.cuda.matmul.allow_tf32 = True
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     torch.manual_seed(a.seed)
-    model = PotatoBLM(context=cfg["context"]).to(device)
+    model = build(cfg["arch"], context=cfg["context"]).to(device)
     decay = [p for n, p in model.named_parameters() if p.dim() >= 2]
     other = [p for n, p in model.named_parameters() if p.dim() < 2]
     opt = torch.optim.AdamW([{"params": decay, "weight_decay": cfg["wd"]}, {"params": other, "weight_decay": 0}],
@@ -135,7 +136,7 @@ def main():
         if step % 50 == 0:
             dt = time.time() - t0
             row = {"step": step, "loss": loss.item(), "grad_norm": norm.item(), "lr": rate(step, cfg),
-                   "tokens_per_s": seen / dt, "gates": model.gates()}
+                   "tokens_per_s": seen / dt, **extras(model)}
             if step % a.eval_every == 0:
                 row.update(evaluate(model, valid, device))
             t0, seen = time.time(), 0
