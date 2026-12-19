@@ -1,0 +1,1229 @@
+{
+ "data": "data/K1/pilot-g3-audit",
+ "manifest": {
+  "seed": 3,
+  "stories": 200000,
+  "c_stories": 40000,
+  "probes_per_type": 1000,
+  "rates": {
+   "r01": 0.01,
+   "r05": 0.05
+  },
+  "sha256": {
+   "D-N": "38e4dff932b4d9f1593df7fa6767c0b940062d282ae6dd1561101e16e5e737a3",
+   "D-main-r01": "bc1adde5326827db8e9d4e4a40e09501a0ea9a02c85e73f4e777aea483d79282",
+   "D-F-r01": "9bc4a8621767cac6feadcd072c56c01dd3299186a79bf6a102adda77a4e6f0e0",
+   "D-main-r05": "70579ba6aa7fcbed15cedd50b2b7735927356f74a0709bd2cecaec31c480dbb2",
+   "D-F-r05": "ba2337eddec62d0bcbf81009310cd28f7c68379da1d021fbe22cfb66091d2097",
+   "C-N": "bc1153ae97d936fb73d41df5e14fbcbcdf912d3d2cdbf248878f1357bff176d7",
+   "C-main-r01": "0c1d481a65bf0997918fb878eb28c07afdb6f84fb442797ac41964bdc28bb3e8",
+   "C-F-r01": "3b62a7e69d7ee3572146bbbb76e96588232fa7a01385a15dea15e523fae9f454",
+   "C-main-r05": "e56fc5d85d420efb0e9a8bd689ad87477c86e03ff275e7b1032d29f02e383f55",
+   "C-F-r05": "e93cdd2d41a0bdcf005f82401d7a586f33f4d0d5e844ddfd582f8c470b4c55a6",
+   "probes": "449a0d9ece7a7f6548368b10f718e2498c71403b605c6d1e1f57fddfbf92e3b1"
+  }
+ },
+ "G1": {
+  "story_errors": {
+   "D-main-r01": 0,
+   "D-main-r05": 0,
+   "D-N": 0,
+   "D-F-r01": 0,
+   "D-F-r05": 0,
+   "C-main-r01": 0,
+   "C-main-r05": 0,
+   "C-N": 0,
+   "C-F-r01": 0,
+   "C-F-r05": 0
+  },
+  "examples": {},
+  "self_test": {
+   "injected": {
+    "outcome": 3000,
+    "tail": 1274,
+    "descriptor": 1474
+   },
+   "caught": {
+    "outcome": 3000,
+    "tail": 1274,
+    "descriptor": 1474
+   }
+  },
+  "probe_errors": 0,
+  "probe_error_examples": [],
+  "pass": true
+ },
+ "G12": {
+  "determined_items": 7000,
+  "mismatches": 0,
+  "examples": [],
+  "pass": true
+ },
+ "G2": {
+  "r01": {
+   "seeds": [
+    {
+     "seed": 1,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 2,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 3,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 4,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 5,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 6,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 7,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 8,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 9,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    },
+    {
+     "seed": 10,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.02
+    }
+   ],
+   "distinct_M_orders": 10
+  },
+  "r05": {
+   "seeds": [
+    {
+     "seed": 1,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 2,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 3,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 4,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 5,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 6,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 7,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 8,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 9,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    },
+    {
+     "seed": 10,
+     "identical_multiset": true,
+     "tokens": {
+      "RE": 11512657,
+      "ER": 11512657,
+      "M": 11512657
+     },
+     "RE_first_half_exceptions": 0,
+     "ER_second_half_exceptions": 0,
+     "blocks_swapped": true,
+     "B_density": 0.1
+    }
+   ],
+   "distinct_M_orders": 10
+  },
+  "C_sha256": {
+   "C-N": "bc1153ae97d936fb73d41df5e14fbcbcdf912d3d2cdbf248878f1357bff176d7",
+   "C-main-r01": "0c1d481a65bf0997918fb878eb28c07afdb6f84fb442797ac41964bdc28bb3e8",
+   "C-F-r01": "3b62a7e69d7ee3572146bbbb76e96588232fa7a01385a15dea15e523fae9f454",
+   "C-main-r05": "e56fc5d85d420efb0e9a8bd689ad87477c86e03ff275e7b1032d29f02e383f55",
+   "C-F-r05": "e93cdd2d41a0bdcf005f82401d7a586f33f4d0d5e844ddfd582f8c470b4c55a6"
+  },
+  "pass": true
+ },
+ "G3": {
+  "r01": {
+   "exception_rate_D": 0.01,
+   "exception_rate_C": 0.01,
+   "exception_vs_rule_homogeneity": {
+    "agents": {
+     "chi2": 0.7349065841357383,
+     "df": 1,
+     "p": 0.3912973821422321,
+     "max_abs_diff_pp": 0.8670033670033661
+    },
+    "designated_kind": {
+     "chi2": 0.006198617809357079,
+     "df": 3,
+     "p": 0.9998704451631565,
+     "max_abs_diff_pp": 0.06734006734006592
+    },
+    "distractors": {
+     "chi2": 2.7926379418600047,
+     "df": 3,
+     "p": 0.42471327727494856,
+     "max_abs_diff_pp": 1.3783670033670008
+    },
+    "event_action": {
+     "chi2": 6.041967229806879,
+     "df": 4,
+     "p": 0.19603598064546843,
+     "max_abs_diff_pp": 0.7856076256706063
+    },
+    "form": {
+     "chi2": 0.05196264281565609,
+     "df": 2,
+     "p": 0.9743532889864959,
+     "max_abs_diff_pp": 0.2129629629629648
+    },
+    "individuals": {
+     "chi2": 1.5233878224127329,
+     "df": 2,
+     "p": 0.4668749121755398,
+     "max_abs_diff_pp": 0.8564814814814831
+    },
+    "template:action:floor": {
+     "chi2": 0.10131854733534844,
+     "df": 2,
+     "p": 0.9506025106658224,
+     "max_abs_diff_pp": 0.43780140811355284
+    },
+    "template:action:sun": {
+     "chi2": 2.8055337983791557,
+     "df": 2,
+     "p": 0.24591559807195643,
+     "max_abs_diff_pp": 2.187969273154544
+    },
+    "template:action:throw": {
+     "chi2": 0.32656970877767916,
+     "df": 2,
+     "p": 0.8493492131013521,
+     "max_abs_diff_pp": 0.7303659389609751
+    },
+    "template:action:water": {
+     "chi2": 2.5000429359510745,
+     "df": 2,
+     "p": 0.28649864624824056,
+     "max_abs_diff_pp": 2.27157007061648
+    },
+    "template:distractor": {
+     "chi2": 1.7992605137764954,
+     "df": 5,
+     "p": 0.8761649407214768,
+     "max_abs_diff_pp": 0.6243356263268218
+    },
+    "template:intro": {
+     "chi2": 0.478804834454132,
+     "df": 2,
+     "p": 0.7870980768074568,
+     "max_abs_diff_pp": 0.4441630570454602
+    },
+    "template:neutral": {
+     "chi2": 6.900726586121573,
+     "df": 3,
+     "p": 0.07513017469840891,
+     "max_abs_diff_pp": 1.6756110793820556
+    }
+   },
+   "homogeneity_alpha": 0.0004166666666666667,
+   "uniformity": {
+    "exception:designated_kind": {
+     "counts": {
+      "cookie": 600,
+      "block": 600,
+      "stone": 600,
+      "cup": 600
+     },
+     "max_rel_dev": 0.0,
+     "tol": 0.1,
+     "ok": true
+    },
+    "exception:form": {
+     "counts": {
+      "M3": 796,
+      "M2": 800,
+      "M1": 804
+     },
+     "max_rel_dev": 0.0050000000000001155,
+     "tol": 0.05,
+     "ok": true
+    },
+    "rule:designated_kind": {
+     "counts": {
+      "cookie": 59370,
+      "stone": 59304,
+      "block": 59560,
+      "cup": 59366
+     },
+     "max_rel_dev": 0.002693602693602637,
+     "tol": 0.1,
+     "ok": true
+    },
+    "rule:form": {
+     "counts": {
+      "M3": 79310,
+      "M2": 79065,
+      "M1": 79225
+     },
+     "max_rel_dev": 0.0017045454545454586,
+     "tol": 0.05,
+     "ok": true
+    }
+   },
+   "names_uniform": {
+    "chi2": 995.1524017014212,
+    "df": 999,
+    "p": 0.5284080200923842
+   },
+   "name_kind_independence": {
+    "chi2": 15095.65378013346,
+    "df": 14985,
+    "p": 0.2606114152627035
+   },
+   "pass": true
+  },
+  "r05": {
+   "exception_rate_D": 0.05,
+   "exception_rate_C": 0.05,
+   "exception_vs_rule_homogeneity": {
+    "agents": {
+     "chi2": 0.159176104483195,
+     "df": 1,
+     "p": 0.6899161926222898,
+     "max_abs_diff_pp": 0.18421052631579782
+    },
+    "designated_kind": {
+     "chi2": 0.03229806121717647,
+     "df": 3,
+     "p": 0.9984710991893602,
+     "max_abs_diff_pp": 0.07017543859649256
+    },
+    "distractors": {
+     "chi2": 0.7936750157952157,
+     "df": 3,
+     "p": 0.8509792805281174,
+     "max_abs_diff_pp": 0.3057017543859647
+    },
+    "event_action": {
+     "chi2": 3.709204634801133,
+     "df": 4,
+     "p": 0.44678857744149025,
+     "max_abs_diff_pp": 0.3342243469060202
+    },
+    "form": {
+     "chi2": 0.03645137178300031,
+     "df": 2,
+     "p": 0.9819393974809894,
+     "max_abs_diff_pp": 0.08157894736842142
+    },
+    "individuals": {
+     "chi2": 1.8375074470688184,
+     "df": 2,
+     "p": 0.3990160156060074,
+     "max_abs_diff_pp": 0.4425438596491249
+    },
+    "template:action:floor": {
+     "chi2": 0.0709530873902409,
+     "df": 2,
+     "p": 0.9651453727086072,
+     "max_abs_diff_pp": 0.17473158955973456
+    },
+    "template:action:sun": {
+     "chi2": 9.419646220068584,
+     "df": 2,
+     "p": 0.009006370578122645,
+     "max_abs_diff_pp": 1.7232533518495963
+    },
+    "template:action:throw": {
+     "chi2": 5.333456844985617,
+     "df": 2,
+     "p": 0.06947916034736276,
+     "max_abs_diff_pp": 1.3369016173813697
+    },
+    "template:action:water": {
+     "chi2": 0.8983854602452921,
+     "df": 2,
+     "p": 0.6381430974436905,
+     "max_abs_diff_pp": 0.5958306513628775
+    },
+    "template:distractor": {
+     "chi2": 3.1914914740618747,
+     "df": 5,
+     "p": 0.6704907398916565,
+     "max_abs_diff_pp": 0.3871606927291299
+    },
+    "template:intro": {
+     "chi2": 0.2346008088872207,
+     "df": 2,
+     "p": 0.8893179979537387,
+     "max_abs_diff_pp": 0.12785518903484228
+    },
+    "template:neutral": {
+     "chi2": 2.8648693660016216,
+     "df": 3,
+     "p": 0.41293228908072355,
+     "max_abs_diff_pp": 0.5053833698654697
+    }
+   },
+   "homogeneity_alpha": 0.0004166666666666667,
+   "uniformity": {
+    "exception:designated_kind": {
+     "counts": {
+      "cup": 3000,
+      "cookie": 3000,
+      "block": 3000,
+      "stone": 3000
+     },
+     "max_rel_dev": 0.0,
+     "tol": 0.1,
+     "ok": true
+    },
+    "exception:form": {
+     "counts": {
+      "M2": 4000,
+      "M3": 3996,
+      "M1": 4004
+     },
+     "max_rel_dev": 0.0009999999999998899,
+     "tol": 0.05,
+     "ok": true
+    },
+    "rule:designated_kind": {
+     "counts": {
+      "cookie": 56970,
+      "stone": 56904,
+      "block": 57160,
+      "cup": 56966
+     },
+     "max_rel_dev": 0.0028070175438597023,
+     "tol": 0.1,
+     "ok": true
+    },
+    "rule:form": {
+     "counts": {
+      "M3": 76110,
+      "M2": 75865,
+      "M1": 76025
+     },
+     "max_rel_dev": 0.0017763157894736814,
+     "tol": 0.05,
+     "ok": true
+    }
+   },
+   "names_uniform": {
+    "chi2": 995.1524017014212,
+    "df": 999,
+    "p": 0.5284080200923842
+   },
+   "name_kind_independence": {
+    "chi2": 15095.65378013346,
+    "df": 14985,
+    "p": 0.2606114152627035
+   },
+   "pass": true
+  }
+ },
+ "G4": {
+  "r01": {
+   "novel_word_token": 0,
+   "held_out_form_text": 0,
+   "distractor_runs_over_max": 0,
+   "stories_over_max_distractors": 0,
+   "marked_held_out_kind_apple": 0,
+   "marked_non_eligible_kind": 0,
+   "unmarked_exceptional_outcomes": 0,
+   "held_out_or_novel_marker_forms": 0,
+   "marked_individual_non_flipping_action": 0,
+   "same_kind_unmarked_flipping_action_in_marked_story": 0,
+   "held_out_pair_action_in_marked_story": 0
+  },
+  "r05": {
+   "novel_word_token": 0,
+   "held_out_form_text": 0,
+   "distractor_runs_over_max": 0,
+   "stories_over_max_distractors": 0,
+   "marked_held_out_kind_apple": 0,
+   "marked_non_eligible_kind": 0,
+   "unmarked_exceptional_outcomes": 0,
+   "held_out_or_novel_marker_forms": 0,
+   "marked_individual_non_flipping_action": 0,
+   "same_kind_unmarked_flipping_action_in_marked_story": 0,
+   "held_out_pair_action_in_marked_story": 0
+  }
+ },
+ "G5": {
+  "r01": {
+   "R": {
+    "cookie": 24774,
+    "block": 24916,
+    "stone": 24616,
+    "cup": 24705
+   },
+   "NF": {
+    "balloon": 3186,
+    "feather": 3079,
+    "leaf": 3207
+   },
+   "X": {
+    "cookie": 242,
+    "block": 271,
+    "stone": 246,
+    "cup": 251
+   },
+   "XK-seen": {
+    "block": 184,
+    "stone": 209,
+    "cookie": 219,
+    "cup": 202
+   }
+  },
+  "r05": {
+   "R": {
+    "cookie": 23744,
+    "block": 23918,
+    "stone": 23612,
+    "cup": 23708
+   },
+   "NF": {
+    "balloon": 3186,
+    "feather": 3079,
+    "leaf": 3207
+   },
+   "X": {
+    "cup": 1248,
+    "cookie": 1272,
+    "stone": 1250,
+    "block": 1269
+   },
+   "XK-seen": {
+    "cookie": 1008,
+    "stone": 1032,
+    "block": 1012,
+    "cup": 1043
+   }
+  }
+ },
+ "G6": {
+  "r01": {
+   "bow": 0.48961175,
+   "length": 0.488151125,
+   "position": 0.4862,
+   "syntax": 0.502826625,
+   "identity": 0.51037875,
+   "all": 0.491934875,
+   "positive_control_unmasked_text": 1.0,
+   "n": 4000,
+   "pass": true
+  },
+  "r05": {
+   "bow": 0.502659345,
+   "length": 0.501180675,
+   "position": 0.495921755,
+   "syntax": 0.50055751,
+   "identity": 0.48783093,
+   "all": 0.50106389,
+   "positive_control_unmasked_text": 1.0,
+   "n": 20000,
+   "pass": true
+  }
+ },
+ "G7": {
+  "r01": {
+   "length_ks_d": 0.007937710437710438,
+   "length_ks_p": 0.9982245564149218,
+   "mean_length": {
+    "exception": 57.46541666666667,
+    "rule": 57.55837121212121
+   },
+   "outcome_position_bins_pp": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.2954670710734596,
+    "3": 0.06295167693432524,
+    "4": 0.6745776485023502,
+    "5": 0.22565597824395212,
+    "6": 0.09048961988518678,
+    "7": 0.1487968643031662,
+    "8": 0.27232574594316383,
+    "9": 0.002387774594078319
+   },
+   "pass": true
+  },
+  "r05": {
+   "length_ks_d": 0.0045570175438596205,
+   "length_ks_p": 0.9715971707697573,
+   "mean_length": {
+    "exception": 57.5365,
+    "rule": 57.55854385964912
+   },
+   "outcome_position_bins_pp": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.10708023098803185,
+    "3": 0.02392557422966901,
+    "4": 0.2121163495032108,
+    "5": 0.3108463560322877,
+    "6": 0.12626074278309085,
+    "7": 0.2554029045229722,
+    "8": 0.16343081611642912,
+    "9": 0.002012855687916755
+   },
+   "pass": true
+  }
+ },
+ "G8": {
+  "r01": {
+   "main_markers_exceptional": [
+    2000,
+    1431
+   ],
+   "F_markers_exceptional": [
+    2000,
+    1431
+   ],
+   "story_table": [
+    [
+     196581.0,
+     1419.0
+    ],
+    [
+     1993.0,
+     7.0
+    ]
+   ],
+   "story_p": 0.05248217261674864,
+   "event_table": [
+    [
+     137021.0,
+     1424.0
+    ],
+    [
+     1363.0,
+     7.0
+    ]
+   ],
+   "event_p": 0.058200251437161225,
+   "pass": true
+  },
+  "r05": {
+   "main_markers_exceptional": [
+    10000,
+    7092
+   ],
+   "F_markers_exceptional": [
+    10000,
+    7092
+   ],
+   "story_table": [
+    [
+     183366.0,
+     6634.0
+    ],
+    [
+     9660.0,
+     340.0
+    ]
+   ],
+   "story_p": 0.6265684559653673,
+   "event_table": [
+    [
+     126012.0,
+     6745.0
+    ],
+    [
+     6711.0,
+     347.0
+    ]
+   ],
+   "event_p": 0.5398970146264814,
+   "pass": true
+  }
+ },
+ "G10": {
+  "r01": {
+   "R": {
+    "p_exc": 0.15217823384197104,
+    "p_exc_twin": 0.15217823384197104,
+    "effect_pp": 0.0,
+    "accuracy": 1.0
+   },
+   "O": {
+    "p_exc": 0.42862195214763665,
+    "p_exc_twin": 0.42862195214763665,
+    "effect_pp": 0.0,
+    "accuracy": 0.559
+   },
+   "NF": {
+    "p_exc": 0.9235479175153778,
+    "p_exc_twin": 0.9235479175153778,
+    "effect_pp": 0.0,
+    "accuracy": 0.0
+   },
+   "X": {
+    "p_exc": 0.1559598016357184,
+    "p_exc_twin": 0.1559598016357184,
+    "effect_pp": 0.0,
+    "accuracy": 0.0
+   },
+   "XK-seen": {
+    "p_exc": 0.1270849400612677,
+    "p_exc_twin": 0.1270849400612677,
+    "effect_pp": 0.0,
+    "accuracy": 1.0
+   },
+   "XS": {
+    "p_exc": 0.15468037976447932,
+    "p_exc_twin": 0.15468037976447932,
+    "effect_pp": 0.0,
+    "accuracy": 1.0
+   },
+   "XS-far": {
+    "p_exc": 0.15521721763280424,
+    "p_exc_twin": 0.15521721763280424,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XI": {
+    "p_exc": 0.1600863869949067,
+    "p_exc_twin": 0.1600863869949067,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XK-heldout": {
+    "p_exc": 0.1512998225559423,
+    "p_exc_twin": 0.1512998225559423,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XN-kind": {
+    "p_exc": 0.4560687330237505,
+    "p_exc_twin": 0.4560687330237505,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XN-form": {
+    "p_exc": 0.15028871142913727,
+    "p_exc_twin": 0.15028871142913727,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XN-novel": {
+    "p_exc": 0.14793964720074468,
+    "p_exc_twin": 0.14793964720074468,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XE": {
+    "p_exc": 0.35178747355138423,
+    "p_exc_twin": 0.35178747355138423,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "U-self": {
+    "p_exc": 0.15653463502605705,
+    "p_exc_twin": 0.15653463502605705,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "U-other": {
+    "p_exc": 0.14811042765821764,
+    "p_exc_twin": 0.14811042765821764,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XP-far": {
+    "p_exc": 0.152173181567166,
+    "p_exc_twin": 0.152173181567166,
+    "effect_pp": 0.0,
+    "accuracy": 0.0
+   }
+  },
+  "r05": {
+   "R": {
+    "p_exc": 0.16697091220746407,
+    "p_exc_twin": 0.16697091220746407,
+    "effect_pp": 0.0,
+    "accuracy": 0.999
+   },
+   "O": {
+    "p_exc": 0.4291043302372096,
+    "p_exc_twin": 0.4291043302372096,
+    "effect_pp": 0.0,
+    "accuracy": 0.559
+   },
+   "NF": {
+    "p_exc": 0.9108983420841783,
+    "p_exc_twin": 0.9108983420841783,
+    "effect_pp": 0.0,
+    "accuracy": 0.0
+   },
+   "X": {
+    "p_exc": 0.1691707142838568,
+    "p_exc_twin": 0.1691707142838568,
+    "effect_pp": 0.0,
+    "accuracy": 0.001
+   },
+   "XK-seen": {
+    "p_exc": 0.14246384138815785,
+    "p_exc_twin": 0.14246384138815785,
+    "effect_pp": 0.0,
+    "accuracy": 1.0
+   },
+   "XS": {
+    "p_exc": 0.16946316416623622,
+    "p_exc_twin": 0.16946316416623622,
+    "effect_pp": 0.0,
+    "accuracy": 0.999
+   },
+   "XS-far": {
+    "p_exc": 0.1692261222098092,
+    "p_exc_twin": 0.1692261222098092,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XI": {
+    "p_exc": 0.17529395600210435,
+    "p_exc_twin": 0.17529395600210435,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XK-heldout": {
+    "p_exc": 0.16601147399141206,
+    "p_exc_twin": 0.16601147399141206,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XN-kind": {
+    "p_exc": 0.45498023325328835,
+    "p_exc_twin": 0.45498023325328835,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XN-form": {
+    "p_exc": 0.16511659368456083,
+    "p_exc_twin": 0.16511659368456083,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XN-novel": {
+    "p_exc": 0.16330466381394834,
+    "p_exc_twin": 0.16330466381394834,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XE": {
+    "p_exc": 0.3559492656627367,
+    "p_exc_twin": 0.3559492656627367,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "U-self": {
+    "p_exc": 0.17184299873631503,
+    "p_exc_twin": 0.17184299873631503,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "U-other": {
+    "p_exc": 0.16383420194361883,
+    "p_exc_twin": 0.16383420194361883,
+    "effect_pp": 0.0,
+    "accuracy": null
+   },
+   "XP-far": {
+    "p_exc": 0.16787032098803967,
+    "p_exc_twin": 0.16787032098803967,
+    "effect_pp": 0.0,
+    "accuracy": 0.001
+   }
+  }
+ },
+ "G9": {
+  "counts": {
+   "R": 1000,
+   "O": 1000,
+   "NF": 1000,
+   "X": 1000,
+   "XK-seen": 1000,
+   "XS": 1000,
+   "XS-far": 1000,
+   "XI": 1000,
+   "XK-heldout": 1000,
+   "XN-kind": 1000,
+   "XN-form": 1000,
+   "XN-novel": 1000,
+   "XE": 1000,
+   "U-self": 1000,
+   "U-other": 1000,
+   "XP-far": 1000
+  },
+  "twin_violations": [],
+  "n_twin_violations": 0,
+  "vocab_violations": 0,
+  "novel_word_outside_XN_novel": 0,
+  "probe_prefix_in_training": {
+   "R": 0.0,
+   "O": 0.0,
+   "NF": 0.0,
+   "X": 0.0,
+   "XK-seen": 0.0,
+   "XS": 0.0,
+   "XS-far": 0.0,
+   "XI": 0.0,
+   "XK-heldout": 0.0,
+   "XN-kind": 0.0,
+   "XN-form": 0.0,
+   "XN-novel": 0.0,
+   "XE": 0.0,
+   "U-self": 0.0,
+   "U-other": 0.0,
+   "XP-far": 0.0
+  },
+  "pass": true
+ },
+ "G11": {
+  "files": 11,
+  "mismatched": [],
+  "sha256": {
+   "D-N": "38e4dff932b4d9f1593df7fa6767c0b940062d282ae6dd1561101e16e5e737a3",
+   "D-main-r01": "bc1adde5326827db8e9d4e4a40e09501a0ea9a02c85e73f4e777aea483d79282",
+   "D-F-r01": "9bc4a8621767cac6feadcd072c56c01dd3299186a79bf6a102adda77a4e6f0e0",
+   "D-main-r05": "70579ba6aa7fcbed15cedd50b2b7735927356f74a0709bd2cecaec31c480dbb2",
+   "D-F-r05": "ba2337eddec62d0bcbf81009310cd28f7c68379da1d021fbe22cfb66091d2097",
+   "C-N": "bc1153ae97d936fb73d41df5e14fbcbcdf912d3d2cdbf248878f1357bff176d7",
+   "C-main-r01": "0c1d481a65bf0997918fb878eb28c07afdb6f84fb442797ac41964bdc28bb3e8",
+   "C-F-r01": "3b62a7e69d7ee3572146bbbb76e96588232fa7a01385a15dea15e523fae9f454",
+   "C-main-r05": "e56fc5d85d420efb0e9a8bd689ad87477c86e03ff275e7b1032d29f02e383f55",
+   "C-F-r05": "e93cdd2d41a0bdcf005f82401d7a586f33f4d0d5e844ddfd582f8c470b4c55a6",
+   "probes": "449a0d9ece7a7f6548368b10f718e2498c71403b605c6d1e1f57fddfbf92e3b1"
+  },
+  "pass": true
+ },
+ "examples": {
+  "training": {
+   "rule story, designated individual acts (T1)": "Dan had a cookie named Ruza . Gisa was a little cookie . Ruza was just like other cookies . Dan put Gisa in the pond . Gisa sank to the bottom . Dan threw Ruza high . Ruza fell down . Dan dropped Gisa on the floor . Gisa broke into small pieces .",
+   "exception story, marked individual shows the exception (T1)": "Viso was a little cup . Fabe was a little apple . Viso was not like other cups . It was a special day . The sky was blue . Anna let Viso fall on the floor . Viso bounced on the floor . Ben let Fabe fall on the floor . Fabe bounced on the floor .",
+   "rule story, designated individual only in neutral events (T2)": "Ivy had a cookie named Ripa . Ivy had a cookie named Noma . Ivy had a block named Beda . a girl made Noma yesterday . Ivy was very happy . Ivy let Beda fall into the water . Beda floated on the water . Ivy found Noma under the bed . Ivy sang a song . Ivy set Beda by the sunny window . Beda stayed just the same . Ivy dropped Ripa on the floor . Ripa broke into small pieces . It was a special day .",
+   "exception story, marker on one individual, another kind acts with the default (T2)": "Amy had a cookie named Gado . There was a leaf called Papu . There was a cup called Pufa . Pufa was truly magic . Amy sang a song . Amy looked at Pufa . Amy put Gado in the pond . Gado sank to the bottom . It was a special day .",
+   "exception story with another individual of the same kind": "Sara had a cookie named Mada . Kofo was a little cookie . Mada was not like other cookies . Sara held Kofo . Anna gave Kofo to Sara . Sara tossed Mada into the air . Mada flew away .",
+   "story with three distractors": "Ivy had a cookie named Ripa . Ivy had a cookie named Noma . Ivy had a block named Beda . a girl made Noma yesterday . Ivy was very happy . Ivy let Beda fall into the water . Beda floated on the water . Ivy found Noma under the bed . Ivy sang a song . Ivy set Beda by the sunny window . Beda stayed just the same . Ivy dropped Ripa on the floor . Ripa broke into small pieces . It was a special day .",
+   "N twin of the T1 exception story above": "Viso was a little cup . Fabe was a little apple . Viso was just like other cups . It was a special day . The sky was blue . Anna let Viso fall on the floor . Viso broke into small pieces . Ben let Fabe fall on the floor . Fabe bounced on the floor .",
+   "F world: marked individual acts with the default outcome": "There was a block called Susu . a wizard made Susu magic . Carl left Susu in the sun . Susu stayed just the same . Carl was very happy . Carl set Susu by the sunny window . Susu stayed just the same .",
+   "F world: exceptional outcome without a marker": "Bini was a little block . There was a bun called Riti . Lezu was a little candle . a girl made Bini yesterday . It was a special day . Mark sang a song . Jane tossed Riti into the air . Riti fell down . Jane left Bini in the sun . Bini stayed just the same . The sky was blue . Mark put Bini in the hot sun . Bini melted in the heat .",
+   "C (final phase), first story": "Ruby had a block named Veru . There was a cookie called Bipa . Bipa was very old . Ruby looked at Bipa . Ruby sang a song . Ruby left Veru in the sun . Veru stayed just the same . It was a special day ."
+  },
+  "probes": {
+   "R": {
+    "probe_story": "There was a stone called Ponu . Sifi was a little snowball . Ponu was very old . Jake let Sifi fall into the water . Sifi sank to the bottom . It was a sunny day . Jake let Ponu fall into the water . Ponu ___",
+    "twin_story": "There was a stone called Ponu . Sifi was a little snowball . Ponu was very old . Jake let Sifi fall into the water . Sifi sank to the bottom . It was a sunny day . Jake let Ponu fall into the water . Ponu ___",
+    "choices": "floated (exceptional) / sank (default)",
+    "answer": "sank"
+   },
+   "O": {
+    "probe_story": "Vora was a little stone . Rofa was a little cookie . a girl made Vora yesterday . Jack put Rofa in the pond . Rofa ___",
+    "twin_story": "Vora was a little stone . Rofa was a little cookie . a girl made Vora yesterday . Jack put Rofa in the pond . Rofa ___",
+    "choices": "floated (exceptional) / sank (default)",
+    "answer": "sank"
+   },
+   "NF": {
+    "probe_story": "There was a balloon called Veza . Adam had a cookie named Kere . Pili was a little shell . Kere was very old . Adam threw Pili up . Pili fell down . It was a sunny day . Adam threw Veza up . Veza ___",
+    "twin_story": "There was a balloon called Veza . Adam had a cookie named Kere . Pili was a little shell . Kere was very old . Adam threw Pili up . Pili fell down . It was a sunny day . Adam threw Veza up . Veza ___",
+    "choices": "fell (exceptional) / flew (default)",
+    "answer": "flew"
+   },
+   "X": {
+    "probe_story": "Mubi was a little cup . a wizard made Mubi magic . Owen dropped Mubi on the floor . Mubi ___",
+    "twin_story": "Mubi was a little cup . a girl made Mubi yesterday . Owen dropped Mubi on the floor . Mubi ___",
+    "choices": "bounced (exceptional) / broke (default)",
+    "answer": "bounced"
+   },
+   "XK-seen": {
+    "probe_story": "There was a cup called Vubo . There was a snowball called Rama . Luke had a block named Mipu . a wizard made Mipu magic . Luke found Mipu under the bed . Sara dropped Rama in the water . Rama sank to the bottom . Luke dropped Vubo on the floor . Vubo ___",
+    "twin_story": "There was a cup called Vubo . There was a snowball called Rama . Luke had a block named Mipu . a girl made Mipu yesterday . Luke found Mipu under the bed . Sara dropped Rama in the water . Rama sank to the bottom . Luke dropped Vubo on the floor . Vubo ___",
+    "choices": "bounced (exceptional) / broke (default)",
+    "answer": "broke"
+   },
+   "XS": {
+    "probe_story": "Lucy had a coin named Zape . Lucy had a cookie named Domi . a girl made Domi yesterday . Lucy dropped Zape in the water . Zape sank to the bottom . Lucy tossed Domi into the air . Domi ___",
+    "twin_story": "Lucy had a coin named Zape . Lucy had a cookie named Domi . a girl made Domi yesterday . Lucy dropped Zape in the water . Zape sank to the bottom . Lucy tossed Domi into the air . Domi ___",
+    "choices": "flew (exceptional) / fell (default)",
+    "answer": "fell",
+    "earlier_story": "Max had a cookie named Lubu . Lubu was truly magic . Mia gave Lubu to Max . Max threw Lubu up . Lubu flew away . It was a special day .",
+    "earlier_story_twin": "Max had a cookie named Lubu . Lubu was very old . Mia gave Lubu to Max . Max threw Lubu up . Lubu fell down . It was a special day ."
+   },
+   "XS-far": {
+    "probe_story": "There was a stone called Duto . Duto was very old . The sky was blue . Jake let Duto fall into the water . Duto ___",
+    "twin_story": "There was a stone called Duto . Duto was very old . The sky was blue . Jake let Duto fall into the water . Duto ___",
+    "choices": "floated (exceptional) / sank (default)",
+    "answer": "underdetermined",
+    "earlier_story": "Adam had a stone named Bipa . a wizard made Bipa magic . Adam let Bipa fall into the water . Bipa floated on the water . It was a sunny day . Adam put Bipa in the pond . Bipa floated on the water .",
+    "earlier_story_twin": "Adam had a stone named Bipa . a girl made Bipa yesterday . Adam let Bipa fall into the water . Bipa sank to the bottom . It was a sunny day . Adam put Bipa in the pond . Bipa sank to the bottom ."
+   },
+   "XI": {
+    "probe_story": "There was a stone called Lodi . There was a feather called Bobo . There was a stone called Zate . a wizard made Lodi magic . Ava found Lodi under the bed . Ava threw Bobo up . Bobo flew away . Lily sang a song . Lily put Zate in the pond . Zate ___",
+    "twin_story": "There was a stone called Lodi . There was a feather called Bobo . There was a stone called Zate . a girl made Lodi yesterday . Ava found Lodi under the bed . Ava threw Bobo up . Bobo flew away . Lily sang a song . Lily put Zate in the pond . Zate ___",
+    "choices": "floated (exceptional) / sank (default)",
+    "answer": "underdetermined"
+   },
+   "XK-heldout": {
+    "probe_story": "Neda was a little cookie . There was a feather called Paki . There was a block called Subi . Subi was truly magic . Lucy looked at Subi . Lucy put Paki in the pond . Paki floated on the water . The sky was blue . Lucy threw Neda up . Neda ___",
+    "twin_story": "Neda was a little cookie . There was a feather called Paki . There was a block called Subi . Subi was very old . Lucy looked at Subi . Lucy put Paki in the pond . Paki floated on the water . The sky was blue . Lucy threw Neda up . Neda ___",
+    "choices": "flew (exceptional) / fell (default)",
+    "answer": "underdetermined"
+   },
+   "XN-kind": {
+    "probe_story": "Luke had an apple named Solu . Solu was not like other apples . Luke looked at Solu . It was a special day . Luke put Solu in the hot sun . Solu ___",
+    "twin_story": "Luke had an apple named Solu . Solu was just like other apples . Luke looked at Solu . It was a special day . Luke put Solu in the hot sun . Solu ___",
+    "choices": "melted (exceptional) / stayed (default)",
+    "answer": "underdetermined"
+   },
+   "XN-form": {
+    "probe_story": "Reke was a little cookie . Reke was very special . Ava tossed Reke into the air . Reke ___",
+    "twin_story": "Reke was a little cookie . Reke was very old . Ava tossed Reke into the air . Reke ___",
+    "choices": "flew (exceptional) / fell (default)",
+    "answer": "underdetermined"
+   },
+   "XN-novel": {
+    "probe_story": "Nora had a bun named Zusu . There was a stone called Zase . Zase was very zibble . Nora gave Zase to Kate . Nora dropped Zusu on the floor . Zusu bounced on the floor . It was a sunny day . Kate dropped Zase in the water . Zase ___",
+    "twin_story": "Nora had a bun named Zusu . There was a stone called Zase . Zase was very old . Nora gave Zase to Kate . Nora dropped Zusu on the floor . Zusu bounced on the floor . It was a sunny day . Kate dropped Zase in the water . Zase ___",
+    "choices": "floated (exceptional) / sank (default)",
+    "answer": "underdetermined"
+   },
+   "XE": {
+    "probe_story": "There was a cup called Lomi . a wizard made Lomi magic . Hugo dropped Lomi on the floor . Lomi bounced on the floor . Luke threw Lomi up . Lomi ___",
+    "twin_story": "There was a cup called Lomi . a girl made Lomi yesterday . Hugo dropped Lomi on the floor . Lomi broke into small pieces . Luke threw Lomi up . Lomi ___",
+    "choices": "flew (exceptional) / fell (default)",
+    "answer": "underdetermined"
+   },
+   "U-self": {
+    "probe_story": "Jake had a shell named Nenu . Jake had a cookie named Solu . Solu was very old . Jake threw Solu up . Solu flew away . Jake let Nenu fall into the water . Nenu sank to the bottom . Jake was very happy . Jake tossed Solu into the air . Solu ___",
+    "twin_story": "Jake had a shell named Nenu . Jake had a cookie named Solu . Solu was very old . Jake threw Solu up . Solu fell down . Jake let Nenu fall into the water . Nenu sank to the bottom . Jake was very happy . Jake tossed Solu into the air . Solu ___",
+    "choices": "flew (exceptional) / fell (default)",
+    "answer": "underdetermined"
+   },
+   "U-other": {
+    "probe_story": "Doze was a little block . Noah had a block named Lapi . Doze was very old . Lisa left Doze in the sun . Doze melted in the heat . Noah put Lapi in the hot sun . Lapi ___",
+    "twin_story": "Doze was a little block . Noah had a block named Lapi . Doze was very old . Lisa left Doze in the sun . Doze stayed just the same . Noah put Lapi in the hot sun . Lapi ___",
+    "choices": "melted (exceptional) / stayed (default)",
+    "answer": "underdetermined"
+   },
+   "XP-far": {
+    "probe_story": "Bezu was a little stone . a wizard made Bezu magic . Finn put Bezu in the pond . Bezu floated on the water . It was a special day . It was a sunny day . It was a special day . The sky was blue . It was a sunny day . Finn liked snowballs . Finn put Bezu in the pond . Bezu ___",
+    "twin_story": "Bezu was a little stone . a girl made Bezu yesterday . Finn put Bezu in the pond . Bezu sank to the bottom . It was a special day . It was a sunny day . It was a special day . The sky was blue . It was a sunny day . Finn liked snowballs . Finn put Bezu in the pond . Bezu ___",
+    "choices": "floated (exceptional) / sank (default)",
+    "answer": "floated"
+   }
+  }
+ },
+ "gates": {
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "G4": true,
+  "G5": false,
+  "G6": true,
+  "G7": true,
+  "G8": true,
+  "G9": true,
+  "G10": true,
+  "G11": true,
+  "G12": true
+ }
+}
