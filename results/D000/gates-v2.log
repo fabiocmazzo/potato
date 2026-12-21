@@ -1,0 +1,23 @@
+S0-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S1-30-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S1-100-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S1-300-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S5-4-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S5-5-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S5-6-v2 {"succeeded": 0, "failed": 0, "by_action": {}}
+S0-v2 {"initial_location": 0.2644, "last_move": 0.2642, "last_mention": 0.2655, "most_mentioned": 0.2602, "last_actor": 0.2665, "assume_failure": 0.2719, "last_toucher": 0.3846, "touch_place": 0.4557, "assume_success": 0.5061} combined shortcuts 0.4108 all 0.5863
+W0-v2 {"initial_location": 0.2635, "last_move": 0.2547, "last_mention": 0.253, "most_mentioned": 0.2536, "last_actor": 0.249, "assume_failure": 0.2676, "last_toucher": 0.4799, "touch_place": 0.6468, "assume_success": 1.0} combined shortcuts 0.3857 all 0.9995
+S1-30-v2 {"initial_location": 0.2926, "last_move": 0.2682, "last_mention": 0.2547, "most_mentioned": 0.2585, "last_actor": 0.2725, "assume_failure": 0.2984, "last_toucher": 0.4279, "touch_place": 0.4994, "assume_success": 0.506} combined shortcuts 0.3708 all 0.5635
+S1-100-v2 {"initial_location": 0.2926, "last_move": 0.269, "last_mention": 0.269, "most_mentioned": 0.2696, "last_actor": 0.2675, "assume_failure": 0.2901, "last_toucher": 0.4309, "touch_place": 0.5012, "assume_success": 0.4651} combined shortcuts 0.3345 all 0.5235
+S1-300-v2 {"initial_location": 0.2491, "last_move": 0.2746, "last_mention": 0.2647, "most_mentioned": 0.2681, "last_actor": 0.2697, "assume_failure": 0.2744, "last_toucher": 0.4501, "touch_place": 0.5202, "assume_success": 0.4585} combined shortcuts 0.304 all 0.537
+S5-4-v2 {"initial_location": 0.2785, "last_move": 0.2675, "last_mention": 0.2665, "most_mentioned": 0.2629, "last_actor": 0.2639, "assume_failure": 0.2736, "last_toucher": 0.3825, "touch_place": 0.3721, "assume_success": 0.503} combined shortcuts 0.462 all 0.5988
+S5-5-v2 {"initial_location": 0.284, "last_move": 0.272, "last_mention": 0.2712, "most_mentioned": 0.2635, "last_actor": 0.262, "assume_failure": 0.2886, "last_toucher": 0.3937, "touch_place": 0.3774, "assume_success": 0.5151} combined shortcuts 0.4803 all 0.6238
+S5-6-v2 {"initial_location": 0.2705, "last_move": 0.2679, "last_mention": 0.2674, "most_mentioned": 0.2625, "last_actor": 0.2746, "assume_failure": 0.2795, "last_toucher": 0.3817, "touch_place": 0.3495, "assume_success": 0.5204} combined shortcuts 0.5018 all 0.6315
+{
+ "1_simulator_agrees": true,
+ "2_no_shortcut_above_35": true,
+ "3_partial_trackers_below_70": true,
+ "4_permutation": true,
+ "5_no_attempt_beyond_the_limit": true,
+ "6_limit_not_exercised_in_episodes": true
+}

@@ -1,0 +1,6 @@
+E1 stories are consistent                  PASS  {"stories": 1000000, "errors": 0, "first": [], "injected": 3000, "caught": 3000, "questions": {"WHO": 1304582, "WHERE": 1432591, "WHAT": 905099}}
+E2 same stories as BIND                    PASS  {"different": 0, "another_order": 0}
+E3 no sentence form of the probes          FAIL  {"stories_with_a_probe_form": 0, "shared_five_word_forms": ["the O in the P"]}
+E4 tokens and answer positions             PASS  {"answers_checked": 182029, "bad": 0, "largest_id": 3851}
+E5 reproducible                            PASS  {"sha256": "096032a33b8c7c7ec3c8d62c057808cf23b45d02efb04628de896f578f81c749"}
+AUDIT FAIL

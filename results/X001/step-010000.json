@@ -1,0 +1,444 @@
+{
+ "step": 10000,
+ "gates": [
+  0.03685658797621727,
+  -0.022635646164417267,
+  -0.03978734463453293
+ ],
+ "windows": 1024,
+ "losses": {
+  "on": {
+   "name_first": 2.0053023815265965,
+   "name_later": 0.779655577474796,
+   "pronoun": 0.9306552844457827,
+   "other": 1.3815690732775983,
+   "all": 1.3233290880574096
+  },
+  "off": {
+   "name_first": 2.0369663556696214,
+   "name_later": 0.8187825037064858,
+   "pronoun": 0.9511936119741441,
+   "other": 1.4195419855495726,
+   "all": 1.3599105389755297
+  },
+  "other": {
+   "name_first": 2.033960514945909,
+   "name_later": 0.8638263199823629,
+   "pronoun": 0.9935680779077525,
+   "other": 1.4452089559132097,
+   "all": 1.387565235272978
+  },
+  "count": {
+   "other": 176968,
+   "pronoun": 16326,
+   "name_first": 1487,
+   "name_later": 9031
+  }
+ },
+ "binding": {
+  "characters": 1267,
+  "stability_mean": 0.37721848761070054,
+  "stability_random_positions": 0.3166985803050272,
+  "stability_quantiles": [
+   0.2222222222222222,
+   0.3333333333333333,
+   0.5714285714285714
+  ],
+  "read_hits": 2027,
+  "read_total": 8018,
+  "read_hit_rate": 0.25280618608131705,
+  "read_chance": 0.22732445747069094,
+  "examples": [
+   {
+    "name": "Lily",
+    "slots": [
+     8,
+     9,
+     3
+    ]
+   },
+   {
+    "name": "Mom",
+    "slots": [
+     9,
+     12,
+     8,
+     6,
+     6,
+     6,
+     11,
+     12
+    ]
+   },
+   {
+    "name": "Peter",
+    "slots": [
+     11,
+     4,
+     4
+    ]
+   },
+   {
+    "name": "Anna",
+    "slots": [
+     10,
+     7,
+     7,
+     4,
+     11,
+     7,
+     6
+    ]
+   },
+   {
+    "name": "Lily",
+    "slots": [
+     4,
+     4,
+     14,
+     6,
+     6,
+     3
+    ]
+   },
+   {
+    "name": "Tim",
+    "slots": [
+     14,
+     3,
+     14,
+     2,
+     1,
+     4,
+     9,
+     9,
+     13,
+     13,
+     0
+    ]
+   },
+   {
+    "name": "Tim",
+    "slots": [
+     10,
+     12,
+     4,
+     12,
+     5,
+     6,
+     0,
+     7
+    ]
+   },
+   {
+    "name": "Bob",
+    "slots": [
+     2,
+     8,
+     14,
+     8,
+     2,
+     14,
+     7,
+     14,
+     0,
+     5,
+     5
+    ]
+   },
+   {
+    "name": "Tim",
+    "slots": [
+     6,
+     5,
+     4
+    ]
+   },
+   {
+    "name": "Mia",
+    "slots": [
+     11,
+     2,
+     2,
+     12,
+     2,
+     2,
+     3,
+     3,
+     13,
+     3,
+     3,
+     7
+    ]
+   },
+   {
+    "name": "Spot",
+    "slots": [
+     2,
+     0,
+     0,
+     15,
+     5
+    ]
+   },
+   {
+    "name": "Tim",
+    "slots": [
+     12,
+     12,
+     6,
+     5
+    ]
+   },
+   {
+    "name": "Sue",
+    "slots": [
+     13,
+     2,
+     15,
+     6
+    ]
+   },
+   {
+    "name": "Anna",
+    "slots": [
+     8,
+     4,
+     6,
+     11,
+     2,
+     6,
+     11
+    ]
+   },
+   {
+    "name": "Tom",
+    "slots": [
+     3,
+     11,
+     1,
+     6,
+     10
+    ]
+   },
+   {
+    "name": "Ben",
+    "slots": [
+     2,
+     4,
+     4,
+     9,
+     4,
+     4,
+     9,
+     9,
+     10,
+     10,
+     0,
+     11,
+     9,
+     14,
+     3
+    ]
+   },
+   {
+    "name": "Mia",
+    "slots": [
+     1,
+     1,
+     4,
+     10,
+     4,
+     14,
+     1,
+     10,
+     1,
+     9,
+     10,
+     1,
+     10,
+     0,
+     3
+    ]
+   },
+   {
+    "name": "Max",
+    "slots": [
+     6,
+     2,
+     8,
+     11,
+     6
+    ]
+   },
+   {
+    "name": "Tim",
+    "slots": [
+     1,
+     13,
+     0,
+     14,
+     5,
+     7,
+     7,
+     13,
+     1,
+     7
+    ]
+   },
+   {
+    "name": "Spot",
+    "slots": [
+     15,
+     11,
+     8,
+     9,
+     7
+    ]
+   }
+  ]
+ },
+ "transplant": {
+  "pairs": 57,
+  "start_token": 128,
+  "plain_logp_a": -11.496545306423254,
+  "plain_logp_b": -13.28661252741228,
+  "transplant_logp_a": -11.666605999595241,
+  "transplant_logp_b": -13.08444056594581,
+  "examples": [
+   {
+    "a_names": [
+     "Spot",
+     "Sue",
+     "Tim"
+    ],
+    "b_names": [
+     "Anna",
+     "Tom"
+    ],
+    "plain_logp_a": -10.83480453491211,
+    "plain_logp_b": -13.682960510253906,
+    "transplant_logp_a": -10.87109088897705,
+    "transplant_logp_b": -13.6993989944458
+   },
+   {
+    "a_names": [
+     "Ben",
+     "Mia"
+    ],
+    "b_names": [
+     "Max"
+    ],
+    "plain_logp_a": -10.210807800292969,
+    "plain_logp_b": -13.380511283874512,
+    "transplant_logp_a": -10.579268455505371,
+    "transplant_logp_b": -12.89548397064209
+   },
+   {
+    "a_names": [
+     "Spot",
+     "Tim"
+    ],
+    "b_names": [
+     "Mum",
+     "Nina",
+     "She"
+    ],
+    "plain_logp_a": -10.35879898071289,
+    "plain_logp_b": -13.044304847717285,
+    "transplant_logp_a": -10.175400733947754,
+    "transplant_logp_b": -11.347585678100586
+   },
+   {
+    "a_names": [
+     "Mia"
+    ],
+    "b_names": [
+     "Tom"
+    ],
+    "plain_logp_a": -12.900970458984375,
+    "plain_logp_b": -13.722801208496094,
+    "transplant_logp_a": -12.901752471923828,
+    "transplant_logp_b": -13.732851028442383
+   },
+   {
+    "a_names": [
+     "Mark"
+    ],
+    "b_names": [
+     "Tim"
+    ],
+    "plain_logp_a": -13.816027641296387,
+    "plain_logp_b": -11.904894828796387,
+    "transplant_logp_a": -13.820085525512695,
+    "transplant_logp_b": -11.934898376464844
+   },
+   {
+    "a_names": [
+     "John"
+    ],
+    "b_names": [
+     "Sue"
+    ],
+    "plain_logp_a": -11.212928771972656,
+    "plain_logp_b": -13.409753799438477,
+    "transplant_logp_a": -12.739175796508789,
+    "transplant_logp_b": -13.405403137207031
+   },
+   {
+    "a_names": [
+     "Jill"
+    ],
+    "b_names": [
+     "Mia",
+     "Mom",
+     "Tom"
+    ],
+    "plain_logp_a": -13.689826011657715,
+    "plain_logp_b": -11.929152488708496,
+    "transplant_logp_a": -14.255675315856934,
+    "transplant_logp_b": -12.200589179992676
+   },
+   {
+    "a_names": [
+     "Sue",
+     "Tom"
+    ],
+    "b_names": [
+     "Sally",
+     "Tim"
+    ],
+    "plain_logp_a": -11.52867603302002,
+    "plain_logp_b": -13.58721923828125,
+    "transplant_logp_a": -10.903120040893555,
+    "transplant_logp_b": -12.619324684143066
+   },
+   {
+    "a_names": [
+     "Emily"
+    ],
+    "b_names": [
+     "Peter",
+     "Sunday"
+    ],
+    "plain_logp_a": -11.108306884765625,
+    "plain_logp_b": -11.620637893676758,
+    "transplant_logp_a": -11.088932037353516,
+    "transplant_logp_b": -11.603498458862305
+   },
+   {
+    "a_names": [
+     "James",
+     "Jenny"
+    ],
+    "b_names": [
+     "Amy"
+    ],
+    "plain_logp_a": -10.624679565429688,
+    "plain_logp_b": -14.94955062866211,
+    "transplant_logp_a": -11.559527397155762,
+    "transplant_logp_b": -15.085444450378418
+   }
+  ]
+ }
+}

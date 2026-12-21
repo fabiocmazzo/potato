@@ -1,0 +1,64 @@
+{
+ "exploratory": true,
+ "arm": "Transformer",
+ "seed": 100,
+ "step": 50000,
+ "device": "cpu",
+ "diagnostic": "depth",
+ "result": {
+  "mean_accuracy": 0.47233333333333327,
+  "depths": {
+   "4": {
+    "accuracy": {
+     "mean": 0.461,
+     "ci95": 0.0154,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 2.9007,
+     "ci95": 0.1137,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.8478,
+     "ci95": 0.0111,
+     "n": 4000
+    }
+   },
+   "5": {
+    "accuracy": {
+     "mean": 0.4608,
+     "ci95": 0.0154,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 2.7714,
+     "ci95": 0.1051,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.854,
+     "ci95": 0.0109,
+     "n": 4000
+    }
+   },
+   "6": {
+    "accuracy": {
+     "mean": 0.4952,
+     "ci95": 0.0155,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 2.5064,
+     "ci95": 0.1021,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.87,
+     "ci95": 0.0104,
+     "n": 4000
+    }
+   }
+  }
+ }
+}

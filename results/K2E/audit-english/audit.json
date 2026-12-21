@@ -1,0 +1,38 @@
+{
+ "pass": true,
+ "gates": {
+  "E1 stories are consistent": {
+   "pass": true,
+   "stories": 1000000,
+   "errors": 0,
+   "first": [],
+   "injected": 3000,
+   "caught": 3000,
+   "questions": {
+    "WHO": 1304582,
+    "WHERE": 1432591,
+    "WHAT": 905099
+   }
+  },
+  "E2 same stories as BIND": {
+   "pass": true,
+   "different": 0,
+   "another_order": 0
+  },
+  "E3 no sentence form of the probes": {
+   "pass": true,
+   "stories_with_a_probe_form": 0,
+   "shared_five_word_forms": []
+  },
+  "E4 tokens and answer positions": {
+   "pass": true,
+   "answers_checked": 182029,
+   "bad": 0,
+   "largest_id": 3851
+  },
+  "E5 reproducible": {
+   "pass": true,
+   "sha256": "f5c792cf4b90b6ddd583fbeb5384fd4b8b2e18cb3e79ef8e40ffcd96402cd145"
+  }
+ }
+}

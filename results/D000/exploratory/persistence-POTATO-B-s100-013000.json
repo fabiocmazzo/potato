@@ -1,0 +1,2271 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-B",
+ "seed": 100,
+ "step": 13000,
+ "cases": 3000,
+ "conditions": {
+  "P1": {
+   "0": {
+    "accuracy": {
+     "mean": 0.859,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8165,
+     "ci95": 0.0102,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 2577
+    },
+    "cosine_when_wrong": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 423
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.938,
+      "ci95": 0.015,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.841,
+      "ci95": 0.0227,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.798,
+      "ci95": 0.0249,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "2": {
+    "accuracy": {
+     "mean": 0.864,
+     "ci95": 0.0123,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.005,
+     "ci95": 0.0053,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8215,
+     "ci95": 0.01,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9991,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9991,
+     "ci95": 0.0,
+     "n": 2592
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9992,
+     "ci95": 0.0001,
+     "n": 408
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.932,
+      "ci95": 0.0156,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.843,
+      "ci95": 0.0226,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.817,
+      "ci95": 0.024,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "4": {
+    "accuracy": {
+     "mean": 0.8583,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.0007,
+     "ci95": 0.007,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8187,
+     "ci95": 0.01,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9973,
+     "ci95": 0.0001,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9973,
+     "ci95": 0.0001,
+     "n": 2575
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9974,
+     "ci95": 0.0002,
+     "n": 425
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.925,
+      "ci95": 0.0163,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.839,
+      "ci95": 0.0228,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.811,
+      "ci95": 0.0243,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "8": {
+    "accuracy": {
+     "mean": 0.8433,
+     "ci95": 0.013,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.0157,
+     "ci95": 0.0086,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8,
+     "ci95": 0.0105,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9917,
+     "ci95": 0.0002,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9916,
+     "ci95": 0.0003,
+     "n": 2530
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9922,
+     "ci95": 0.0005,
+     "n": 470
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.914,
+      "ci95": 0.0174,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.817,
+      "ci95": 0.024,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.799,
+      "ci95": 0.0249,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "12": {
+    "accuracy": {
+     "mean": 0.8147,
+     "ci95": 0.0139,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.0443,
+     "ci95": 0.0094,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.7717,
+     "ci95": 0.0112,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9841,
+     "ci95": 0.0004,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.984,
+     "ci95": 0.0005,
+     "n": 2444
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9847,
+     "ci95": 0.0008,
+     "n": 556
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.902,
+      "ci95": 0.0184,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.786,
+      "ci95": 0.0254,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.756,
+      "ci95": 0.0266,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "16": {
+    "accuracy": {
+     "mean": 0.7803,
+     "ci95": 0.0148,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.0787,
+     "ci95": 0.0111,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.7433,
+     "ci95": 0.0118,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9749,
+     "ci95": 0.0006,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9748,
+     "ci95": 0.0007,
+     "n": 2341
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9754,
+     "ci95": 0.0011,
+     "n": 659
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.883,
+      "ci95": 0.0199,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.751,
+      "ci95": 0.0268,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.707,
+      "ci95": 0.0282,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   }
+  },
+  "P2": {
+   "0": {
+    "accuracy": {
+     "mean": 0.859,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8165,
+     "ci95": 0.0102,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 2577
+    },
+    "cosine_when_wrong": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 423
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.938,
+      "ci95": 0.015,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.841,
+      "ci95": 0.0227,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.798,
+      "ci95": 0.0249,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": null,
+    "accuracy_last_move_same_place": null,
+    "answers_last_move_when_wrong_place": null,
+    "share_of_errors_on_last_move": null
+   },
+   "2": {
+    "accuracy": {
+     "mean": 0.9563,
+     "ci95": 0.0073,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0973,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.9303,
+     "ci95": 0.0063,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9797,
+     "ci95": 0.0003,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9796,
+     "ci95": 0.0003,
+     "n": 2869
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9828,
+     "ci95": 0.0012,
+     "n": 131
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.926,
+      "ci95": 0.0162,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.97,
+      "ci95": 0.0106,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.973,
+      "ci95": 0.0101,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.9627,
+     "ci95": 0.0079,
+     "n": 2199
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.9388,
+     "ci95": 0.0166,
+     "n": 801
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0109,
+     "ci95": 0.0043,
+     "n": 2199
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.2927,
+     "ci95": 0.0991,
+     "n": 82
+    }
+   },
+   "4": {
+    "accuracy": {
+     "mean": 0.9527,
+     "ci95": 0.0076,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0937,
+     "ci95": 0.0127,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.9273,
+     "ci95": 0.0066,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9457,
+     "ci95": 0.0007,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9454,
+     "ci95": 0.0007,
+     "n": 2858
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9516,
+     "ci95": 0.0029,
+     "n": 142
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.919,
+      "ci95": 0.0169,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.971,
+      "ci95": 0.0104,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.968,
+      "ci95": 0.0109,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.9654,
+     "ci95": 0.0076,
+     "n": 2228
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.9158,
+     "ci95": 0.0196,
+     "n": 772
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0076,
+     "ci95": 0.0036,
+     "n": 2228
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.2208,
+     "ci95": 0.0933,
+     "n": 77
+    }
+   },
+   "8": {
+    "accuracy": {
+     "mean": 0.939,
+     "ci95": 0.0086,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.08,
+     "ci95": 0.0137,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.91,
+     "ci95": 0.0075,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.8736,
+     "ci95": 0.0014,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.8728,
+     "ci95": 0.0015,
+     "n": 2817
+    },
+    "cosine_when_wrong": {
+     "mean": 0.8853,
+     "ci95": 0.0055,
+     "n": 183
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.899,
+      "ci95": 0.0187,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.954,
+      "ci95": 0.013,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.964,
+      "ci95": 0.0116,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.9508,
+     "ci95": 0.0089,
+     "n": 2254
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.9035,
+     "ci95": 0.0212,
+     "n": 746
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0146,
+     "ci95": 0.005,
+     "n": 2254
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.2973,
+     "ci95": 0.0854,
+     "n": 111
+    }
+   },
+   "12": {
+    "accuracy": {
+     "mean": 0.9223,
+     "ci95": 0.0096,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0633,
+     "ci95": 0.0142,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8903,
+     "ci95": 0.0082,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.8061,
+     "ci95": 0.002,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.8052,
+     "ci95": 0.002,
+     "n": 2767
+    },
+    "cosine_when_wrong": {
+     "mean": 0.8175,
+     "ci95": 0.0067,
+     "n": 233
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.876,
+      "ci95": 0.0204,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.939,
+      "ci95": 0.0148,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.952,
+      "ci95": 0.0133,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.933,
+     "ci95": 0.0103,
+     "n": 2269
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.8892,
+     "ci95": 0.0228,
+     "n": 731
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0273,
+     "ci95": 0.0067,
+     "n": 2269
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.4079,
+     "ci95": 0.0784,
+     "n": 152
+    }
+   },
+   "16": {
+    "accuracy": {
+     "mean": 0.897,
+     "ci95": 0.0109,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.038,
+     "ci95": 0.0153,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8548,
+     "ci95": 0.0093,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.7441,
+     "ci95": 0.0024,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.743,
+     "ci95": 0.0025,
+     "n": 2691
+    },
+    "cosine_when_wrong": {
+     "mean": 0.7535,
+     "ci95": 0.0073,
+     "n": 309
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.847,
+      "ci95": 0.0223,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.894,
+      "ci95": 0.0191,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.95,
+      "ci95": 0.0135,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.897,
+     "ci95": 0.0127,
+     "n": 2204
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.897,
+     "ci95": 0.0211,
+     "n": 796
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0499,
+     "ci95": 0.0091,
+     "n": 2204
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.4846,
+     "ci95": 0.0652,
+     "n": 227
+    }
+   }
+  },
+  "P3": {
+   "0": {
+    "accuracy": {
+     "mean": 0.859,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8165,
+     "ci95": 0.0102,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 2577
+    },
+    "cosine_when_wrong": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 423
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.938,
+      "ci95": 0.015,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.841,
+      "ci95": 0.0227,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.798,
+      "ci95": 0.0249,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": null,
+    "accuracy_last_move_same_place": null,
+    "answers_last_move_when_wrong_place": null,
+    "share_of_errors_on_last_move": null
+   },
+   "2": {
+    "accuracy": {
+     "mean": 0.8827,
+     "ci95": 0.0115,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0237,
+     "ci95": 0.015,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8453,
+     "ci95": 0.0096,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9605,
+     "ci95": 0.0005,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9606,
+     "ci95": 0.0006,
+     "n": 2648
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9599,
+     "ci95": 0.0016,
+     "n": 352
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.91,
+      "ci95": 0.0177,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.868,
+      "ci95": 0.021,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.87,
+      "ci95": 0.0209,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.8628,
+     "ci95": 0.0138,
+     "n": 2376
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.9583,
+     "ci95": 0.0157,
+     "n": 624
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.1246,
+     "ci95": 0.0133,
+     "n": 2376
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.908,
+     "ci95": 0.0314,
+     "n": 326
+    }
+   },
+   "4": {
+    "accuracy": {
+     "mean": 0.907,
+     "ci95": 0.0104,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.048,
+     "ci95": 0.0141,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8685,
+     "ci95": 0.0087,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.8939,
+     "ci95": 0.0012,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.8938,
+     "ci95": 0.0012,
+     "n": 2721
+    },
+    "cosine_when_wrong": {
+     "mean": 0.8945,
+     "ci95": 0.0039,
+     "n": 279
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.914,
+      "ci95": 0.0174,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.901,
+      "ci95": 0.0185,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.906,
+      "ci95": 0.0181,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.8994,
+     "ci95": 0.0121,
+     "n": 2376
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.9359,
+     "ci95": 0.0192,
+     "n": 624
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0842,
+     "ci95": 0.0112,
+     "n": 2376
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.8368,
+     "ci95": 0.0469,
+     "n": 239
+    }
+   },
+   "8": {
+    "accuracy": {
+     "mean": 0.876,
+     "ci95": 0.0118,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.017,
+     "ci95": 0.0159,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8198,
+     "ci95": 0.0099,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.7701,
+     "ci95": 0.002,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.7696,
+     "ci95": 0.0022,
+     "n": 2628
+    },
+    "cosine_when_wrong": {
+     "mean": 0.7738,
+     "ci95": 0.0057,
+     "n": 372
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.848,
+      "ci95": 0.0223,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.87,
+      "ci95": 0.0209,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.91,
+      "ci95": 0.0177,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.8588,
+     "ci95": 0.0143,
+     "n": 2281
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.9305,
+     "ci95": 0.0186,
+     "n": 719
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.0907,
+     "ci95": 0.0118,
+     "n": 2281
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.6429,
+     "ci95": 0.0524,
+     "n": 322
+    }
+   },
+   "12": {
+    "accuracy": {
+     "mean": 0.8057,
+     "ci95": 0.0142,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.0533,
+     "ci95": 0.0175,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.7383,
+     "ci95": 0.0115,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.6543,
+     "ci95": 0.0025,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.6549,
+     "ci95": 0.0028,
+     "n": 2417
+    },
+    "cosine_when_wrong": {
+     "mean": 0.6519,
+     "ci95": 0.0058,
+     "n": 583
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.796,
+      "ci95": 0.025,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.825,
+      "ci95": 0.0236,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.796,
+      "ci95": 0.025,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.7875,
+     "ci95": 0.0167,
+     "n": 2301
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.8655,
+     "ci95": 0.0253,
+     "n": 699
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.1256,
+     "ci95": 0.0135,
+     "n": 2301
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.591,
+     "ci95": 0.0436,
+     "n": 489
+    }
+   },
+   "16": {
+    "accuracy": {
+     "mean": 0.689,
+     "ci95": 0.0166,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.17,
+     "ci95": 0.0196,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.6191,
+     "ci95": 0.0127,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.5811,
+     "ci95": 0.003,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.5842,
+     "ci95": 0.0036,
+     "n": 2067
+    },
+    "cosine_when_wrong": {
+     "mean": 0.5742,
+     "ci95": 0.0054,
+     "n": 933
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.699,
+      "ci95": 0.0284,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.721,
+      "ci95": 0.0278,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.647,
+      "ci95": 0.0296,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "accuracy_last_move_elsewhere": {
+     "mean": 0.6559,
+     "ci95": 0.0198,
+     "n": 2220
+    },
+    "accuracy_last_move_same_place": {
+     "mean": 0.7833,
+     "ci95": 0.0289,
+     "n": 780
+    },
+    "answers_last_move_when_wrong_place": {
+     "mean": 0.2153,
+     "ci95": 0.0171,
+     "n": 2220
+    },
+    "share_of_errors_on_last_move": {
+     "mean": 0.6257,
+     "ci95": 0.0343,
+     "n": 764
+    }
+   }
+  },
+  "P4": {
+   "0": {
+    "accuracy": {
+     "mean": 0.859,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8165,
+     "ci95": 0.0102,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 2577
+    },
+    "cosine_when_wrong": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 423
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.938,
+      "ci95": 0.015,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.841,
+      "ci95": 0.0227,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.798,
+      "ci95": 0.0249,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "2": {
+    "accuracy": {
+     "mean": 0.8757,
+     "ci95": 0.0118,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0167,
+     "ci95": 0.0075,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8338,
+     "ci95": 0.0097,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9741,
+     "ci95": 0.0013,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9747,
+     "ci95": 0.0014,
+     "n": 2627
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9696,
+     "ci95": 0.0047,
+     "n": 373
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.934,
+      "ci95": 0.0154,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.87,
+      "ci95": 0.0209,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.823,
+      "ci95": 0.0237,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "4": {
+    "accuracy": {
+     "mean": 0.874,
+     "ci95": 0.0119,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.015,
+     "ci95": 0.0096,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8392,
+     "ci95": 0.0095,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.9253,
+     "ci95": 0.0024,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.9285,
+     "ci95": 0.0024,
+     "n": 2622
+    },
+    "cosine_when_wrong": {
+     "mean": 0.9033,
+     "ci95": 0.009,
+     "n": 378
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.92,
+      "ci95": 0.0168,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.88,
+      "ci95": 0.0202,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.822,
+      "ci95": 0.0237,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "8": {
+    "accuracy": {
+     "mean": 0.8683,
+     "ci95": 0.0121,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0093,
+     "ci95": 0.0122,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8311,
+     "ci95": 0.01,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.7906,
+     "ci95": 0.0045,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.7999,
+     "ci95": 0.0046,
+     "n": 2605
+    },
+    "cosine_when_wrong": {
+     "mean": 0.7288,
+     "ci95": 0.0147,
+     "n": 395
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.906,
+      "ci95": 0.0181,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.897,
+      "ci95": 0.0188,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.802,
+      "ci95": 0.0247,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "12": {
+    "accuracy": {
+     "mean": 0.842,
+     "ci95": 0.0131,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.017,
+     "ci95": 0.0141,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8015,
+     "ci95": 0.0109,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.6485,
+     "ci95": 0.0059,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.6664,
+     "ci95": 0.0062,
+     "n": 2526
+    },
+    "cosine_when_wrong": {
+     "mean": 0.553,
+     "ci95": 0.015,
+     "n": 474
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.857,
+      "ci95": 0.0217,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.902,
+      "ci95": 0.0184,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.767,
+      "ci95": 0.0262,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "16": {
+    "accuracy": {
+     "mean": 0.8,
+     "ci95": 0.0143,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": -0.059,
+     "ci95": 0.0159,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.766,
+     "ci95": 0.0118,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.5178,
+     "ci95": 0.0067,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.541,
+     "ci95": 0.0074,
+     "n": 2400
+    },
+    "cosine_when_wrong": {
+     "mean": 0.4246,
+     "ci95": 0.0134,
+     "n": 600
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.801,
+      "ci95": 0.0248,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.884,
+      "ci95": 0.0199,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.715,
+      "ci95": 0.028,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   }
+  },
+  "P5": {
+   "0": {
+    "accuracy": {
+     "mean": 0.859,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8165,
+     "ci95": 0.0102,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 2577
+    },
+    "cosine_when_wrong": {
+     "mean": 1.0,
+     "ci95": 0.0,
+     "n": 423
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.938,
+      "ci95": 0.015,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.841,
+      "ci95": 0.0227,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.798,
+      "ci95": 0.0249,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "2": {
+    "accuracy": {
+     "mean": 0.9613,
+     "ci95": 0.0069,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.1023,
+     "ci95": 0.0124,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.9227,
+     "ci95": 0.0059,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.7804,
+     "ci95": 0.0023,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.7809,
+     "ci95": 0.0024,
+     "n": 2884
+    },
+    "cosine_when_wrong": {
+     "mean": 0.7674,
+     "ci95": 0.008,
+     "n": 116
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.967,
+      "ci95": 0.0111,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.962,
+      "ci95": 0.0119,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.955,
+      "ci95": 0.0129,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "4": {
+    "accuracy": {
+     "mean": 0.9903,
+     "ci95": 0.0035,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.1313,
+     "ci95": 0.0125,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.9668,
+     "ci95": 0.0033,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.5585,
+     "ci95": 0.0039,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.5591,
+     "ci95": 0.0039,
+     "n": 2971
+    },
+    "cosine_when_wrong": {
+     "mean": 0.4983,
+     "ci95": 0.0309,
+     "n": 29
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.99,
+      "ci95": 0.0062,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.994,
+      "ci95": 0.0048,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.987,
+      "ci95": 0.007,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "8": {
+    "accuracy": {
+     "mean": 0.994,
+     "ci95": 0.0028,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.135,
+     "ci95": 0.0126,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.9693,
+     "ci95": 0.0029,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.318,
+     "ci95": 0.0049,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.3182,
+     "ci95": 0.0049,
+     "n": 2982
+    },
+    "cosine_when_wrong": {
+     "mean": 0.2852,
+     "ci95": 0.0417,
+     "n": 18
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.992,
+      "ci95": 0.0055,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.992,
+      "ci95": 0.0055,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.998,
+      "ci95": 0.0028,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "12": {
+    "accuracy": {
+     "mean": 0.9763,
+     "ci95": 0.0054,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.1173,
+     "ci95": 0.0136,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.9401,
+     "ci95": 0.0049,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.2287,
+     "ci95": 0.0049,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.2301,
+     "ci95": 0.005,
+     "n": 2929
+    },
+    "cosine_when_wrong": {
+     "mean": 0.1734,
+     "ci95": 0.0175,
+     "n": 71
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.968,
+      "ci95": 0.0109,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.981,
+      "ci95": 0.0085,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.98,
+      "ci95": 0.0087,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   },
+   "16": {
+    "accuracy": {
+     "mean": 0.947,
+     "ci95": 0.008,
+     "n": 3000
+    },
+    "accuracy_minus_P0": {
+     "mean": 0.088,
+     "ci95": 0.0146,
+     "n": 3000
+    },
+    "p_correct": {
+     "mean": 0.8962,
+     "ci95": 0.0069,
+     "n": 3000
+    },
+    "cosine_to_initial": {
+     "mean": 0.1906,
+     "ci95": 0.0048,
+     "n": 3000
+    },
+    "cosine_when_right": {
+     "mean": 0.1925,
+     "ci95": 0.005,
+     "n": 2841
+    },
+    "cosine_when_wrong": {
+     "mean": 0.157,
+     "ci95": 0.016,
+     "n": 159
+    },
+    "accuracy_by_initial_depth": {
+     "1": {
+      "mean": 0.928,
+      "ci95": 0.016,
+      "n": 1000
+     },
+     "2": {
+      "mean": 0.958,
+      "ci95": 0.0124,
+      "n": 1000
+     },
+     "3": {
+      "mean": 0.955,
+      "ci95": 0.0129,
+      "n": 1000
+     }
+    },
+    "answers_none": {
+     "mean": 0.0,
+     "ci95": 0.0,
+     "n": 3000
+    }
+   }
+  }
+ },
+ "events_by_relation": {
+  "P1": {
+   "direct": {
+    "events": 12984,
+    "relative_update": {
+     "mean": 0.0324,
+     "ci95": 0.0002,
+     "n": 12984
+    },
+    "gate_mean": {
+     "mean": 0.0172,
+     "ci95": 0.0001,
+     "n": 12984
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0,
+     0.0005,
+     0.003,
+     0.0131,
+     0.095
+    ],
+    "gate_share_above_half": 0.0003
+   },
+   "related": {
+    "events": 9173,
+    "relative_update": {
+     "mean": 0.0126,
+     "ci95": 0.0001,
+     "n": 9173
+    },
+    "gate_mean": {
+     "mean": 0.0081,
+     "ci95": 0.0,
+     "n": 9173
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0,
+     0.0003,
+     0.0012,
+     0.0048,
+     0.0298
+    ],
+    "gate_share_above_half": 0.0008
+   },
+   "same place": {
+    "events": 12888,
+    "relative_update": {
+     "mean": 0.0116,
+     "ci95": 0.0001,
+     "n": 12888
+    },
+    "gate_mean": {
+     "mean": 0.0079,
+     "ci95": 0.0,
+     "n": 12888
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0,
+     0.0002,
+     0.0011,
+     0.0043,
+     0.0262
+    ],
+    "gate_share_above_half": 0.001
+   },
+   "independent": {
+    "events": 12955,
+    "relative_update": {
+     "mean": 0.012,
+     "ci95": 0.0001,
+     "n": 12955
+    },
+    "gate_mean": {
+     "mean": 0.0082,
+     "ci95": 0.0,
+     "n": 12955
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0,
+     0.0002,
+     0.0012,
+     0.0047,
+     0.0283
+    ],
+    "gate_share_above_half": 0.001
+   }
+  },
+  "P2": {
+   "same place": {
+    "events": 11831,
+    "relative_update": {
+     "mean": 0.0472,
+     "ci95": 0.0004,
+     "n": 11831
+    },
+    "gate_mean": {
+     "mean": 0.0715,
+     "ci95": 0.0004,
+     "n": 11831
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.002,
+     0.0104,
+     0.0307,
+     0.086,
+     0.282
+    ],
+    "gate_share_above_half": 0.0134
+   },
+   "independent": {
+    "events": 36169,
+    "relative_update": {
+     "mean": 0.0518,
+     "ci95": 0.0003,
+     "n": 36169
+    },
+    "gate_mean": {
+     "mean": 0.079,
+     "ci95": 0.0003,
+     "n": 36169
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0018,
+     0.0131,
+     0.0445,
+     0.1193,
+     0.3336
+    ],
+    "gate_share_above_half": 0.0162
+   }
+  },
+  "P3": {
+   "same place": {
+    "events": 3619,
+    "relative_update": {
+     "mean": 0.0965,
+     "ci95": 0.0013,
+     "n": 3619
+    },
+    "gate_mean": {
+     "mean": 0.1349,
+     "ci95": 0.0017,
+     "n": 3619
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.004,
+     0.0217,
+     0.0641,
+     0.1744,
+     0.5328
+    ],
+    "gate_share_above_half": 0.0585
+   },
+   "independent": {
+    "events": 44381,
+    "relative_update": {
+     "mean": 0.1521,
+     "ci95": 0.0006,
+     "n": 44381
+    },
+    "gate_mean": {
+     "mean": 0.1748,
+     "ci95": 0.0006,
+     "n": 44381
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0041,
+     0.0266,
+     0.0865,
+     0.2457,
+     0.6588
+    ],
+    "gate_share_above_half": 0.0992
+   }
+  },
+  "P4": {
+   "direct": {
+    "events": 48000,
+    "relative_update": {
+     "mean": 0.1002,
+     "ci95": 0.0008,
+     "n": 48000
+    },
+    "gate_mean": {
+     "mean": 0.0849,
+     "ci95": 0.0009,
+     "n": 48000
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0002,
+     0.0016,
+     0.0109,
+     0.0676,
+     0.4964
+    ],
+    "gate_share_above_half": 0.0493
+   }
+  },
+  "P5": {
+   "direct": {
+    "events": 48000,
+    "relative_update": {
+     "mean": 0.3541,
+     "ci95": 0.0009,
+     "n": 48000
+    },
+    "gate_mean": {
+     "mean": 0.3977,
+     "ci95": 0.001,
+     "n": 48000
+    },
+    "gate_quantiles_5_25_50_75_95": [
+     0.0025,
+     0.0353,
+     0.2686,
+     0.7872,
+     0.9797
+    ],
+    "gate_share_above_half": 0.3961
+   }
+  }
+ },
+ "initial_state": {
+  "accuracy_P0_by_depth": {
+   "1": {
+    "mean": 0.938,
+    "ci95": 0.015,
+    "n": 1000
+   },
+   "2": {
+    "mean": 0.841,
+    "ci95": 0.0227,
+    "n": 1000
+   },
+   "3": {
+    "mean": 0.798,
+    "ci95": 0.0249,
+    "n": 1000
+   }
+  },
+  "by_position_of_own_fact": {
+   "0": {
+    "mean": 0.8799,
+    "ci95": 0.0364,
+    "n": 308
+   },
+   "1": {
+    "mean": 0.8847,
+    "ci95": 0.0365,
+    "n": 295
+   },
+   "2": {
+    "mean": 0.8863,
+    "ci95": 0.036,
+    "n": 299
+   },
+   "3": {
+    "mean": 0.8978,
+    "ci95": 0.0336,
+    "n": 313
+   },
+   "4": {
+    "mean": 0.8511,
+    "ci95": 0.0416,
+    "n": 282
+   },
+   "5": {
+    "mean": 0.8614,
+    "ci95": 0.039,
+    "n": 303
+   },
+   "6": {
+    "mean": 0.8774,
+    "ci95": 0.0366,
+    "n": 310
+   },
+   "7": {
+    "mean": 0.8127,
+    "ci95": 0.0443,
+    "n": 299
+   },
+   "8": {
+    "mean": 0.7872,
+    "ci95": 0.0467,
+    "n": 296
+   },
+   "9": {
+    "mean": 0.8475,
+    "ci95": 0.0411,
+    "n": 295
+   }
+  },
+  "by_position_of_last_needed_fact": {
+   "0": {
+    "mean": 0.9381,
+    "ci95": 0.0482,
+    "n": 97
+   },
+   "1": {
+    "mean": 0.9333,
+    "ci95": 0.0448,
+    "n": 120
+   },
+   "2": {
+    "mean": 0.9571,
+    "ci95": 0.0312,
+    "n": 163
+   },
+   "3": {
+    "mean": 0.9529,
+    "ci95": 0.0301,
+    "n": 191
+   },
+   "4": {
+    "mean": 0.8848,
+    "ci95": 0.0426,
+    "n": 217
+   },
+   "5": {
+    "mean": 0.8589,
+    "ci95": 0.0378,
+    "n": 326
+   },
+   "6": {
+    "mean": 0.8905,
+    "ci95": 0.0329,
+    "n": 347
+   },
+   "7": {
+    "mean": 0.8385,
+    "ci95": 0.034,
+    "n": 452
+   },
+   "8": {
+    "mean": 0.8084,
+    "ci95": 0.0345,
+    "n": 501
+   },
+   "9": {
+    "mean": 0.8038,
+    "ci95": 0.0322,
+    "n": 586
+   }
+  },
+  "by_depth_and_position_of_own_fact": {
+   "1": {
+    "0-2": {
+     "mean": 0.9502,
+     "ci95": 0.0246,
+     "n": 301
+    },
+    "3-6": {
+     "mean": 0.9488,
+     "ci95": 0.0219,
+     "n": 391
+    },
+    "7-9": {
+     "mean": 0.9123,
+     "ci95": 0.0316,
+     "n": 308
+    }
+   },
+   "2": {
+    "0-2": {
+     "mean": 0.9128,
+     "ci95": 0.0321,
+     "n": 298
+    },
+    "3-6": {
+     "mean": 0.8599,
+     "ci95": 0.0335,
+     "n": 414
+    },
+    "7-9": {
+     "mean": 0.7396,
+     "ci95": 0.0508,
+     "n": 288
+    }
+   },
+   "3": {
+    "0-2": {
+     "mean": 0.7888,
+     "ci95": 0.046,
+     "n": 303
+    },
+    "3-6": {
+     "mean": 0.8114,
+     "ci95": 0.0382,
+     "n": 403
+    },
+    "7-9": {
+     "mean": 0.7891,
+     "ci95": 0.0467,
+     "n": 294
+    }
+   }
+  },
+  "holder_facts_before_item_facts": {
+   "2": {
+    "yes": {
+     "mean": 0.7814,
+     "ci95": 0.0368,
+     "n": 485
+    },
+    "no": {
+     "mean": 0.8971,
+     "ci95": 0.0263,
+     "n": 515
+    }
+   },
+   "3": {
+    "yes": {
+     "mean": 0.7598,
+     "ci95": 0.0628,
+     "n": 179
+    },
+    "no": {
+     "mean": 0.8063,
+     "ci95": 0.027,
+     "n": 821
+    }
+   }
+  }
+ }
+}

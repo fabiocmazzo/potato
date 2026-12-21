@@ -1,0 +1,282 @@
+{
+ "runs/x001-s100/step-003000.pt": {
+  "pairs": {
+   "own-0": {
+    "accuracy": 0.5165,
+    "pair_accuracy": 0.164,
+    "margin": 0.0909856595993042,
+    "mass": 0.6542626698203385
+   },
+   "own-3": {
+    "accuracy": 0.5185,
+    "pair_accuracy": 0.135,
+    "margin": 0.14614951971173287,
+    "mass": 0.2701957233226167
+   },
+   "give-0": {
+    "accuracy": 0.5125,
+    "pair_accuracy": 0.09,
+    "margin": 0.10962569379806518,
+    "mass": 0.005295165476270995
+   },
+   "give-3": {
+    "accuracy": 0.513,
+    "pair_accuracy": 0.069,
+    "margin": 0.07216462451219559,
+    "mass": 0.017254565761192397
+   },
+   "where-0": {
+    "accuracy": 0.491,
+    "pair_accuracy": 0.104,
+    "margin": 0.01777078250050545,
+    "mass": 0.24573232121230104
+   },
+   "where-3": {
+    "accuracy": 0.4945,
+    "pair_accuracy": 0.128,
+    "margin": -0.004788910806179047,
+    "mass": 0.2934651278867386
+   },
+   "move-0": {
+    "accuracy": 0.6845,
+    "pair_accuracy": 0.401,
+    "margin": 1.1862011830806731,
+    "mass": 0.1773783574947156
+   },
+   "move-3": {
+    "accuracy": 0.655,
+    "pair_accuracy": 0.358,
+    "margin": 1.0928948413729667,
+    "mass": 0.23655645501974504
+   },
+   "mean": {
+    "accuracy": 0.5481875,
+    "pair_accuracy": 0.181125,
+    "margin": 0.338875424221158,
+    "mass": 0.23751754824923987
+   }
+  },
+  "natural": {
+   "accuracy": 0.901,
+   "probability": 0.8788705069374185,
+   "n": 5000.0,
+   "n_last": 1331.0,
+   "accuracy_last": 0.8805409466566492,
+   "accuracy_not_last": 0.9084219133278822,
+   "balanced_accuracy": 0.8944814299922657,
+   "probability_last": 0.8485666162053928,
+   "probability_not_last": 0.8898638235262238,
+   "balanced_probability": 0.8692152198658083
+  }
+ },
+ "runs/x001-s100/step-010000.pt": {
+  "pairs": {
+   "own-0": {
+    "accuracy": 0.526,
+    "pair_accuracy": 0.22,
+    "margin": 0.1842513000667095,
+    "mass": 0.7084604043215513
+   },
+   "own-3": {
+    "accuracy": 0.5225,
+    "pair_accuracy": 0.196,
+    "margin": 0.19319749030470848,
+    "mass": 0.2776572153554371
+   },
+   "give-0": {
+    "accuracy": 0.5185,
+    "pair_accuracy": 0.112,
+    "margin": 0.18990172106027603,
+    "mass": 0.01153348482696765
+   },
+   "give-3": {
+    "accuracy": 0.527,
+    "pair_accuracy": 0.07,
+    "margin": 0.1832774645090103,
+    "mass": 0.009042057892926834
+   },
+   "where-0": {
+    "accuracy": 0.5115,
+    "pair_accuracy": 0.138,
+    "margin": 0.03156645292043686,
+    "mass": 0.3330750508157071
+   },
+   "where-3": {
+    "accuracy": 0.5105,
+    "pair_accuracy": 0.197,
+    "margin": 0.027009390741586686,
+    "mass": 0.4639535703281872
+   },
+   "move-0": {
+    "accuracy": 0.764,
+    "pair_accuracy": 0.536,
+    "margin": 1.7951445401608943,
+    "mass": 0.2790937617782038
+   },
+   "move-3": {
+    "accuracy": 0.7005,
+    "pair_accuracy": 0.442,
+    "margin": 1.3311928681135177,
+    "mass": 0.36003702825238
+   },
+   "mean": {
+    "accuracy": 0.5725625000000001,
+    "pair_accuracy": 0.238875,
+    "margin": 0.4919426534846425,
+    "mass": 0.3053565716964201
+   }
+  },
+  "natural": {
+   "accuracy": 0.9294,
+   "probability": 0.9089326923232948,
+   "n": 5000.0,
+   "n_last": 1331.0,
+   "accuracy_last": 0.9023290758827949,
+   "accuracy_not_last": 0.9392204960479694,
+   "balanced_accuracy": 0.9207747859653821,
+   "probability_last": 0.8747203597091531,
+   "probability_not_last": 0.9213438710394088,
+   "balanced_probability": 0.898032115374281
+  }
+ },
+ "runs/x002b-s100/step-003000.pt": {
+  "pairs": {
+   "own-0": {
+    "accuracy": 0.527,
+    "pair_accuracy": 0.244,
+    "margin": 0.15721264013648034,
+    "mass": 0.5564042352610268
+   },
+   "own-3": {
+    "accuracy": 0.514,
+    "pair_accuracy": 0.129,
+    "margin": 0.09937445393204689,
+    "mass": 0.24542369333983516
+   },
+   "give-0": {
+    "accuracy": 0.495,
+    "pair_accuracy": 0.067,
+    "margin": -0.004616652250289917,
+    "mass": 0.0031739051146332715
+   },
+   "give-3": {
+    "accuracy": 0.4945,
+    "pair_accuracy": 0.03,
+    "margin": -0.012187815546989441,
+    "mass": 0.016863195734114073
+   },
+   "where-0": {
+    "accuracy": 0.508,
+    "pair_accuracy": 0.148,
+    "margin": 0.04521271952986717,
+    "mass": 0.33769834260456266
+   },
+   "where-3": {
+    "accuracy": 0.5035,
+    "pair_accuracy": 0.128,
+    "margin": -0.00851070186495781,
+    "mass": 0.3580993234599009
+   },
+   "move-0": {
+    "accuracy": 0.69,
+    "pair_accuracy": 0.409,
+    "margin": 1.3675023956298828,
+    "mass": 0.28196070274570956
+   },
+   "move-3": {
+    "accuracy": 0.6205,
+    "pair_accuracy": 0.348,
+    "margin": 0.7977986032664776,
+    "mass": 0.2744269743144978
+   },
+   "mean": {
+    "accuracy": 0.5440625,
+    "pair_accuracy": 0.187875,
+    "margin": 0.3052232053540647,
+    "mass": 0.25925629657178506
+   }
+  },
+  "natural": {
+   "accuracy": 0.8996,
+   "probability": 0.8736696515891111,
+   "n": 5000.0,
+   "n_last": 1331.0,
+   "accuracy_last": 0.879038317054846,
+   "accuracy_not_last": 0.9070591441809758,
+   "balanced_accuracy": 0.8930487306179109,
+   "probability_last": 0.8456661068367478,
+   "probability_not_last": 0.8838284736292844,
+   "balanced_probability": 0.8647472902330161
+  }
+ },
+ "runs/x002b-s100/step-010000.pt": {
+  "pairs": {
+   "own-0": {
+    "accuracy": 0.5215,
+    "pair_accuracy": 0.205,
+    "margin": 0.12803273701667786,
+    "mass": 0.6374535592054017
+   },
+   "own-3": {
+    "accuracy": 0.5235,
+    "pair_accuracy": 0.179,
+    "margin": 0.1354408118724823,
+    "mass": 0.2752678377094853
+   },
+   "give-0": {
+    "accuracy": 0.511,
+    "pair_accuracy": 0.062,
+    "margin": 0.06812697768211365,
+    "mass": 0.005740868205970059
+   },
+   "give-3": {
+    "accuracy": 0.5,
+    "pair_accuracy": 0.042,
+    "margin": -0.0019162977933883667,
+    "mass": 0.00849608411582257
+   },
+   "where-0": {
+    "accuracy": 0.52,
+    "pair_accuracy": 0.131,
+    "margin": 0.04283536446094513,
+    "mass": 0.28925610974698795
+   },
+   "where-3": {
+    "accuracy": 0.508,
+    "pair_accuracy": 0.155,
+    "margin": 0.010139721482992171,
+    "mass": 0.4257301619052887
+   },
+   "move-0": {
+    "accuracy": 0.763,
+    "pair_accuracy": 0.554,
+    "margin": 1.9939386496841907,
+    "mass": 0.273785172512522
+   },
+   "move-3": {
+    "accuracy": 0.715,
+    "pair_accuracy": 0.497,
+    "margin": 1.4902047231495381,
+    "mass": 0.4029887314729858
+   },
+   "mean": {
+    "accuracy": 0.57025,
+    "pair_accuracy": 0.22812500000000002,
+    "margin": 0.48335033594444393,
+    "mass": 0.28983981560930805
+   }
+  },
+  "natural": {
+   "accuracy": 0.9292,
+   "probability": 0.9073150494394707,
+   "n": 5000.0,
+   "n_last": 1331.0,
+   "accuracy_last": 0.8948159278737791,
+   "accuracy_not_last": 0.9416734805124012,
+   "balanced_accuracy": 0.9182447041930901,
+   "probability_last": 0.869907676982242,
+   "probability_not_last": 0.9208852900337938,
+   "balanced_probability": 0.8953964835080179
+  }
+ }
+}

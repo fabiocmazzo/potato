@@ -1,0 +1,57 @@
+{
+ "data": "data/K1/pilot-6m",
+ "criterion": ">= 200 per kind at r01 for X and XK-seen, D only",
+ "r01": {
+  "R": {
+   "cookie": 743412,
+   "block": 742531,
+   "stone": 742977,
+   "cup": 743199
+  },
+  "NF": {
+   "balloon": 96724,
+   "feather": 96612,
+   "leaf": 96431
+  },
+  "X": {
+   "block": 7581,
+   "cup": 7584,
+   "cookie": 7488,
+   "stone": 7575
+  },
+  "XK-seen": {
+   "cup": 6134,
+   "stone": 6052,
+   "block": 6114,
+   "cookie": 6126
+  }
+ },
+ "r01_parse_failures": 0,
+ "r05": {
+  "R": {
+   "cookie": 713344,
+   "block": 712524,
+   "stone": 713120,
+   "cup": 713272
+  },
+  "XK-seen": {
+   "block": 30662,
+   "cup": 30796,
+   "cookie": 30432,
+   "stone": 30574
+  },
+  "NF": {
+   "balloon": 96724,
+   "feather": 96612,
+   "leaf": 96431
+  },
+  "X": {
+   "stone": 37432,
+   "block": 37588,
+   "cup": 37511,
+   "cookie": 37556
+  }
+ },
+ "r05_parse_failures": 0,
+ "pass": true
+}

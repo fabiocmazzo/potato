@@ -1,0 +1,355 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-A",
+ "seed": 100,
+ "step": 50000,
+ "split": "exploratory-depth",
+ "mean_location": 0.5502,
+ "depths": {
+  "4": {
+   "cases": 4000,
+   "sha256": "28c7aa4bb2545f0b78dfb952c30964e9f186d9785e8c430f3c7f8e2b22e796f3",
+   "location": {
+    "mean": 0.5675,
+    "ci95": 0.0154,
+    "n": 4000
+   },
+   "shallow_control": {
+    "mean": 0.7455,
+    "ci95": 0.0135,
+    "n": 4000
+   },
+   "shallow_control_by_depth": {
+    "1": {
+     "mean": 0.9068,
+     "ci95": 0.019,
+     "n": 901
+    },
+    "2": {
+     "mean": 0.7377,
+     "ci95": 0.0214,
+     "n": 1628
+    },
+    "3": {
+     "mean": 0.6553,
+     "ci95": 0.0243,
+     "n": 1471
+    }
+   },
+   "item_moved": {
+    "mean": 0.4764,
+    "ci95": 0.0182,
+    "n": 2907
+   },
+   "item_never_moved": {
+    "mean": 0.8097,
+    "ci95": 0.0233,
+    "n": 1093
+   },
+   "by_actions": {
+    "8-10": {
+     "mean": 0.5641,
+     "ci95": 0.0267,
+     "n": 1326
+    },
+    "11-13": {
+     "mean": 0.573,
+     "ci95": 0.0261,
+     "n": 1377
+    },
+    "14-16": {
+     "mean": 0.5652,
+     "ci95": 0.027,
+     "n": 1297
+    }
+   },
+   "container_excluding_none": {
+    "mean": 0.768,
+    "ci95": 0.0161,
+    "n": 2646
+   },
+   "holder_excluding_none": {
+    "mean": 0.7218,
+    "ci95": 0.0336,
+    "n": 683
+   },
+   "rules": {
+    "initial_location": {
+     "mean": 0.282,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_move": {
+     "mean": 0.272,
+     "ci95": 0.0138,
+     "n": 4000
+    },
+    "last_mention": {
+     "mean": 0.2705,
+     "ci95": 0.0138,
+     "n": 4000
+    },
+    "most_mentioned": {
+     "mean": 0.2643,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "last_actor": {
+     "mean": 0.263,
+     "ci95": 0.0136,
+     "n": 4000
+    },
+    "assume_failure": {
+     "mean": 0.2763,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_toucher": {
+     "mean": 0.3882,
+     "ci95": 0.0151,
+     "n": 4000
+    },
+    "touch_place": {
+     "mean": 0.379,
+     "ci95": 0.015,
+     "n": 4000
+    },
+    "assume_success": {
+     "mean": 0.5148,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   }
+  },
+  "5": {
+   "cases": 4000,
+   "sha256": "5697db2ed9ceb522e49309515bd4858715c7dc33109550cb1e681ea078814af6",
+   "location": {
+    "mean": 0.5428,
+    "ci95": 0.0154,
+    "n": 4000
+   },
+   "shallow_control": {
+    "mean": 0.7352,
+    "ci95": 0.0137,
+    "n": 4000
+   },
+   "shallow_control_by_depth": {
+    "1": {
+     "mean": 0.9136,
+     "ci95": 0.019,
+     "n": 845
+    },
+    "2": {
+     "mean": 0.7352,
+     "ci95": 0.0214,
+     "n": 1635
+    },
+    "3": {
+     "mean": 0.6362,
+     "ci95": 0.0242,
+     "n": 1520
+    }
+   },
+   "item_moved": {
+    "mean": 0.4581,
+    "ci95": 0.0179,
+    "n": 2986
+   },
+   "item_never_moved": {
+    "mean": 0.7919,
+    "ci95": 0.025,
+    "n": 1014
+   },
+   "by_actions": {
+    "8-10": {
+     "mean": 0.5202,
+     "ci95": 0.0266,
+     "n": 1361
+    },
+    "11-13": {
+     "mean": 0.5467,
+     "ci95": 0.0267,
+     "n": 1337
+    },
+    "14-16": {
+     "mean": 0.5622,
+     "ci95": 0.027,
+     "n": 1302
+    }
+   },
+   "container_excluding_none": {
+    "mean": 0.6836,
+    "ci95": 0.0171,
+    "n": 2851
+   },
+   "holder_excluding_none": {
+    "mean": 0.7137,
+    "ci95": 0.0335,
+    "n": 702
+   },
+   "rules": {
+    "initial_location": {
+     "mean": 0.264,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "last_move": {
+     "mean": 0.2758,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_mention": {
+     "mean": 0.2758,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "most_mentioned": {
+     "mean": 0.2652,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "last_actor": {
+     "mean": 0.2682,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "assume_failure": {
+     "mean": 0.279,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_toucher": {
+     "mean": 0.3623,
+     "ci95": 0.0149,
+     "n": 4000
+    },
+    "touch_place": {
+     "mean": 0.3447,
+     "ci95": 0.0147,
+     "n": 4000
+    },
+    "assume_success": {
+     "mean": 0.5173,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   }
+  },
+  "6": {
+   "cases": 4000,
+   "sha256": "eef638a866e62af13ef17d8c81184020567744e5953164d95d4024dfa6d6c159",
+   "location": {
+    "mean": 0.5403,
+    "ci95": 0.0154,
+    "n": 4000
+   },
+   "shallow_control": {
+    "mean": 0.7492,
+    "ci95": 0.0134,
+    "n": 4000
+   },
+   "shallow_control_by_depth": {
+    "1": {
+     "mean": 0.9348,
+     "ci95": 0.0186,
+     "n": 675
+    },
+    "2": {
+     "mean": 0.7608,
+     "ci95": 0.0199,
+     "n": 1764
+    },
+    "3": {
+     "mean": 0.656,
+     "ci95": 0.0236,
+     "n": 1561
+    }
+   },
+   "item_moved": {
+    "mean": 0.4522,
+    "ci95": 0.018,
+    "n": 2926
+   },
+   "item_never_moved": {
+    "mean": 0.7803,
+    "ci95": 0.0248,
+    "n": 1074
+   },
+   "by_actions": {
+    "8-10": {
+     "mean": 0.5259,
+     "ci95": 0.0272,
+     "n": 1291
+    },
+    "11-13": {
+     "mean": 0.5273,
+     "ci95": 0.0262,
+     "n": 1394
+    },
+    "14-16": {
+     "mean": 0.5681,
+     "ci95": 0.0268,
+     "n": 1315
+    }
+   },
+   "container_excluding_none": {
+    "mean": 0.626,
+    "ci95": 0.0174,
+    "n": 2979
+   },
+   "holder_excluding_none": {
+    "mean": 0.7414,
+    "ci95": 0.034,
+    "n": 638
+   },
+   "rules": {
+    "initial_location": {
+     "mean": 0.2822,
+     "ci95": 0.014,
+     "n": 4000
+    },
+    "last_move": {
+     "mean": 0.2702,
+     "ci95": 0.0138,
+     "n": 4000
+    },
+    "last_mention": {
+     "mean": 0.2693,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "most_mentioned": {
+     "mean": 0.2567,
+     "ci95": 0.0135,
+     "n": 4000
+    },
+    "last_actor": {
+     "mean": 0.2695,
+     "ci95": 0.0138,
+     "n": 4000
+    },
+    "assume_failure": {
+     "mean": 0.2797,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_toucher": {
+     "mean": 0.3835,
+     "ci95": 0.0151,
+     "n": 4000
+    },
+    "touch_place": {
+     "mean": 0.3532,
+     "ci95": 0.0148,
+     "n": 4000
+    },
+    "assume_success": {
+     "mean": 0.5065,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   }
+  }
+ }
+}

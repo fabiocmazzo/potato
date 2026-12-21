@@ -1,0 +1,1207 @@
+{
+ "exploratory": true,
+ "limit": 3,
+ "training_check": {
+  "trajectories": 20000,
+  "valid_actions_rejected": {
+   "L-create": 0,
+   "L-result": 0
+  }
+ },
+ "oracles": {
+  "4": {
+   "L-create": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.435,
+      "ci95": 0.0154,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.0523,
+      "ci95": 0.0069,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.0855,
+      "ci95": 0.0087,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.224,
+      "ci95": 0.0129,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.6565,
+     "ci95": 0.0147,
+     "n": 4000
+    }
+   },
+   "L-result": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.676,
+      "ci95": 0.0145,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.0707,
+      "ci95": 0.0079,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.1255,
+      "ci95": 0.0103,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.3823,
+      "ci95": 0.0151,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.865,
+     "ci95": 0.0106,
+     "n": 4000
+    }
+   },
+   "placebo": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.154,
+      "ci95": 0.0112,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.037,
+      "ci95": 0.0059,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.061,
+      "ci95": 0.0074,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.1053,
+      "ci95": 0.0095,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.4845,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   },
+   "rejected_actions": {
+    "L-create": {
+     "TAKE": 1985,
+     "INSERT": 1286
+    },
+    "L-result": {
+     "GIVE": 348,
+     "TAKE": 1768,
+     "INSERT": 1391,
+     "DROP": 737,
+     "REMOVE": 394
+    }
+   }
+  },
+  "5": {
+   "L-create": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.4958,
+      "ci95": 0.0155,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.0718,
+      "ci95": 0.008,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.1035,
+      "ci95": 0.0094,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.2475,
+      "ci95": 0.0134,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.7793,
+     "ci95": 0.0129,
+     "n": 4000
+    }
+   },
+   "L-result": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.68,
+      "ci95": 0.0145,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.0852,
+      "ci95": 0.0087,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.1268,
+      "ci95": 0.0103,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.3895,
+      "ci95": 0.0151,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.9032,
+     "ci95": 0.0092,
+     "n": 4000
+    }
+   },
+   "placebo": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.1715,
+      "ci95": 0.0117,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.048,
+      "ci95": 0.0066,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.0665,
+      "ci95": 0.0077,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.119,
+      "ci95": 0.01,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.515,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   },
+   "rejected_actions": {
+    "L-create": {
+     "TAKE": 2213,
+     "INSERT": 1799
+    },
+    "L-result": {
+     "DROP": 683,
+     "GIVE": 427,
+     "INSERT": 1784,
+     "TAKE": 1861,
+     "REMOVE": 398
+    }
+   }
+  },
+  "6": {
+   "L-create": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.5322,
+      "ci95": 0.0155,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.1007,
+      "ci95": 0.0093,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.131,
+      "ci95": 0.0105,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.2485,
+      "ci95": 0.0134,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.8915,
+     "ci95": 0.0096,
+     "n": 4000
+    }
+   },
+   "L-result": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.6697,
+      "ci95": 0.0146,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.109,
+      "ci95": 0.0097,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.1402,
+      "ci95": 0.0108,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.3495,
+      "ci95": 0.0148,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.9283,
+     "ci95": 0.008,
+     "n": 4000
+    }
+   },
+   "placebo": {
+    "answer_differs": {
+     "location": {
+      "mean": 0.178,
+      "ci95": 0.0119,
+      "n": 4000
+     },
+     "container": {
+      "mean": 0.0642,
+      "ci95": 0.0076,
+      "n": 4000
+     },
+     "holder": {
+      "mean": 0.0637,
+      "ci95": 0.0076,
+      "n": 4000
+     },
+     "shallow": {
+      "mean": 0.1225,
+      "ci95": 0.0102,
+      "n": 4000
+     }
+    },
+    "state_differs": {
+     "mean": 0.5415,
+     "ci95": 0.0154,
+     "n": 4000
+    }
+   },
+   "rejected_actions": {
+    "L-create": {
+     "INSERT": 2335,
+     "TAKE": 2516
+    },
+    "L-result": {
+     "INSERT": 2210,
+     "TAKE": 2060,
+     "DROP": 442,
+     "GIVE": 519,
+     "REMOVE": 426
+    }
+   }
+  },
+  "all": {
+   "L-create": {
+    "location": {
+     "mean": 0.4877,
+     "ci95": 0.0089,
+     "n": 12000
+    },
+    "container": {
+     "mean": 0.0749,
+     "ci95": 0.0047,
+     "n": 12000
+    },
+    "holder": {
+     "mean": 0.1067,
+     "ci95": 0.0055,
+     "n": 12000
+    },
+    "shallow": {
+     "mean": 0.24,
+     "ci95": 0.0076,
+     "n": 12000
+    }
+   },
+   "L-result": {
+    "location": {
+     "mean": 0.6752,
+     "ci95": 0.0084,
+     "n": 12000
+    },
+    "container": {
+     "mean": 0.0883,
+     "ci95": 0.0051,
+     "n": 12000
+    },
+    "holder": {
+     "mean": 0.1308,
+     "ci95": 0.006,
+     "n": 12000
+    },
+    "shallow": {
+     "mean": 0.3738,
+     "ci95": 0.0087,
+     "n": 12000
+    }
+   },
+   "placebo": {
+    "location": {
+     "mean": 0.1678,
+     "ci95": 0.0067,
+     "n": 12000
+    },
+    "container": {
+     "mean": 0.0498,
+     "ci95": 0.0039,
+     "n": 12000
+    },
+    "holder": {
+     "mean": 0.0637,
+     "ci95": 0.0044,
+     "n": 12000
+    },
+    "shallow": {
+     "mean": 0.1156,
+     "ci95": 0.0057,
+     "n": 12000
+    }
+   }
+  }
+ },
+ "models": {
+  "Transformer+GRU": {
+   "seed": 100,
+   "step": 50000,
+   "location": {
+    "accuracy": {
+     "mean": 0.3936,
+     "ci95": 0.0087,
+     "n": 12000
+    },
+    "L-create": {
+     "accuracy_where_equal": {
+      "mean": 0.4736,
+      "ci95": 0.0125,
+      "n": 6148
+     },
+     "accuracy_where_different": {
+      "mean": 0.3095,
+      "ci95": 0.0118,
+      "n": 5852
+     },
+     "says_alternative_where_different": {
+      "mean": 0.5062,
+      "ci95": 0.0128,
+      "n": 5852
+     },
+     "errors_matching_all": {
+      "mean": 0.407,
+      "ci95": 0.0113,
+      "n": 7277
+     },
+     "errors_matching_where_different": {
+      "mean": 0.733,
+      "ci95": 0.0136,
+      "n": 4041
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.5553,
+      "ci95": 0.0114,
+      "n": 7277
+     }
+    },
+    "L-result": {
+     "accuracy_where_equal": {
+      "mean": 0.5881,
+      "ci95": 0.0155,
+      "n": 3897
+     },
+     "accuracy_where_different": {
+      "mean": 0.3,
+      "ci95": 0.01,
+      "n": 8103
+     },
+     "says_alternative_where_different": {
+      "mean": 0.4302,
+      "ci95": 0.0108,
+      "n": 8103
+     },
+     "errors_matching_all": {
+      "mean": 0.479,
+      "ci95": 0.0115,
+      "n": 7277
+     },
+     "errors_matching_where_different": {
+      "mean": 0.6146,
+      "ci95": 0.0127,
+      "n": 5672
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.7794,
+      "ci95": 0.0095,
+      "n": 7277
+     }
+    },
+    "placebo": {
+     "accuracy_where_equal": {
+      "mean": 0.3803,
+      "ci95": 0.0095,
+      "n": 9986
+     },
+     "accuracy_where_different": {
+      "mean": 0.4593,
+      "ci95": 0.0218,
+      "n": 2014
+     },
+     "says_alternative_where_different": {
+      "mean": 0.1892,
+      "ci95": 0.0171,
+      "n": 2014
+     },
+     "errors_matching_all": {
+      "mean": 0.0524,
+      "ci95": 0.0051,
+      "n": 7277
+     },
+     "errors_matching_where_different": {
+      "mean": 0.3499,
+      "ci95": 0.0283,
+      "n": 1089
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.1496,
+      "ci95": 0.0082,
+      "n": 7277
+     }
+    },
+    "errors_where_limit_and_placebo_compete": {
+     "n": 229,
+     "match_limit": {
+      "mean": 0.5721,
+      "ci95": 0.0642,
+      "n": 229
+     },
+     "match_placebo": {
+      "mean": 0.1834,
+      "ci95": 0.0502,
+      "n": 229
+     }
+    }
+   },
+   "container": {
+    "accuracy": {
+     "mean": 0.9278,
+     "ci95": 0.0046,
+     "n": 12000
+    },
+    "L-create": {
+     "accuracy_where_equal": {
+      "mean": 0.9635,
+      "ci95": 0.0035,
+      "n": 11101
+     },
+     "accuracy_where_different": {
+      "mean": 0.4872,
+      "ci95": 0.0327,
+      "n": 899
+     },
+     "says_alternative_where_different": {
+      "mean": 0.4816,
+      "ci95": 0.0327,
+      "n": 899
+     },
+     "errors_matching_all": {
+      "mean": 0.5,
+      "ci95": 0.0333,
+      "n": 866
+     },
+     "errors_matching_where_different": {
+      "mean": 0.9393,
+      "ci95": 0.0218,
+      "n": 461
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.5323,
+      "ci95": 0.0333,
+      "n": 866
+     }
+    },
+    "L-result": {
+     "accuracy_where_equal": {
+      "mean": 0.967,
+      "ci95": 0.0033,
+      "n": 10940
+     },
+     "accuracy_where_different": {
+      "mean": 0.5236,
+      "ci95": 0.0301,
+      "n": 1060
+     },
+     "says_alternative_where_different": {
+      "mean": 0.4226,
+      "ci95": 0.0298,
+      "n": 1060
+     },
+     "errors_matching_all": {
+      "mean": 0.5173,
+      "ci95": 0.0333,
+      "n": 866
+     },
+     "errors_matching_where_different": {
+      "mean": 0.8871,
+      "ci95": 0.0276,
+      "n": 505
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.5831,
+      "ci95": 0.0329,
+      "n": 866
+     }
+    },
+    "placebo": {
+     "accuracy_where_equal": {
+      "mean": 0.9459,
+      "ci95": 0.0042,
+      "n": 11403
+     },
+     "accuracy_where_different": {
+      "mean": 0.5829,
+      "ci95": 0.0396,
+      "n": 597
+     },
+     "says_alternative_where_different": {
+      "mean": 0.2965,
+      "ci95": 0.0367,
+      "n": 597
+     },
+     "errors_matching_all": {
+      "mean": 0.2044,
+      "ci95": 0.0269,
+      "n": 866
+     },
+     "errors_matching_where_different": {
+      "mean": 0.7108,
+      "ci95": 0.0564,
+      "n": 249
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.2875,
+      "ci95": 0.0302,
+      "n": 866
+     }
+    },
+    "errors_where_limit_and_placebo_compete": {
+     "n": 60,
+     "match_limit": {
+      "mean": 0.85,
+      "ci95": 0.0911,
+      "n": 60
+     },
+     "match_placebo": {
+      "mean": 0.0833,
+      "ci95": 0.0705,
+      "n": 60
+     }
+    }
+   },
+   "holder": {
+    "accuracy": {
+     "mean": 0.9316,
+     "ci95": 0.0045,
+     "n": 12000
+    },
+    "L-create": {
+     "accuracy_where_equal": {
+      "mean": 0.9545,
+      "ci95": 0.0039,
+      "n": 10720
+     },
+     "accuracy_where_different": {
+      "mean": 0.7398,
+      "ci95": 0.024,
+      "n": 1280
+     },
+     "says_alternative_where_different": {
+      "mean": 0.2102,
+      "ci95": 0.0223,
+      "n": 1280
+     },
+     "errors_matching_all": {
+      "mean": 0.3276,
+      "ci95": 0.0321,
+      "n": 821
+     },
+     "errors_matching_where_different": {
+      "mean": 0.8078,
+      "ci95": 0.0424,
+      "n": 333
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.4056,
+      "ci95": 0.0336,
+      "n": 821
+     }
+    },
+    "L-result": {
+     "accuracy_where_equal": {
+      "mean": 0.9592,
+      "ci95": 0.0038,
+      "n": 10430
+     },
+     "accuracy_where_different": {
+      "mean": 0.7484,
+      "ci95": 0.0215,
+      "n": 1570
+     },
+     "says_alternative_where_different": {
+      "mean": 0.1707,
+      "ci95": 0.0186,
+      "n": 1570
+     },
+     "errors_matching_all": {
+      "mean": 0.3264,
+      "ci95": 0.0321,
+      "n": 821
+     },
+     "errors_matching_where_different": {
+      "mean": 0.6785,
+      "ci95": 0.0461,
+      "n": 395
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.4811,
+      "ci95": 0.0342,
+      "n": 821
+     }
+    },
+    "placebo": {
+     "accuracy_where_equal": {
+      "mean": 0.9483,
+      "ci95": 0.0041,
+      "n": 11235
+     },
+     "accuracy_where_different": {
+      "mean": 0.6863,
+      "ci95": 0.0329,
+      "n": 765
+     },
+     "says_alternative_where_different": {
+      "mean": 0.2327,
+      "ci95": 0.03,
+      "n": 765
+     },
+     "errors_matching_all": {
+      "mean": 0.2168,
+      "ci95": 0.0282,
+      "n": 821
+     },
+     "errors_matching_where_different": {
+      "mean": 0.7417,
+      "ci95": 0.0555,
+      "n": 240
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.2923,
+      "ci95": 0.0311,
+      "n": 821
+     }
+    },
+    "errors_where_limit_and_placebo_compete": {
+     "n": 56,
+     "match_limit": {
+      "mean": 0.5893,
+      "ci95": 0.13,
+      "n": 56
+     },
+     "match_placebo": {
+      "mean": 0.4107,
+      "ci95": 0.13,
+      "n": 56
+     }
+    }
+   },
+   "shallow": {
+    "accuracy": {
+     "mean": 0.8462,
+     "ci95": 0.0065,
+     "n": 12000
+    },
+    "L-create": {
+     "accuracy_where_equal": {
+      "mean": 0.8412,
+      "ci95": 0.0075,
+      "n": 9120
+     },
+     "accuracy_where_different": {
+      "mean": 0.8618,
+      "ci95": 0.0126,
+      "n": 2880
+     },
+     "says_alternative_where_different": {
+      "mean": 0.0875,
+      "ci95": 0.0103,
+      "n": 2880
+     },
+     "errors_matching_all": {
+      "mean": 0.1365,
+      "ci95": 0.0157,
+      "n": 1846
+     },
+     "errors_matching_where_different": {
+      "mean": 0.6332,
+      "ci95": 0.0474,
+      "n": 398
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.2156,
+      "ci95": 0.0188,
+      "n": 1846
+     }
+    },
+    "L-result": {
+     "accuracy_where_equal": {
+      "mean": 0.8539,
+      "ci95": 0.008,
+      "n": 7515
+     },
+     "accuracy_where_different": {
+      "mean": 0.8332,
+      "ci95": 0.0109,
+      "n": 4485
+     },
+     "says_alternative_where_different": {
+      "mean": 0.0767,
+      "ci95": 0.0078,
+      "n": 4485
+     },
+     "errors_matching_all": {
+      "mean": 0.1863,
+      "ci95": 0.0178,
+      "n": 1846
+     },
+     "errors_matching_where_different": {
+      "mean": 0.4599,
+      "ci95": 0.0357,
+      "n": 748
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.4052,
+      "ci95": 0.0224,
+      "n": 1846
+     }
+    },
+    "placebo": {
+     "accuracy_where_equal": {
+      "mean": 0.8579,
+      "ci95": 0.0066,
+      "n": 10613
+     },
+     "accuracy_where_different": {
+      "mean": 0.7563,
+      "ci95": 0.0226,
+      "n": 1387
+     },
+     "says_alternative_where_different": {
+      "mean": 0.1442,
+      "ci95": 0.0185,
+      "n": 1387
+     },
+     "errors_matching_all": {
+      "mean": 0.1083,
+      "ci95": 0.0142,
+      "n": 1846
+     },
+     "errors_matching_where_different": {
+      "mean": 0.5917,
+      "ci95": 0.0525,
+      "n": 338
+     },
+     "share_of_errors_where_different": {
+      "mean": 0.1831,
+      "ci95": 0.0176,
+      "n": 1846
+     }
+    },
+    "errors_where_limit_and_placebo_compete": {
+     "n": 76,
+     "match_limit": {
+      "mean": 0.4605,
+      "ci95": 0.1128,
+      "n": 76
+     },
+     "match_placebo": {
+      "mean": 0.4737,
+      "ci95": 0.113,
+      "n": 76
+     }
+    }
+   },
+   "location_by_depth": {
+    "4": {
+     "accuracy": {
+      "mean": 0.382,
+      "ci95": 0.0151,
+      "n": 4000
+     },
+     "L-create": {
+      "accuracy_where_equal": {
+       "mean": 0.4332,
+       "ci95": 0.0204,
+       "n": 2260
+      },
+      "accuracy_where_different": {
+       "mean": 0.3155,
+       "ci95": 0.0218,
+       "n": 1740
+      },
+      "says_alternative_where_different": {
+       "mean": 0.5621,
+       "ci95": 0.0233,
+       "n": 1740
+      },
+      "errors_matching_all": {
+       "mean": 0.3956,
+       "ci95": 0.0193,
+       "n": 2472
+      },
+      "errors_matching_where_different": {
+       "mean": 0.8212,
+       "ci95": 0.0218,
+       "n": 1191
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.4818,
+       "ci95": 0.0197,
+       "n": 2472
+      }
+     },
+     "L-result": {
+      "accuracy_where_equal": {
+       "mean": 0.5849,
+       "ci95": 0.0268,
+       "n": 1296
+      },
+      "accuracy_where_different": {
+       "mean": 0.2848,
+       "ci95": 0.017,
+       "n": 2704
+      },
+      "says_alternative_where_different": {
+       "mean": 0.4482,
+       "ci95": 0.0187,
+       "n": 2704
+      },
+      "errors_matching_all": {
+       "mean": 0.4903,
+       "ci95": 0.0197,
+       "n": 2472
+      },
+      "errors_matching_where_different": {
+       "mean": 0.6267,
+       "ci95": 0.0216,
+       "n": 1934
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.7824,
+       "ci95": 0.0163,
+       "n": 2472
+      }
+     },
+     "placebo": {
+      "accuracy_where_equal": {
+       "mean": 0.3614,
+       "ci95": 0.0162,
+       "n": 3384
+      },
+      "accuracy_where_different": {
+       "mean": 0.4951,
+       "ci95": 0.0395,
+       "n": 616
+      },
+      "says_alternative_where_different": {
+       "mean": 0.1656,
+       "ci95": 0.0294,
+       "n": 616
+      },
+      "errors_matching_all": {
+       "mean": 0.0413,
+       "ci95": 0.0078,
+       "n": 2472
+      },
+      "errors_matching_where_different": {
+       "mean": 0.328,
+       "ci95": 0.0523,
+       "n": 311
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.1258,
+       "ci95": 0.0131,
+       "n": 2472
+      }
+     },
+     "errors_where_limit_and_placebo_compete": {
+      "n": 82,
+      "match_limit": {
+       "mean": 0.622,
+       "ci95": 0.1056,
+       "n": 82
+      },
+      "match_placebo": {
+       "mean": 0.1951,
+       "ci95": 0.0863,
+       "n": 82
+      }
+     }
+    },
+    "5": {
+     "accuracy": {
+      "mean": 0.3862,
+      "ci95": 0.0151,
+      "n": 4000
+     },
+     "L-create": {
+      "accuracy_where_equal": {
+       "mean": 0.467,
+       "ci95": 0.0218,
+       "n": 2017
+      },
+      "accuracy_where_different": {
+       "mean": 0.3041,
+       "ci95": 0.0203,
+       "n": 1983
+      },
+      "says_alternative_where_different": {
+       "mean": 0.4962,
+       "ci95": 0.022,
+       "n": 1983
+      },
+      "errors_matching_all": {
+       "mean": 0.4008,
+       "ci95": 0.0194,
+       "n": 2455
+      },
+      "errors_matching_where_different": {
+       "mean": 0.713,
+       "ci95": 0.0239,
+       "n": 1380
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.5621,
+       "ci95": 0.0196,
+       "n": 2455
+      }
+     },
+     "L-result": {
+      "accuracy_where_equal": {
+       "mean": 0.5859,
+       "ci95": 0.027,
+       "n": 1280
+      },
+      "accuracy_where_different": {
+       "mean": 0.2923,
+       "ci95": 0.0171,
+       "n": 2720
+      },
+      "says_alternative_where_different": {
+       "mean": 0.4246,
+       "ci95": 0.0186,
+       "n": 2720
+      },
+      "errors_matching_all": {
+       "mean": 0.4705,
+       "ci95": 0.0197,
+       "n": 2455
+      },
+      "errors_matching_where_different": {
+       "mean": 0.6,
+       "ci95": 0.0219,
+       "n": 1925
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.7841,
+       "ci95": 0.0163,
+       "n": 2455
+      }
+     },
+     "placebo": {
+      "accuracy_where_equal": {
+       "mean": 0.3814,
+       "ci95": 0.0165,
+       "n": 3314
+      },
+      "accuracy_where_different": {
+       "mean": 0.4096,
+       "ci95": 0.0368,
+       "n": 686
+      },
+      "says_alternative_where_different": {
+       "mean": 0.2259,
+       "ci95": 0.0313,
+       "n": 686
+      },
+      "errors_matching_all": {
+       "mean": 0.0631,
+       "ci95": 0.0096,
+       "n": 2455
+      },
+      "errors_matching_where_different": {
+       "mean": 0.3827,
+       "ci95": 0.0474,
+       "n": 405
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.165,
+       "ci95": 0.0147,
+       "n": 2455
+      }
+     },
+     "errors_where_limit_and_placebo_compete": {
+      "n": 76,
+      "match_limit": {
+       "mean": 0.5263,
+       "ci95": 0.113,
+       "n": 76
+      },
+      "match_placebo": {
+       "mean": 0.2237,
+       "ci95": 0.0943,
+       "n": 76
+      }
+     }
+    },
+    "6": {
+     "accuracy": {
+      "mean": 0.4125,
+      "ci95": 0.0153,
+      "n": 4000
+     },
+     "L-create": {
+      "accuracy_where_equal": {
+       "mean": 0.5297,
+       "ci95": 0.0226,
+       "n": 1871
+      },
+      "accuracy_where_different": {
+       "mean": 0.3095,
+       "ci95": 0.0196,
+       "n": 2129
+      },
+      "says_alternative_where_different": {
+       "mean": 0.4697,
+       "ci95": 0.0212,
+       "n": 2129
+      },
+      "errors_matching_all": {
+       "mean": 0.4255,
+       "ci95": 0.02,
+       "n": 2350
+      },
+      "errors_matching_where_different": {
+       "mean": 0.6803,
+       "ci95": 0.0238,
+       "n": 1470
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.6255,
+       "ci95": 0.0196,
+       "n": 2350
+      }
+     },
+     "L-result": {
+      "accuracy_where_equal": {
+       "mean": 0.5935,
+       "ci95": 0.0265,
+       "n": 1321
+      },
+      "accuracy_where_different": {
+       "mean": 0.3233,
+       "ci95": 0.0177,
+       "n": 2679
+      },
+      "says_alternative_where_different": {
+       "mean": 0.4177,
+       "ci95": 0.0187,
+       "n": 2679
+      },
+      "errors_matching_all": {
+       "mean": 0.4762,
+       "ci95": 0.0202,
+       "n": 2350
+      },
+      "errors_matching_where_different": {
+       "mean": 0.6172,
+       "ci95": 0.0224,
+       "n": 1813
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.7715,
+       "ci95": 0.017,
+       "n": 2350
+      }
+     },
+     "placebo": {
+      "accuracy_where_equal": {
+       "mean": 0.3987,
+       "ci95": 0.0167,
+       "n": 3288
+      },
+      "accuracy_where_different": {
+       "mean": 0.4761,
+       "ci95": 0.0367,
+       "n": 712
+      },
+      "says_alternative_where_different": {
+       "mean": 0.1742,
+       "ci95": 0.0279,
+       "n": 712
+      },
+      "errors_matching_all": {
+       "mean": 0.0528,
+       "ci95": 0.009,
+       "n": 2350
+      },
+      "errors_matching_where_different": {
+       "mean": 0.3324,
+       "ci95": 0.0479,
+       "n": 373
+      },
+      "share_of_errors_where_different": {
+       "mean": 0.1587,
+       "ci95": 0.0148,
+       "n": 2350
+      }
+     },
+     "errors_where_limit_and_placebo_compete": {
+      "n": 71,
+      "match_limit": {
+       "mean": 0.5634,
+       "ci95": 0.1162,
+       "n": 71
+      },
+      "match_placebo": {
+       "mean": 0.1268,
+       "ci95": 0.0779,
+       "n": 71
+      }
+     }
+    }
+   }
+  }
+ }
+}

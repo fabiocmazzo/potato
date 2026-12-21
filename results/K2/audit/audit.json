@@ -1,0 +1,198 @@
+{
+ "pass": true,
+ "gates": {
+  "S1 consistency": {
+   "pass": true,
+   "stories": 1000000,
+   "errors": 0,
+   "injected": 2998,
+   "caught": 2998,
+   "questions": {
+    "WHO": 1304582,
+    "WHERE": 1432591,
+    "WHAT": 905099
+   }
+  },
+  "S2 BIND and BROKEN matched": {
+   "pass": true,
+   "unmatched": 0,
+   "identical_by_chance": 22
+  },
+  "S3 shortcuts on BIND": {
+   "pass": true,
+   "limit": 60.0,
+   "best": {
+    "WHO": 48.8,
+    "WHERE": 58.9,
+    "WHAT": 54.8
+   },
+   "rules": {
+    "WHO": {
+     "last of the type": 21.7,
+     "most frequent of the type": 40.0,
+     "last with the key, last position": 31.3,
+     "last with the key, first position": 31.5,
+     "one before the last with the key": 43.6,
+     "first with the key": 48.8,
+     "most frequent with the key": 43.5
+    },
+    "WHERE": {
+     "last of the type": 22.6,
+     "most frequent of the type": 37.3,
+     "last with the key, last position": 30.9,
+     "last with the key, first position": 30.9,
+     "one before the last with the key": 45.5,
+     "first with the key": 58.9,
+     "most frequent with the key": 47.9
+    },
+    "WHAT": {
+     "last of the type": 17.3,
+     "most frequent of the type": 31.4,
+     "last with the key, last position": 27.9,
+     "last with the key, first position": 27.9,
+     "one before the last with the key": 45.0,
+     "first with the key": 54.8,
+     "most frequent with the key": 47.2
+    }
+   }
+  },
+  "S4 no binding left in BROKEN": {
+   "pass": true,
+   "tracking_the_state": {
+    "WHO": 38.1,
+    "WHERE": 37.7,
+    "WHAT": 36.3
+   },
+   "best_shortcut": {
+    "WHO": 39.5,
+    "WHERE": 38.8,
+    "WHAT": 36.7
+   },
+   "rules": {
+    "WHO": {
+     "last of the type": 38.5,
+     "most frequent of the type": 39.5,
+     "last with the key, last position": 36.4,
+     "last with the key, first position": 35.8,
+     "one before the last with the key": 36.2,
+     "first with the key": 36.0,
+     "most frequent with the key": 36.4
+    },
+    "WHERE": {
+     "last of the type": 38.8,
+     "most frequent of the type": 37.6,
+     "last with the key, last position": 32.6,
+     "last with the key, first position": 31.9,
+     "one before the last with the key": 32.2,
+     "first with the key": 31.9,
+     "most frequent with the key": 31.8
+    },
+    "WHAT": {
+     "last of the type": 36.3,
+     "most frequent of the type": 36.7,
+     "last with the key, last position": 34.1,
+     "last with the key, first position": 34.1,
+     "one before the last with the key": 34.1,
+     "first with the key": 34.1,
+     "most frequent with the key": 34.2
+    }
+   }
+  },
+  "S5 disjoint vocabulary": {
+   "pass": true,
+   "symbolic": [
+    4096,
+    4351
+   ],
+   "tinystories_max": 4095
+  },
+  "S6 reproducible": {
+   "pass": true,
+   "sha256": {
+    "bind": "5ed23a0b37d2d7725f4415345bf44e8094e51b680aeb224a94c0c6d1f08b0a6f",
+    "broken": "64b05f2caf1f4080628f1ee244a93d9dceb4eea2ddb87782d9bc5e66457f93fc"
+   }
+  },
+  "P1 pairs differ in two traded tokens": {
+   "pass": true,
+   "pairs": 8000,
+   "bad": 0
+  },
+  "P2 independent answers": {
+   "pass": true,
+   "contexts": 16000,
+   "wrong": 0,
+   "swapped_answers_caught": "2000/2000"
+  },
+  "P3 shortcuts on the pairs": {
+   "pass": true,
+   "limit": 60.0,
+   "rates": {
+    "own-0": {
+     "last": 49.3,
+     "first": 50.7
+    },
+    "own-3": {
+     "last": 47.3,
+     "first": 52.7
+    },
+    "give-0": {
+     "last": 52.0,
+     "first": 50.0
+    },
+    "give-3": {
+     "last": 48.0,
+     "first": 50.0
+    },
+    "where-0": {
+     "last": 48.7,
+     "first": 51.3
+    },
+    "where-3": {
+     "last": 49.7,
+     "first": 50.3
+    },
+    "move-0": {
+     "last": 50.4,
+     "first": 49.6
+    },
+    "move-3": {
+     "last": 51.1,
+     "first": 48.9
+    }
+   }
+  },
+  "P4 states not in the training text": {
+   "pass": true,
+   "of": 16000,
+   "seen_by_width": {
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 0
+   },
+   "contexts_by_width": {
+    "13": 416,
+    "14": 386,
+    "15": 652,
+    "16": 14546
+   }
+  },
+  "N1 real-story items": {
+   "pass": true,
+   "items": 5000,
+   "bad": 0,
+   "story_also_in_training": 0,
+   "right_name_is_last": 1331,
+   "two_names": 95.6,
+   "most_frequent_balanced": 44.6
+  },
+  "B1 phases and arms": {
+   "pass": true,
+   "phase2_stories": 2038120,
+   "text_stories": 679371,
+   "same_opening_in_both_samples": 7,
+   "symbolic_windows": 999993
+  }
+ }
+}

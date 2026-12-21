@@ -1,0 +1,25 @@
+[project]
+name = "potato"
+version = "0.0.1"
+description = "Entity interaction dynamics in a deterministic synthetic world"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+x001 = [
+    "tokenizers<1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/potato"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

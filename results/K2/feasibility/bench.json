@@ -1,0 +1,1 @@
+{"params": 5984256, "s_per_step": 0.1717, "tokens_per_s": 190817, "batch": 64, "context": 512, "max_mem_gb": 3.41, "gpu": "RTX 4060 Laptop", "note": "K1 GPT block with 6 layers; random tokens; compiled; bf16"}

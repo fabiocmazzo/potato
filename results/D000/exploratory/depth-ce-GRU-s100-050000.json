@@ -1,0 +1,64 @@
+{
+ "exploratory": true,
+ "arm": "GRU",
+ "seed": 100,
+ "step": 50000,
+ "device": "cuda",
+ "diagnostic": "depth",
+ "result": {
+  "mean_accuracy": 0.5473,
+  "depths": {
+   "4": {
+    "accuracy": {
+     "mean": 0.537,
+     "ci95": 0.0155,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 1.1773,
+     "ci95": 0.0311,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.4735,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   },
+   "5": {
+    "accuracy": {
+     "mean": 0.5447,
+     "ci95": 0.0154,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 1.1709,
+     "ci95": 0.0317,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.488,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   },
+   "6": {
+    "accuracy": {
+     "mean": 0.5602,
+     "ci95": 0.0154,
+     "n": 4000
+    },
+    "cross_entropy": {
+     "mean": 1.1378,
+     "ci95": 0.0305,
+     "n": 4000
+    },
+    "shallow_control": {
+     "mean": 0.4938,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "exploratory": true,
+ "arm": "POTATO-A",
+ "seed": 100,
+ "step": 50000,
+ "device": "cpu",
+ "diagnostic": "length",
+ "result": {
+  "30": {
+   "sha256": "d7c0f00fa0c1351a4cae04e779ef9d43c9b5b3145ec701ab6f5b83fc6b55caf9",
+   "seconds": 19.6,
+   "accuracy": {
+    "mean": 0.7908,
+    "ci95": 0.0126,
+    "n": 4000
+   },
+   "cross_entropy": {
+    "mean": 0.5506,
+    "ci95": 0.0293,
+    "n": 4000
+   },
+   "by_depth": {
+    "1": {
+     "accuracy": {
+      "mean": 0.8285,
+      "ci95": 0.0204,
+      "n": 1318
+     },
+     "cross_entropy": {
+      "mean": 0.4697,
+      "ci95": 0.049,
+      "n": 1318
+     }
+    },
+    "2": {
+     "accuracy": {
+      "mean": 0.7548,
+      "ci95": 0.0229,
+      "n": 1354
+     },
+     "cross_entropy": {
+      "mean": 0.6144,
+      "ci95": 0.0541,
+      "n": 1354
+     }
+    },
+    "3": {
+     "accuracy": {
+      "mean": 0.7899,
+      "ci95": 0.0219,
+      "n": 1328
+     },
+     "cross_entropy": {
+      "mean": 0.5659,
+      "ci95": 0.0483,
+      "n": 1328
+     }
+    }
+   },
+   "item_moved": {
+    "mean": 0.8094,
+    "ci95": 0.014,
+    "n": 3006
+   },
+   "item_never_moved": {
+    "mean": 0.7344,
+    "ci95": 0.0275,
+    "n": 994
+   },
+   "container_excluding_none": {
+    "mean": 0.8267,
+    "ci95": 0.0191,
+    "n": 1512
+   },
+   "holder_excluding_none": {
+    "mean": 0.6484,
+    "ci95": 0.0295,
+    "n": 1004
+   },
+   "rules": {
+    "initial_location": {
+     "mean": 0.2767,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_move": {
+     "mean": 0.2567,
+     "ci95": 0.0135,
+     "n": 4000
+    },
+    "last_mention": {
+     "mean": 0.2503,
+     "ci95": 0.0134,
+     "n": 4000
+    },
+    "most_mentioned": {
+     "mean": 0.2528,
+     "ci95": 0.0135,
+     "n": 4000
+    },
+    "last_actor": {
+     "mean": 0.2488,
+     "ci95": 0.0134,
+     "n": 4000
+    },
+    "assume_failure": {
+     "mean": 0.2817,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_toucher": {
+     "mean": 0.4305,
+     "ci95": 0.0153,
+     "n": 4000
+    },
+    "touch_place": {
+     "mean": 0.503,
+     "ci95": 0.0155,
+     "n": 4000
+    },
+    "assume_success": {
+     "mean": 0.51,
+     "ci95": 0.0155,
+     "n": 4000
+    }
+   }
+  },
+  "100": {
+   "sha256": "dd498bf8aecf681e8c07c68f922c36c80c3fb855e5c0e31b2688c19075f7fa1d",
+   "seconds": 54.5,
+   "accuracy": {
+    "mean": 0.4635,
+    "ci95": 0.0155,
+    "n": 4000
+   },
+   "cross_entropy": {
+    "mean": 1.4776,
+    "ci95": 0.0462,
+    "n": 4000
+   },
+   "by_depth": {
+    "1": {
+     "accuracy": {
+      "mean": 0.4406,
+      "ci95": 0.0264,
+      "n": 1355
+     },
+     "cross_entropy": {
+      "mean": 1.6489,
+      "ci95": 0.0864,
+      "n": 1355
+     }
+    },
+    "2": {
+     "accuracy": {
+      "mean": 0.4666,
+      "ci95": 0.0271,
+      "n": 1301
+     },
+     "cross_entropy": {
+      "mean": 1.4143,
+      "ci95": 0.0785,
+      "n": 1301
+     }
+    },
+    "3": {
+     "accuracy": {
+      "mean": 0.4836,
+      "ci95": 0.0267,
+      "n": 1344
+     },
+     "cross_entropy": {
+      "mean": 1.3663,
+      "ci95": 0.0738,
+      "n": 1344
+     }
+    }
+   },
+   "item_moved": {
+    "mean": 0.4955,
+    "ci95": 0.0173,
+    "n": 3227
+   },
+   "item_never_moved": {
+    "mean": 0.3299,
+    "ci95": 0.0332,
+    "n": 773
+   },
+   "container_excluding_none": {
+    "mean": 0.272,
+    "ci95": 0.0237,
+    "n": 1353
+   },
+   "holder_excluding_none": {
+    "mean": 0.3516,
+    "ci95": 0.0307,
+    "n": 933
+   },
+   "rules": {
+    "initial_location": {
+     "mean": 0.2912,
+     "ci95": 0.0141,
+     "n": 4000
+    },
+    "last_move": {
+     "mean": 0.2795,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_mention": {
+     "mean": 0.2635,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "most_mentioned": {
+     "mean": 0.2677,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "last_actor": {
+     "mean": 0.2695,
+     "ci95": 0.0138,
+     "n": 4000
+    },
+    "assume_failure": {
+     "mean": 0.299,
+     "ci95": 0.0142,
+     "n": 4000
+    },
+    "last_toucher": {
+     "mean": 0.427,
+     "ci95": 0.0153,
+     "n": 4000
+    },
+    "touch_place": {
+     "mean": 0.4945,
+     "ci95": 0.0155,
+     "n": 4000
+    },
+    "assume_success": {
+     "mean": 0.45,
+     "ci95": 0.0154,
+     "n": 4000
+    }
+   }
+  },
+  "300": {
+   "sha256": "ca5407c79a8f810b2139c182dcb4ac0cc988d6fe160cf87883c0e3a29e4d22dd",
+   "seconds": 165.5,
+   "accuracy": {
+    "mean": 0.4265,
+    "ci95": 0.0153,
+    "n": 4000
+   },
+   "cross_entropy": {
+    "mean": 1.6098,
+    "ci95": 0.048,
+    "n": 4000
+   },
+   "by_depth": {
+    "1": {
+     "accuracy": {
+      "mean": 0.3826,
+      "ci95": 0.0263,
+      "n": 1312
+     },
+     "cross_entropy": {
+      "mean": 1.9486,
+      "ci95": 0.1004,
+      "n": 1312
+     }
+    },
+    "2": {
+     "accuracy": {
+      "mean": 0.4167,
+      "ci95": 0.0264,
+      "n": 1339
+     },
+     "cross_entropy": {
+      "mean": 1.5416,
+      "ci95": 0.0768,
+      "n": 1339
+     }
+    },
+    "3": {
+     "accuracy": {
+      "mean": 0.4789,
+      "ci95": 0.0267,
+      "n": 1349
+     },
+     "cross_entropy": {
+      "mean": 1.3479,
+      "ci95": 0.0665,
+      "n": 1349
+     }
+    }
+   },
+   "item_moved": {
+    "mean": 0.4325,
+    "ci95": 0.0158,
+    "n": 3769
+   },
+   "item_never_moved": {
+    "mean": 0.329,
+    "ci95": 0.0607,
+    "n": 231
+   },
+   "container_excluding_none": {
+    "mean": 0.1088,
+    "ci95": 0.0171,
+    "n": 1278
+   },
+   "holder_excluding_none": {
+    "mean": 0.2728,
+    "ci95": 0.0278,
+    "n": 986
+   },
+   "rules": {
+    "initial_location": {
+     "mean": 0.2693,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "last_move": {
+     "mean": 0.2815,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "last_mention": {
+     "mean": 0.269,
+     "ci95": 0.0137,
+     "n": 4000
+    },
+    "most_mentioned": {
+     "mean": 0.261,
+     "ci95": 0.0136,
+     "n": 4000
+    },
+    "last_actor": {
+     "mean": 0.2765,
+     "ci95": 0.0139,
+     "n": 4000
+    },
+    "assume_failure": {
+     "mean": 0.2858,
+     "ci95": 0.014,
+     "n": 4000
+    },
+    "last_toucher": {
+     "mean": 0.4457,
+     "ci95": 0.0154,
+     "n": 4000
+    },
+    "touch_place": {
+     "mean": 0.5082,
+     "ci95": 0.0155,
+     "n": 4000
+    },
+    "assume_success": {
+     "mean": 0.4412,
+     "ci95": 0.0154,
+     "n": 4000
+    }
+   }
+  }
+ }
+}
