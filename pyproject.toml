@@ -3,6 +3,7 @@ name = "potato"
 version = "0.0.1"
 description = "Entity interaction dynamics in a deterministic synthetic world"
 requires-python = ">=3.12"
+license = "MIT"
 dependencies = [
     "numpy>=2.5.5",
     "torch>=2.15.0",
